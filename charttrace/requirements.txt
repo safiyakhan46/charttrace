@@ -1,0 +1,5 @@
+fhir.resources>=8.0
+streamlit>=1.40
+pandas>=2.0
+google-genai>=1.0   # LLM extractor (Gemini); swap for `openai` if preferred
+pytest>=8.0
