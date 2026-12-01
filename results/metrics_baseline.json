@@ -1,0 +1,4397 @@
+{
+ "n_notes": 200,
+ "by_type": {
+  "condition": {
+   "precision": 0.8464,
+   "recall": 1.0,
+   "f1": 0.9168,
+   "tp": 711,
+   "fp": 129,
+   "fn": 0
+  },
+  "medication": {
+   "precision": 0.8714,
+   "recall": 1.0,
+   "f1": 0.9313,
+   "tp": 691,
+   "fp": 102,
+   "fn": 0
+  },
+  "observation": {
+   "precision": 1.0,
+   "recall": 0.6669,
+   "f1": 0.8002,
+   "tp": 911,
+   "fp": 0,
+   "fn": 455
+  }
+ },
+ "overall": {
+  "precision": 0.9092,
+  "recall": 0.8356,
+  "f1": 0.8709,
+  "tp": 2313,
+  "fp": 231,
+  "fn": 455
+ },
+ "attribute_accuracy": {
+  "dose": 1.0,
+  "frequency": 1.0,
+  "value": 1.0
+ },
+ "grounding_rate": 1.0,
+ "false_positive_causes": {
+  "discontinued_med": 102,
+  "family_history": 129
+ },
+ "errors": [
+  {
+   "note_id": "note-0000",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Amlodipine",
+   "evidence": "amlodipine"
+  },
+  {
+   "note_id": "note-0000",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "124"
+  },
+  {
+   "note_id": "note-0000",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "95"
+  },
+  {
+   "note_id": "note-0000",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "98"
+  },
+  {
+   "note_id": "note-0000",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "36.5"
+  },
+  {
+   "note_id": "note-0000",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "99"
+  },
+  {
+   "note_id": "note-0000",
+   "error": "missed",
+   "display": "Hemoglobin A1c",
+   "evidence": "9.0"
+  },
+  {
+   "note_id": "note-0001",
+   "error": "missed",
+   "display": "Hemoglobin A1c",
+   "evidence": "9.0"
+  },
+  {
+   "note_id": "note-0001",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "132"
+  },
+  {
+   "note_id": "note-0002",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Atorvastatin",
+   "evidence": "atorvastatin"
+  },
+  {
+   "note_id": "note-0002",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "2.7"
+  },
+  {
+   "note_id": "note-0003",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Chronic kidney disease",
+   "evidence": "CKD"
+  },
+  {
+   "note_id": "note-0003",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "158"
+  },
+  {
+   "note_id": "note-0003",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "83"
+  },
+  {
+   "note_id": "note-0003",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "64"
+  },
+  {
+   "note_id": "note-0003",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.4"
+  },
+  {
+   "note_id": "note-0003",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "90"
+  },
+  {
+   "note_id": "note-0003",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "117"
+  },
+  {
+   "note_id": "note-0004",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Type 2 diabetes mellitus",
+   "evidence": "T2DM"
+  },
+  {
+   "note_id": "note-0004",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "144"
+  },
+  {
+   "note_id": "note-0004",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "60"
+  },
+  {
+   "note_id": "note-0004",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "85"
+  },
+  {
+   "note_id": "note-0004",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.7"
+  },
+  {
+   "note_id": "note-0004",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "97"
+  },
+  {
+   "note_id": "note-0005",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Amlodipine",
+   "evidence": "amlodipine"
+  },
+  {
+   "note_id": "note-0005",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "2.09"
+  },
+  {
+   "note_id": "note-0006",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Lisinopril",
+   "evidence": "lisinopril"
+  },
+  {
+   "note_id": "note-0007",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Essential hypertension",
+   "evidence": "HTN"
+  },
+  {
+   "note_id": "note-0007",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Omeprazole",
+   "evidence": "omeprazole"
+  },
+  {
+   "note_id": "note-0008",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Hyperlipidemia",
+   "evidence": "hyperlipidemia"
+  },
+  {
+   "note_id": "note-0008",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Atorvastatin",
+   "evidence": "atorvastatin"
+  },
+  {
+   "note_id": "note-0008",
+   "error": "missed",
+   "display": "Hemoglobin A1c",
+   "evidence": "9.6"
+  },
+  {
+   "note_id": "note-0008",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "2.08"
+  },
+  {
+   "note_id": "note-0009",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Atrial fibrillation",
+   "evidence": "atrial fibrillation"
+  },
+  {
+   "note_id": "note-0009",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "0.88"
+  },
+  {
+   "note_id": "note-0011",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Asthma",
+   "evidence": "asthma"
+  },
+  {
+   "note_id": "note-0012",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Tiotropium",
+   "evidence": "tiotropium"
+  },
+  {
+   "note_id": "note-0013",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Hyperlipidemia",
+   "evidence": "HLD"
+  },
+  {
+   "note_id": "note-0013",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Tiotropium",
+   "evidence": "tiotropium"
+  },
+  {
+   "note_id": "note-0013",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "1.86"
+  },
+  {
+   "note_id": "note-0014",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Chronic obstructive pulmonary disease",
+   "evidence": "COPD"
+  },
+  {
+   "note_id": "note-0014",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Furosemide",
+   "evidence": "furosemide"
+  },
+  {
+   "note_id": "note-0015",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Hyperlipidemia",
+   "evidence": "HLD"
+  },
+  {
+   "note_id": "note-0015",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "170"
+  },
+  {
+   "note_id": "note-0015",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "79"
+  },
+  {
+   "note_id": "note-0015",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "58"
+  },
+  {
+   "note_id": "note-0015",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "36.2"
+  },
+  {
+   "note_id": "note-0015",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "98"
+  },
+  {
+   "note_id": "note-0015",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "2.64"
+  },
+  {
+   "note_id": "note-0016",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Hypothyroidism",
+   "evidence": "hypothyroidism"
+  },
+  {
+   "note_id": "note-0016",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Levothyroxine",
+   "evidence": "levothyroxine"
+  },
+  {
+   "note_id": "note-0016",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "0.77"
+  },
+  {
+   "note_id": "note-0017",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Gastro-oesophageal reflux disease",
+   "evidence": "gastroesophageal reflux disease"
+  },
+  {
+   "note_id": "note-0017",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Lisinopril",
+   "evidence": "lisinopril"
+  },
+  {
+   "note_id": "note-0017",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "109"
+  },
+  {
+   "note_id": "note-0017",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "63"
+  },
+  {
+   "note_id": "note-0017",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "71"
+  },
+  {
+   "note_id": "note-0017",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "36.5"
+  },
+  {
+   "note_id": "note-0017",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "95"
+  },
+  {
+   "note_id": "note-0018",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Amlodipine",
+   "evidence": "amlodipine"
+  },
+  {
+   "note_id": "note-0018",
+   "error": "missed",
+   "display": "Hemoglobin A1c",
+   "evidence": "5.6"
+  },
+  {
+   "note_id": "note-0018",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "101"
+  },
+  {
+   "note_id": "note-0019",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Chronic kidney disease",
+   "evidence": "chronic kidney disease"
+  },
+  {
+   "note_id": "note-0019",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Albuterol",
+   "evidence": "albuterol"
+  },
+  {
+   "note_id": "note-0019",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "137"
+  },
+  {
+   "note_id": "note-0019",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "93"
+  },
+  {
+   "note_id": "note-0019",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "69"
+  },
+  {
+   "note_id": "note-0019",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.3"
+  },
+  {
+   "note_id": "note-0019",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "91"
+  },
+  {
+   "note_id": "note-0020",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Omeprazole",
+   "evidence": "omeprazole"
+  },
+  {
+   "note_id": "note-0020",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "135"
+  },
+  {
+   "note_id": "note-0020",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "64"
+  },
+  {
+   "note_id": "note-0020",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "81"
+  },
+  {
+   "note_id": "note-0020",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "36.4"
+  },
+  {
+   "note_id": "note-0020",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "98"
+  },
+  {
+   "note_id": "note-0021",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Asthma",
+   "evidence": "asthma"
+  },
+  {
+   "note_id": "note-0022",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "133"
+  },
+  {
+   "note_id": "note-0022",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "92"
+  },
+  {
+   "note_id": "note-0022",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "83"
+  },
+  {
+   "note_id": "note-0022",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "36.5"
+  },
+  {
+   "note_id": "note-0022",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "95"
+  },
+  {
+   "note_id": "note-0022",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "2.46"
+  },
+  {
+   "note_id": "note-0022",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "162"
+  },
+  {
+   "note_id": "note-0024",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "2.24"
+  },
+  {
+   "note_id": "note-0025",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Chronic kidney disease",
+   "evidence": "chronic kidney disease"
+  },
+  {
+   "note_id": "note-0026",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Type 2 diabetes mellitus",
+   "evidence": "DM2"
+  },
+  {
+   "note_id": "note-0027",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Asthma",
+   "evidence": "asthma"
+  },
+  {
+   "note_id": "note-0027",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Metformin",
+   "evidence": "metformin"
+  },
+  {
+   "note_id": "note-0027",
+   "error": "missed",
+   "display": "Hemoglobin A1c",
+   "evidence": "8.7"
+  },
+  {
+   "note_id": "note-0028",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Atrial fibrillation",
+   "evidence": "a-fib"
+  },
+  {
+   "note_id": "note-0028",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "159"
+  },
+  {
+   "note_id": "note-0028",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "96"
+  },
+  {
+   "note_id": "note-0028",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "68"
+  },
+  {
+   "note_id": "note-0028",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.4"
+  },
+  {
+   "note_id": "note-0028",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "95"
+  },
+  {
+   "note_id": "note-0028",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "84"
+  },
+  {
+   "note_id": "note-0029",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Amlodipine",
+   "evidence": "amlodipine"
+  },
+  {
+   "note_id": "note-0029",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "161"
+  },
+  {
+   "note_id": "note-0029",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "74"
+  },
+  {
+   "note_id": "note-0029",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "84"
+  },
+  {
+   "note_id": "note-0029",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "36.4"
+  },
+  {
+   "note_id": "note-0029",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "99"
+  },
+  {
+   "note_id": "note-0029",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "2.09"
+  },
+  {
+   "note_id": "note-0029",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "103"
+  },
+  {
+   "note_id": "note-0030",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Lisinopril",
+   "evidence": "lisinopril"
+  },
+  {
+   "note_id": "note-0030",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "2.16"
+  },
+  {
+   "note_id": "note-0031",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "135"
+  },
+  {
+   "note_id": "note-0031",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "89"
+  },
+  {
+   "note_id": "note-0031",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "56"
+  },
+  {
+   "note_id": "note-0031",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.3"
+  },
+  {
+   "note_id": "note-0031",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "96"
+  },
+  {
+   "note_id": "note-0032",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Asthma",
+   "evidence": "asthma"
+  },
+  {
+   "note_id": "note-0032",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Lisinopril",
+   "evidence": "lisinopril"
+  },
+  {
+   "note_id": "note-0032",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "163"
+  },
+  {
+   "note_id": "note-0032",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "86"
+  },
+  {
+   "note_id": "note-0032",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "95"
+  },
+  {
+   "note_id": "note-0032",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.4"
+  },
+  {
+   "note_id": "note-0032",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "97"
+  },
+  {
+   "note_id": "note-0033",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Chronic kidney disease",
+   "evidence": "CKD"
+  },
+  {
+   "note_id": "note-0034",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Lisinopril",
+   "evidence": "lisinopril"
+  },
+  {
+   "note_id": "note-0035",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Chronic kidney disease",
+   "evidence": "CKD"
+  },
+  {
+   "note_id": "note-0035",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Omeprazole",
+   "evidence": "omeprazole"
+  },
+  {
+   "note_id": "note-0035",
+   "error": "missed",
+   "display": "Hemoglobin A1c",
+   "evidence": "8.2"
+  },
+  {
+   "note_id": "note-0036",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Hypothyroidism",
+   "evidence": "hypothyroidism"
+  },
+  {
+   "note_id": "note-0036",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Atorvastatin",
+   "evidence": "atorvastatin"
+  },
+  {
+   "note_id": "note-0036",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "138"
+  },
+  {
+   "note_id": "note-0036",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "67"
+  },
+  {
+   "note_id": "note-0036",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "63"
+  },
+  {
+   "note_id": "note-0036",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.0"
+  },
+  {
+   "note_id": "note-0036",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "97"
+  },
+  {
+   "note_id": "note-0037",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "134"
+  },
+  {
+   "note_id": "note-0037",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "67"
+  },
+  {
+   "note_id": "note-0037",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "78"
+  },
+  {
+   "note_id": "note-0037",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.8"
+  },
+  {
+   "note_id": "note-0037",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "96"
+  },
+  {
+   "note_id": "note-0038",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Hyperlipidemia",
+   "evidence": "HLD"
+  },
+  {
+   "note_id": "note-0038",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "168"
+  },
+  {
+   "note_id": "note-0038",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "85"
+  },
+  {
+   "note_id": "note-0038",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "84"
+  },
+  {
+   "note_id": "note-0038",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.4"
+  },
+  {
+   "note_id": "note-0038",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "97"
+  },
+  {
+   "note_id": "note-0038",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "2.32"
+  },
+  {
+   "note_id": "note-0039",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Heart failure",
+   "evidence": "CHF"
+  },
+  {
+   "note_id": "note-0039",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "122"
+  },
+  {
+   "note_id": "note-0039",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "87"
+  },
+  {
+   "note_id": "note-0039",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "61"
+  },
+  {
+   "note_id": "note-0039",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.8"
+  },
+  {
+   "note_id": "note-0039",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "99"
+  },
+  {
+   "note_id": "note-0040",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Albuterol",
+   "evidence": "albuterol"
+  },
+  {
+   "note_id": "note-0040",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "129"
+  },
+  {
+   "note_id": "note-0040",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "70"
+  },
+  {
+   "note_id": "note-0040",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "83"
+  },
+  {
+   "note_id": "note-0040",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "36.6"
+  },
+  {
+   "note_id": "note-0040",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "96"
+  },
+  {
+   "note_id": "note-0041",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Asthma",
+   "evidence": "asthma"
+  },
+  {
+   "note_id": "note-0041",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Tiotropium",
+   "evidence": "tiotropium"
+  },
+  {
+   "note_id": "note-0043",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Chronic kidney disease",
+   "evidence": "chronic kidney disease"
+  },
+  {
+   "note_id": "note-0043",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Lisinopril",
+   "evidence": "lisinopril"
+  },
+  {
+   "note_id": "note-0043",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "161"
+  },
+  {
+   "note_id": "note-0044",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Essential hypertension",
+   "evidence": "hypertension"
+  },
+  {
+   "note_id": "note-0045",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Furosemide",
+   "evidence": "furosemide"
+  },
+  {
+   "note_id": "note-0046",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "2.53"
+  },
+  {
+   "note_id": "note-0047",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Hypothyroidism",
+   "evidence": "hypothyroidism"
+  },
+  {
+   "note_id": "note-0047",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Levothyroxine",
+   "evidence": "levothyroxine"
+  },
+  {
+   "note_id": "note-0048",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Hypothyroidism",
+   "evidence": "hypothyroidism"
+  },
+  {
+   "note_id": "note-0048",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Furosemide",
+   "evidence": "furosemide"
+  },
+  {
+   "note_id": "note-0049",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Type 2 diabetes mellitus",
+   "evidence": "T2DM"
+  },
+  {
+   "note_id": "note-0049",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Omeprazole",
+   "evidence": "omeprazole"
+  },
+  {
+   "note_id": "note-0049",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "0.75"
+  },
+  {
+   "note_id": "note-0050",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Hyperlipidemia",
+   "evidence": "high cholesterol"
+  },
+  {
+   "note_id": "note-0051",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Hyperlipidemia",
+   "evidence": "hyperlipidemia"
+  },
+  {
+   "note_id": "note-0051",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "130"
+  },
+  {
+   "note_id": "note-0051",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "78"
+  },
+  {
+   "note_id": "note-0051",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "77"
+  },
+  {
+   "note_id": "note-0051",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "36.9"
+  },
+  {
+   "note_id": "note-0051",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "98"
+  },
+  {
+   "note_id": "note-0052",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Asthma",
+   "evidence": "asthma"
+  },
+  {
+   "note_id": "note-0052",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Albuterol",
+   "evidence": "albuterol"
+  },
+  {
+   "note_id": "note-0052",
+   "error": "missed",
+   "display": "Hemoglobin A1c",
+   "evidence": "5.9"
+  },
+  {
+   "note_id": "note-0052",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "1.63"
+  },
+  {
+   "note_id": "note-0052",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "188"
+  },
+  {
+   "note_id": "note-0053",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Hypothyroidism",
+   "evidence": "hypothyroidism"
+  },
+  {
+   "note_id": "note-0053",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "1.64"
+  },
+  {
+   "note_id": "note-0054",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Essential hypertension",
+   "evidence": "HTN"
+  },
+  {
+   "note_id": "note-0054",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Amlodipine",
+   "evidence": "amlodipine"
+  },
+  {
+   "note_id": "note-0054",
+   "error": "missed",
+   "display": "Hemoglobin A1c",
+   "evidence": "9.5"
+  },
+  {
+   "note_id": "note-0054",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "2.6"
+  },
+  {
+   "note_id": "note-0055",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Hypothyroidism",
+   "evidence": "hypothyroidism"
+  },
+  {
+   "note_id": "note-0055",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Apixaban",
+   "evidence": "apixaban"
+  },
+  {
+   "note_id": "note-0055",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "141"
+  },
+  {
+   "note_id": "note-0055",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "72"
+  },
+  {
+   "note_id": "note-0055",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "85"
+  },
+  {
+   "note_id": "note-0055",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "36.3"
+  },
+  {
+   "note_id": "note-0055",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "95"
+  },
+  {
+   "note_id": "note-0056",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Type 2 diabetes mellitus",
+   "evidence": "T2DM"
+  },
+  {
+   "note_id": "note-0056",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Omeprazole",
+   "evidence": "omeprazole"
+  },
+  {
+   "note_id": "note-0057",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Asthma",
+   "evidence": "asthma"
+  },
+  {
+   "note_id": "note-0058",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Apixaban",
+   "evidence": "apixaban"
+  },
+  {
+   "note_id": "note-0059",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Heart failure",
+   "evidence": "CHF"
+  },
+  {
+   "note_id": "note-0059",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Omeprazole",
+   "evidence": "omeprazole"
+  },
+  {
+   "note_id": "note-0059",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "163"
+  },
+  {
+   "note_id": "note-0060",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "1.2"
+  },
+  {
+   "note_id": "note-0061",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Atrial fibrillation",
+   "evidence": "a-fib"
+  },
+  {
+   "note_id": "note-0062",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Gastro-oesophageal reflux disease",
+   "evidence": "gastroesophageal reflux disease"
+  },
+  {
+   "note_id": "note-0062",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "119"
+  },
+  {
+   "note_id": "note-0062",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "85"
+  },
+  {
+   "note_id": "note-0062",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "103"
+  },
+  {
+   "note_id": "note-0062",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.9"
+  },
+  {
+   "note_id": "note-0062",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "95"
+  },
+  {
+   "note_id": "note-0062",
+   "error": "missed",
+   "display": "Hemoglobin A1c",
+   "evidence": "8.0"
+  },
+  {
+   "note_id": "note-0062",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "98"
+  },
+  {
+   "note_id": "note-0063",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Amlodipine",
+   "evidence": "amlodipine"
+  },
+  {
+   "note_id": "note-0064",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Chronic obstructive pulmonary disease",
+   "evidence": "COPD"
+  },
+  {
+   "note_id": "note-0065",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Atrial fibrillation",
+   "evidence": "AFib"
+  },
+  {
+   "note_id": "note-0065",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Tiotropium",
+   "evidence": "tiotropium"
+  },
+  {
+   "note_id": "note-0066",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "1.9"
+  },
+  {
+   "note_id": "note-0067",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Essential hypertension",
+   "evidence": "HTN"
+  },
+  {
+   "note_id": "note-0067",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "151"
+  },
+  {
+   "note_id": "note-0067",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "71"
+  },
+  {
+   "note_id": "note-0067",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "103"
+  },
+  {
+   "note_id": "note-0067",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.1"
+  },
+  {
+   "note_id": "note-0067",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "90"
+  },
+  {
+   "note_id": "note-0067",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "1.8"
+  },
+  {
+   "note_id": "note-0067",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "124"
+  },
+  {
+   "note_id": "note-0068",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Furosemide",
+   "evidence": "furosemide"
+  },
+  {
+   "note_id": "note-0068",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "160"
+  },
+  {
+   "note_id": "note-0069",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Essential hypertension",
+   "evidence": "high blood pressure"
+  },
+  {
+   "note_id": "note-0069",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Apixaban",
+   "evidence": "apixaban"
+  },
+  {
+   "note_id": "note-0069",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "138"
+  },
+  {
+   "note_id": "note-0070",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Hypothyroidism",
+   "evidence": "hypothyroidism"
+  },
+  {
+   "note_id": "note-0070",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Levothyroxine",
+   "evidence": "levothyroxine"
+  },
+  {
+   "note_id": "note-0070",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "156"
+  },
+  {
+   "note_id": "note-0070",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "73"
+  },
+  {
+   "note_id": "note-0070",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "89"
+  },
+  {
+   "note_id": "note-0070",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.6"
+  },
+  {
+   "note_id": "note-0070",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "96"
+  },
+  {
+   "note_id": "note-0070",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "173"
+  },
+  {
+   "note_id": "note-0071",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Type 2 diabetes mellitus",
+   "evidence": "type II diabetes"
+  },
+  {
+   "note_id": "note-0071",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "136"
+  },
+  {
+   "note_id": "note-0071",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "65"
+  },
+  {
+   "note_id": "note-0071",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "67"
+  },
+  {
+   "note_id": "note-0071",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.0"
+  },
+  {
+   "note_id": "note-0071",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "97"
+  },
+  {
+   "note_id": "note-0071",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "68"
+  },
+  {
+   "note_id": "note-0072",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Chronic kidney disease",
+   "evidence": "CKD"
+  },
+  {
+   "note_id": "note-0072",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Amlodipine",
+   "evidence": "amlodipine"
+  },
+  {
+   "note_id": "note-0072",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "153"
+  },
+  {
+   "note_id": "note-0073",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Asthma",
+   "evidence": "asthma"
+  },
+  {
+   "note_id": "note-0073",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "169"
+  },
+  {
+   "note_id": "note-0073",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "71"
+  },
+  {
+   "note_id": "note-0073",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "74"
+  },
+  {
+   "note_id": "note-0073",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "36.8"
+  },
+  {
+   "note_id": "note-0073",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "98"
+  },
+  {
+   "note_id": "note-0074",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "164"
+  },
+  {
+   "note_id": "note-0074",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "79"
+  },
+  {
+   "note_id": "note-0074",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "58"
+  },
+  {
+   "note_id": "note-0074",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.5"
+  },
+  {
+   "note_id": "note-0074",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "100"
+  },
+  {
+   "note_id": "note-0074",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "89"
+  },
+  {
+   "note_id": "note-0075",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Hypothyroidism",
+   "evidence": "hypothyroidism"
+  },
+  {
+   "note_id": "note-0075",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "1.35"
+  },
+  {
+   "note_id": "note-0075",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "189"
+  },
+  {
+   "note_id": "note-0076",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Hypothyroidism",
+   "evidence": "hypothyroidism"
+  },
+  {
+   "note_id": "note-0077",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Chronic obstructive pulmonary disease",
+   "evidence": "chronic obstructive pulmonary disease"
+  },
+  {
+   "note_id": "note-0077",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Metformin",
+   "evidence": "metformin"
+  },
+  {
+   "note_id": "note-0077",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "144"
+  },
+  {
+   "note_id": "note-0077",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "93"
+  },
+  {
+   "note_id": "note-0077",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "65"
+  },
+  {
+   "note_id": "note-0077",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.4"
+  },
+  {
+   "note_id": "note-0077",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "95"
+  },
+  {
+   "note_id": "note-0077",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "2.57"
+  },
+  {
+   "note_id": "note-0078",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Atorvastatin",
+   "evidence": "atorvastatin"
+  },
+  {
+   "note_id": "note-0078",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "140"
+  },
+  {
+   "note_id": "note-0078",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "64"
+  },
+  {
+   "note_id": "note-0078",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "90"
+  },
+  {
+   "note_id": "note-0078",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "36.4"
+  },
+  {
+   "note_id": "note-0078",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "99"
+  },
+  {
+   "note_id": "note-0079",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "152"
+  },
+  {
+   "note_id": "note-0079",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "84"
+  },
+  {
+   "note_id": "note-0079",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "73"
+  },
+  {
+   "note_id": "note-0079",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "36.4"
+  },
+  {
+   "note_id": "note-0079",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "96"
+  },
+  {
+   "note_id": "note-0080",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Apixaban",
+   "evidence": "apixaban"
+  },
+  {
+   "note_id": "note-0080",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "152"
+  },
+  {
+   "note_id": "note-0080",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "83"
+  },
+  {
+   "note_id": "note-0080",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "59"
+  },
+  {
+   "note_id": "note-0080",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.8"
+  },
+  {
+   "note_id": "note-0080",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "97"
+  },
+  {
+   "note_id": "note-0081",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Chronic kidney disease",
+   "evidence": "chronic kidney disease"
+  },
+  {
+   "note_id": "note-0081",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Metformin",
+   "evidence": "metformin"
+  },
+  {
+   "note_id": "note-0081",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "180"
+  },
+  {
+   "note_id": "note-0082",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Essential hypertension",
+   "evidence": "hypertension"
+  },
+  {
+   "note_id": "note-0082",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "176"
+  },
+  {
+   "note_id": "note-0083",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Apixaban",
+   "evidence": "apixaban"
+  },
+  {
+   "note_id": "note-0084",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "2.48"
+  },
+  {
+   "note_id": "note-0085",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "166"
+  },
+  {
+   "note_id": "note-0085",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "94"
+  },
+  {
+   "note_id": "note-0085",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "70"
+  },
+  {
+   "note_id": "note-0085",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.8"
+  },
+  {
+   "note_id": "note-0085",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "96"
+  },
+  {
+   "note_id": "note-0085",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "90"
+  },
+  {
+   "note_id": "note-0086",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Asthma",
+   "evidence": "asthma"
+  },
+  {
+   "note_id": "note-0086",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Atorvastatin",
+   "evidence": "atorvastatin"
+  },
+  {
+   "note_id": "note-0086",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "149"
+  },
+  {
+   "note_id": "note-0086",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "74"
+  },
+  {
+   "note_id": "note-0086",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "61"
+  },
+  {
+   "note_id": "note-0086",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.7"
+  },
+  {
+   "note_id": "note-0086",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "97"
+  },
+  {
+   "note_id": "note-0087",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Atrial fibrillation",
+   "evidence": "AFib"
+  },
+  {
+   "note_id": "note-0088",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Chronic obstructive pulmonary disease",
+   "evidence": "COPD"
+  },
+  {
+   "note_id": "note-0088",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Furosemide",
+   "evidence": "furosemide"
+  },
+  {
+   "note_id": "note-0088",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "77"
+  },
+  {
+   "note_id": "note-0089",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Type 2 diabetes mellitus",
+   "evidence": "DM2"
+  },
+  {
+   "note_id": "note-0090",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Asthma",
+   "evidence": "asthma"
+  },
+  {
+   "note_id": "note-0091",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "149"
+  },
+  {
+   "note_id": "note-0091",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "63"
+  },
+  {
+   "note_id": "note-0091",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "94"
+  },
+  {
+   "note_id": "note-0091",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.4"
+  },
+  {
+   "note_id": "note-0091",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "96"
+  },
+  {
+   "note_id": "note-0092",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Heart failure",
+   "evidence": "heart failure"
+  },
+  {
+   "note_id": "note-0092",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Amlodipine",
+   "evidence": "amlodipine"
+  },
+  {
+   "note_id": "note-0092",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "115"
+  },
+  {
+   "note_id": "note-0092",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "64"
+  },
+  {
+   "note_id": "note-0092",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "93"
+  },
+  {
+   "note_id": "note-0092",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.0"
+  },
+  {
+   "note_id": "note-0092",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "100"
+  },
+  {
+   "note_id": "note-0092",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "67"
+  },
+  {
+   "note_id": "note-0093",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Chronic kidney disease",
+   "evidence": "chronic kidney disease"
+  },
+  {
+   "note_id": "note-0093",
+   "error": "missed",
+   "display": "Hemoglobin A1c",
+   "evidence": "6.2"
+  },
+  {
+   "note_id": "note-0094",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Asthma",
+   "evidence": "asthma"
+  },
+  {
+   "note_id": "note-0094",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Omeprazole",
+   "evidence": "omeprazole"
+  },
+  {
+   "note_id": "note-0095",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Atorvastatin",
+   "evidence": "atorvastatin"
+  },
+  {
+   "note_id": "note-0096",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Chronic kidney disease",
+   "evidence": "chronic kidney disease"
+  },
+  {
+   "note_id": "note-0097",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Chronic kidney disease",
+   "evidence": "CKD"
+  },
+  {
+   "note_id": "note-0097",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Omeprazole",
+   "evidence": "omeprazole"
+  },
+  {
+   "note_id": "note-0097",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "129"
+  },
+  {
+   "note_id": "note-0097",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "87"
+  },
+  {
+   "note_id": "note-0097",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "74"
+  },
+  {
+   "note_id": "note-0097",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "36.4"
+  },
+  {
+   "note_id": "note-0097",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "99"
+  },
+  {
+   "note_id": "note-0098",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Metformin",
+   "evidence": "metformin"
+  },
+  {
+   "note_id": "note-0098",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "127"
+  },
+  {
+   "note_id": "note-0098",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "89"
+  },
+  {
+   "note_id": "note-0098",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "92"
+  },
+  {
+   "note_id": "note-0098",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.2"
+  },
+  {
+   "note_id": "note-0098",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "95"
+  },
+  {
+   "note_id": "note-0098",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "85"
+  },
+  {
+   "note_id": "note-0100",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Asthma",
+   "evidence": "asthma"
+  },
+  {
+   "note_id": "note-0100",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Tiotropium",
+   "evidence": "tiotropium"
+  },
+  {
+   "note_id": "note-0100",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "130"
+  },
+  {
+   "note_id": "note-0100",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "69"
+  },
+  {
+   "note_id": "note-0100",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "67"
+  },
+  {
+   "note_id": "note-0100",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.2"
+  },
+  {
+   "note_id": "note-0100",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "91"
+  },
+  {
+   "note_id": "note-0100",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "2.31"
+  },
+  {
+   "note_id": "note-0101",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "151"
+  },
+  {
+   "note_id": "note-0101",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "90"
+  },
+  {
+   "note_id": "note-0101",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "77"
+  },
+  {
+   "note_id": "note-0101",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.1"
+  },
+  {
+   "note_id": "note-0101",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "100"
+  },
+  {
+   "note_id": "note-0101",
+   "error": "missed",
+   "display": "Hemoglobin A1c",
+   "evidence": "8.8"
+  },
+  {
+   "note_id": "note-0102",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Chronic obstructive pulmonary disease",
+   "evidence": "chronic obstructive pulmonary disease"
+  },
+  {
+   "note_id": "note-0102",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "2.5"
+  },
+  {
+   "note_id": "note-0103",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Metformin",
+   "evidence": "metformin"
+  },
+  {
+   "note_id": "note-0103",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "135"
+  },
+  {
+   "note_id": "note-0103",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "71"
+  },
+  {
+   "note_id": "note-0103",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "64"
+  },
+  {
+   "note_id": "note-0103",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.5"
+  },
+  {
+   "note_id": "note-0103",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "100"
+  },
+  {
+   "note_id": "note-0104",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Omeprazole",
+   "evidence": "omeprazole"
+  },
+  {
+   "note_id": "note-0105",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Hypothyroidism",
+   "evidence": "hypothyroidism"
+  },
+  {
+   "note_id": "note-0105",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Lisinopril",
+   "evidence": "lisinopril"
+  },
+  {
+   "note_id": "note-0105",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "134"
+  },
+  {
+   "note_id": "note-0105",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "98"
+  },
+  {
+   "note_id": "note-0105",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "85"
+  },
+  {
+   "note_id": "note-0105",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.7"
+  },
+  {
+   "note_id": "note-0105",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "95"
+  },
+  {
+   "note_id": "note-0105",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "146"
+  },
+  {
+   "note_id": "note-0106",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Atrial fibrillation",
+   "evidence": "a-fib"
+  },
+  {
+   "note_id": "note-0106",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "163"
+  },
+  {
+   "note_id": "note-0106",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "68"
+  },
+  {
+   "note_id": "note-0106",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "85"
+  },
+  {
+   "note_id": "note-0106",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.0"
+  },
+  {
+   "note_id": "note-0106",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "97"
+  },
+  {
+   "note_id": "note-0106",
+   "error": "missed",
+   "display": "Hemoglobin A1c",
+   "evidence": "7.1"
+  },
+  {
+   "note_id": "note-0106",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "2.56"
+  },
+  {
+   "note_id": "note-0107",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Heart failure",
+   "evidence": "heart failure"
+  },
+  {
+   "note_id": "note-0107",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "1.36"
+  },
+  {
+   "note_id": "note-0109",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Type 2 diabetes mellitus",
+   "evidence": "T2DM"
+  },
+  {
+   "note_id": "note-0109",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "1.38"
+  },
+  {
+   "note_id": "note-0110",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Gastro-oesophageal reflux disease",
+   "evidence": "GERD"
+  },
+  {
+   "note_id": "note-0110",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "1.22"
+  },
+  {
+   "note_id": "note-0111",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Gastro-oesophageal reflux disease",
+   "evidence": "GERD"
+  },
+  {
+   "note_id": "note-0112",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Apixaban",
+   "evidence": "apixaban"
+  },
+  {
+   "note_id": "note-0112",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "128"
+  },
+  {
+   "note_id": "note-0112",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "82"
+  },
+  {
+   "note_id": "note-0112",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "87"
+  },
+  {
+   "note_id": "note-0112",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.2"
+  },
+  {
+   "note_id": "note-0112",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "93"
+  },
+  {
+   "note_id": "note-0112",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "130"
+  },
+  {
+   "note_id": "note-0113",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Atrial fibrillation",
+   "evidence": "AFib"
+  },
+  {
+   "note_id": "note-0113",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Apixaban",
+   "evidence": "apixaban"
+  },
+  {
+   "note_id": "note-0113",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "167"
+  },
+  {
+   "note_id": "note-0114",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "0.95"
+  },
+  {
+   "note_id": "note-0114",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "83"
+  },
+  {
+   "note_id": "note-0115",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Chronic obstructive pulmonary disease",
+   "evidence": "chronic obstructive pulmonary disease"
+  },
+  {
+   "note_id": "note-0116",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Chronic kidney disease",
+   "evidence": "CKD"
+  },
+  {
+   "note_id": "note-0116",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "150"
+  },
+  {
+   "note_id": "note-0116",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "83"
+  },
+  {
+   "note_id": "note-0116",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "62"
+  },
+  {
+   "note_id": "note-0116",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "36.8"
+  },
+  {
+   "note_id": "note-0116",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "99"
+  },
+  {
+   "note_id": "note-0117",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Asthma",
+   "evidence": "asthma"
+  },
+  {
+   "note_id": "note-0118",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Chronic obstructive pulmonary disease",
+   "evidence": "COPD"
+  },
+  {
+   "note_id": "note-0118",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Amlodipine",
+   "evidence": "amlodipine"
+  },
+  {
+   "note_id": "note-0119",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Asthma",
+   "evidence": "asthma"
+  },
+  {
+   "note_id": "note-0119",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Tiotropium",
+   "evidence": "tiotropium"
+  },
+  {
+   "note_id": "note-0120",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Chronic kidney disease",
+   "evidence": "CKD"
+  },
+  {
+   "note_id": "note-0120",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "160"
+  },
+  {
+   "note_id": "note-0120",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "72"
+  },
+  {
+   "note_id": "note-0120",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "83"
+  },
+  {
+   "note_id": "note-0120",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "36.3"
+  },
+  {
+   "note_id": "note-0120",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "100"
+  },
+  {
+   "note_id": "note-0121",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Chronic obstructive pulmonary disease",
+   "evidence": "chronic obstructive pulmonary disease"
+  },
+  {
+   "note_id": "note-0121",
+   "error": "missed",
+   "display": "Hemoglobin A1c",
+   "evidence": "10.1"
+  },
+  {
+   "note_id": "note-0121",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "1.17"
+  },
+  {
+   "note_id": "note-0122",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Atrial fibrillation",
+   "evidence": "a-fib"
+  },
+  {
+   "note_id": "note-0123",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Hypothyroidism",
+   "evidence": "hypothyroidism"
+  },
+  {
+   "note_id": "note-0123",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Levothyroxine",
+   "evidence": "levothyroxine"
+  },
+  {
+   "note_id": "note-0124",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Type 2 diabetes mellitus",
+   "evidence": "type II diabetes"
+  },
+  {
+   "note_id": "note-0124",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "151"
+  },
+  {
+   "note_id": "note-0124",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "77"
+  },
+  {
+   "note_id": "note-0124",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "98"
+  },
+  {
+   "note_id": "note-0124",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.0"
+  },
+  {
+   "note_id": "note-0124",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "96"
+  },
+  {
+   "note_id": "note-0124",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "1.33"
+  },
+  {
+   "note_id": "note-0125",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Gastro-oesophageal reflux disease",
+   "evidence": "acid reflux"
+  },
+  {
+   "note_id": "note-0125",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "130"
+  },
+  {
+   "note_id": "note-0125",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "85"
+  },
+  {
+   "note_id": "note-0125",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "98"
+  },
+  {
+   "note_id": "note-0125",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "36.9"
+  },
+  {
+   "note_id": "note-0125",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "97"
+  },
+  {
+   "note_id": "note-0125",
+   "error": "missed",
+   "display": "Hemoglobin A1c",
+   "evidence": "7.4"
+  },
+  {
+   "note_id": "note-0125",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "2.69"
+  },
+  {
+   "note_id": "note-0127",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Omeprazole",
+   "evidence": "omeprazole"
+  },
+  {
+   "note_id": "note-0127",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "122"
+  },
+  {
+   "note_id": "note-0127",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "82"
+  },
+  {
+   "note_id": "note-0127",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "80"
+  },
+  {
+   "note_id": "note-0127",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "36.5"
+  },
+  {
+   "note_id": "note-0127",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "95"
+  },
+  {
+   "note_id": "note-0127",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "72"
+  },
+  {
+   "note_id": "note-0128",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Asthma",
+   "evidence": "asthma"
+  },
+  {
+   "note_id": "note-0128",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Atorvastatin",
+   "evidence": "atorvastatin"
+  },
+  {
+   "note_id": "note-0129",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Heart failure",
+   "evidence": "CHF"
+  },
+  {
+   "note_id": "note-0129",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Metformin",
+   "evidence": "metformin"
+  },
+  {
+   "note_id": "note-0129",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "165"
+  },
+  {
+   "note_id": "note-0129",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "98"
+  },
+  {
+   "note_id": "note-0129",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "94"
+  },
+  {
+   "note_id": "note-0129",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "36.3"
+  },
+  {
+   "note_id": "note-0129",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "94"
+  },
+  {
+   "note_id": "note-0130",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Omeprazole",
+   "evidence": "omeprazole"
+  },
+  {
+   "note_id": "note-0130",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "76"
+  },
+  {
+   "note_id": "note-0131",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Hyperlipidemia",
+   "evidence": "high cholesterol"
+  },
+  {
+   "note_id": "note-0131",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Apixaban",
+   "evidence": "apixaban"
+  },
+  {
+   "note_id": "note-0132",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Metformin",
+   "evidence": "metformin"
+  },
+  {
+   "note_id": "note-0132",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "1.49"
+  },
+  {
+   "note_id": "note-0133",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Chronic obstructive pulmonary disease",
+   "evidence": "chronic obstructive pulmonary disease"
+  },
+  {
+   "note_id": "note-0133",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "142"
+  },
+  {
+   "note_id": "note-0133",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "88"
+  },
+  {
+   "note_id": "note-0133",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "103"
+  },
+  {
+   "note_id": "note-0133",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.9"
+  },
+  {
+   "note_id": "note-0133",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "98"
+  },
+  {
+   "note_id": "note-0133",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "1.39"
+  },
+  {
+   "note_id": "note-0134",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Atrial fibrillation",
+   "evidence": "atrial fibrillation"
+  },
+  {
+   "note_id": "note-0134",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Levothyroxine",
+   "evidence": "levothyroxine"
+  },
+  {
+   "note_id": "note-0134",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "1.08"
+  },
+  {
+   "note_id": "note-0134",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "148"
+  },
+  {
+   "note_id": "note-0135",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Tiotropium",
+   "evidence": "tiotropium"
+  },
+  {
+   "note_id": "note-0136",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "147"
+  },
+  {
+   "note_id": "note-0137",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Chronic kidney disease",
+   "evidence": "chronic kidney disease"
+  },
+  {
+   "note_id": "note-0137",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Tiotropium",
+   "evidence": "tiotropium"
+  },
+  {
+   "note_id": "note-0138",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Gastro-oesophageal reflux disease",
+   "evidence": "acid reflux"
+  },
+  {
+   "note_id": "note-0138",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "148"
+  },
+  {
+   "note_id": "note-0138",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "97"
+  },
+  {
+   "note_id": "note-0138",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "82"
+  },
+  {
+   "note_id": "note-0138",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "36.5"
+  },
+  {
+   "note_id": "note-0138",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "91"
+  },
+  {
+   "note_id": "note-0138",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "130"
+  },
+  {
+   "note_id": "note-0139",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Tiotropium",
+   "evidence": "tiotropium"
+  },
+  {
+   "note_id": "note-0139",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "154"
+  },
+  {
+   "note_id": "note-0139",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "83"
+  },
+  {
+   "note_id": "note-0139",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "91"
+  },
+  {
+   "note_id": "note-0139",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "36.4"
+  },
+  {
+   "note_id": "note-0139",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "99"
+  },
+  {
+   "note_id": "note-0140",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Atrial fibrillation",
+   "evidence": "a-fib"
+  },
+  {
+   "note_id": "note-0140",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Apixaban",
+   "evidence": "apixaban"
+  },
+  {
+   "note_id": "note-0140",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "109"
+  },
+  {
+   "note_id": "note-0140",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "87"
+  },
+  {
+   "note_id": "note-0140",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "70"
+  },
+  {
+   "note_id": "note-0140",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.2"
+  },
+  {
+   "note_id": "note-0140",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "97"
+  },
+  {
+   "note_id": "note-0141",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Apixaban",
+   "evidence": "apixaban"
+  },
+  {
+   "note_id": "note-0143",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Hyperlipidemia",
+   "evidence": "hyperlipidemia"
+  },
+  {
+   "note_id": "note-0143",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "113"
+  },
+  {
+   "note_id": "note-0143",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "83"
+  },
+  {
+   "note_id": "note-0143",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "99"
+  },
+  {
+   "note_id": "note-0143",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.6"
+  },
+  {
+   "note_id": "note-0143",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "98"
+  },
+  {
+   "note_id": "note-0143",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "0.7"
+  },
+  {
+   "note_id": "note-0144",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Heart failure",
+   "evidence": "heart failure"
+  },
+  {
+   "note_id": "note-0144",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Metformin",
+   "evidence": "metformin"
+  },
+  {
+   "note_id": "note-0144",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "1.22"
+  },
+  {
+   "note_id": "note-0145",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Apixaban",
+   "evidence": "apixaban"
+  },
+  {
+   "note_id": "note-0145",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "2.52"
+  },
+  {
+   "note_id": "note-0146",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Chronic obstructive pulmonary disease",
+   "evidence": "chronic obstructive pulmonary disease"
+  },
+  {
+   "note_id": "note-0146",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "131"
+  },
+  {
+   "note_id": "note-0146",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "68"
+  },
+  {
+   "note_id": "note-0146",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "98"
+  },
+  {
+   "note_id": "note-0146",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.0"
+  },
+  {
+   "note_id": "note-0146",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "99"
+  },
+  {
+   "note_id": "note-0147",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Hyperlipidemia",
+   "evidence": "HLD"
+  },
+  {
+   "note_id": "note-0147",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Apixaban",
+   "evidence": "apixaban"
+  },
+  {
+   "note_id": "note-0147",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "1.72"
+  },
+  {
+   "note_id": "note-0148",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Atrial fibrillation",
+   "evidence": "atrial fibrillation"
+  },
+  {
+   "note_id": "note-0148",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Omeprazole",
+   "evidence": "omeprazole"
+  },
+  {
+   "note_id": "note-0148",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "157"
+  },
+  {
+   "note_id": "note-0148",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "79"
+  },
+  {
+   "note_id": "note-0148",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "64"
+  },
+  {
+   "note_id": "note-0148",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "36.5"
+  },
+  {
+   "note_id": "note-0148",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "90"
+  },
+  {
+   "note_id": "note-0148",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "1.15"
+  },
+  {
+   "note_id": "note-0148",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "126"
+  },
+  {
+   "note_id": "note-0149",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "1.6"
+  },
+  {
+   "note_id": "note-0150",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Albuterol",
+   "evidence": "albuterol"
+  },
+  {
+   "note_id": "note-0150",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "187"
+  },
+  {
+   "note_id": "note-0151",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Essential hypertension",
+   "evidence": "hypertension"
+  },
+  {
+   "note_id": "note-0151",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Metformin",
+   "evidence": "metformin"
+  },
+  {
+   "note_id": "note-0151",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "143"
+  },
+  {
+   "note_id": "note-0152",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Albuterol",
+   "evidence": "albuterol"
+  },
+  {
+   "note_id": "note-0152",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "129"
+  },
+  {
+   "note_id": "note-0152",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "64"
+  },
+  {
+   "note_id": "note-0152",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "83"
+  },
+  {
+   "note_id": "note-0152",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.6"
+  },
+  {
+   "note_id": "note-0152",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "95"
+  },
+  {
+   "note_id": "note-0153",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Type 2 diabetes mellitus",
+   "evidence": "type II diabetes"
+  },
+  {
+   "note_id": "note-0154",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Apixaban",
+   "evidence": "apixaban"
+  },
+  {
+   "note_id": "note-0154",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "1.47"
+  },
+  {
+   "note_id": "note-0155",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Hyperlipidemia",
+   "evidence": "high cholesterol"
+  },
+  {
+   "note_id": "note-0155",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Atorvastatin",
+   "evidence": "atorvastatin"
+  },
+  {
+   "note_id": "note-0156",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Atrial fibrillation",
+   "evidence": "atrial fibrillation"
+  },
+  {
+   "note_id": "note-0156",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Tiotropium",
+   "evidence": "tiotropium"
+  },
+  {
+   "note_id": "note-0156",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "1.62"
+  },
+  {
+   "note_id": "note-0157",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Asthma",
+   "evidence": "asthma"
+  },
+  {
+   "note_id": "note-0157",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "1.97"
+  },
+  {
+   "note_id": "note-0158",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Atrial fibrillation",
+   "evidence": "atrial fibrillation"
+  },
+  {
+   "note_id": "note-0160",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Essential hypertension",
+   "evidence": "high blood pressure"
+  },
+  {
+   "note_id": "note-0160",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "113"
+  },
+  {
+   "note_id": "note-0160",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "94"
+  },
+  {
+   "note_id": "note-0160",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "87"
+  },
+  {
+   "note_id": "note-0160",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "36.4"
+  },
+  {
+   "note_id": "note-0160",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "99"
+  },
+  {
+   "note_id": "note-0161",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Lisinopril",
+   "evidence": "lisinopril"
+  },
+  {
+   "note_id": "note-0161",
+   "error": "missed",
+   "display": "Hemoglobin A1c",
+   "evidence": "10.0"
+  },
+  {
+   "note_id": "note-0161",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "2.5"
+  },
+  {
+   "note_id": "note-0162",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Hyperlipidemia",
+   "evidence": "HLD"
+  },
+  {
+   "note_id": "note-0162",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Levothyroxine",
+   "evidence": "levothyroxine"
+  },
+  {
+   "note_id": "note-0162",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "135"
+  },
+  {
+   "note_id": "note-0162",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "84"
+  },
+  {
+   "note_id": "note-0162",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "78"
+  },
+  {
+   "note_id": "note-0162",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "36.6"
+  },
+  {
+   "note_id": "note-0162",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "95"
+  },
+  {
+   "note_id": "note-0163",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Apixaban",
+   "evidence": "apixaban"
+  },
+  {
+   "note_id": "note-0163",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "1.42"
+  },
+  {
+   "note_id": "note-0163",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "61"
+  },
+  {
+   "note_id": "note-0164",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Tiotropium",
+   "evidence": "tiotropium"
+  },
+  {
+   "note_id": "note-0166",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Chronic kidney disease",
+   "evidence": "chronic kidney disease"
+  },
+  {
+   "note_id": "note-0166",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "138"
+  },
+  {
+   "note_id": "note-0166",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "63"
+  },
+  {
+   "note_id": "note-0166",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "75"
+  },
+  {
+   "note_id": "note-0166",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.2"
+  },
+  {
+   "note_id": "note-0166",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "100"
+  },
+  {
+   "note_id": "note-0167",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Atrial fibrillation",
+   "evidence": "atrial fibrillation"
+  },
+  {
+   "note_id": "note-0167",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "170"
+  },
+  {
+   "note_id": "note-0167",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "62"
+  },
+  {
+   "note_id": "note-0167",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "96"
+  },
+  {
+   "note_id": "note-0167",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.1"
+  },
+  {
+   "note_id": "note-0167",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "97"
+  },
+  {
+   "note_id": "note-0168",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "81"
+  },
+  {
+   "note_id": "note-0170",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Atrial fibrillation",
+   "evidence": "AFib"
+  },
+  {
+   "note_id": "note-0170",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Amlodipine",
+   "evidence": "amlodipine"
+  },
+  {
+   "note_id": "note-0171",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Asthma",
+   "evidence": "asthma"
+  },
+  {
+   "note_id": "note-0171",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "2.65"
+  },
+  {
+   "note_id": "note-0172",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Metformin",
+   "evidence": "metformin"
+  },
+  {
+   "note_id": "note-0172",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "118"
+  },
+  {
+   "note_id": "note-0172",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "82"
+  },
+  {
+   "note_id": "note-0172",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "64"
+  },
+  {
+   "note_id": "note-0172",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.8"
+  },
+  {
+   "note_id": "note-0172",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "95"
+  },
+  {
+   "note_id": "note-0172",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "1.1"
+  },
+  {
+   "note_id": "note-0172",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "119"
+  },
+  {
+   "note_id": "note-0173",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Atrial fibrillation",
+   "evidence": "a-fib"
+  },
+  {
+   "note_id": "note-0173",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Furosemide",
+   "evidence": "furosemide"
+  },
+  {
+   "note_id": "note-0173",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "88"
+  },
+  {
+   "note_id": "note-0174",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Heart failure",
+   "evidence": "heart failure"
+  },
+  {
+   "note_id": "note-0174",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Furosemide",
+   "evidence": "furosemide"
+  },
+  {
+   "note_id": "note-0174",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "152"
+  },
+  {
+   "note_id": "note-0174",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "60"
+  },
+  {
+   "note_id": "note-0174",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "102"
+  },
+  {
+   "note_id": "note-0174",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.8"
+  },
+  {
+   "note_id": "note-0174",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "97"
+  },
+  {
+   "note_id": "note-0174",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "0.85"
+  },
+  {
+   "note_id": "note-0174",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "93"
+  },
+  {
+   "note_id": "note-0175",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Amlodipine",
+   "evidence": "amlodipine"
+  },
+  {
+   "note_id": "note-0175",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "1.48"
+  },
+  {
+   "note_id": "note-0176",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Asthma",
+   "evidence": "asthma"
+  },
+  {
+   "note_id": "note-0176",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "143"
+  },
+  {
+   "note_id": "note-0176",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "76"
+  },
+  {
+   "note_id": "note-0176",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "73"
+  },
+  {
+   "note_id": "note-0176",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.8"
+  },
+  {
+   "note_id": "note-0176",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "94"
+  },
+  {
+   "note_id": "note-0177",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Essential hypertension",
+   "evidence": "HTN"
+  },
+  {
+   "note_id": "note-0177",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Albuterol",
+   "evidence": "albuterol"
+  },
+  {
+   "note_id": "note-0177",
+   "error": "missed",
+   "display": "Hemoglobin A1c",
+   "evidence": "5.6"
+  },
+  {
+   "note_id": "note-0178",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Atrial fibrillation",
+   "evidence": "atrial fibrillation"
+  },
+  {
+   "note_id": "note-0178",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Tiotropium",
+   "evidence": "tiotropium"
+  },
+  {
+   "note_id": "note-0178",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "1.04"
+  },
+  {
+   "note_id": "note-0179",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Essential hypertension",
+   "evidence": "HTN"
+  },
+  {
+   "note_id": "note-0179",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Albuterol",
+   "evidence": "albuterol"
+  },
+  {
+   "note_id": "note-0179",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "144"
+  },
+  {
+   "note_id": "note-0179",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "97"
+  },
+  {
+   "note_id": "note-0179",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "96"
+  },
+  {
+   "note_id": "note-0179",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "36.3"
+  },
+  {
+   "note_id": "note-0179",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "96"
+  },
+  {
+   "note_id": "note-0180",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Hypothyroidism",
+   "evidence": "hypothyroidism"
+  },
+  {
+   "note_id": "note-0180",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "1.14"
+  },
+  {
+   "note_id": "note-0181",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Lisinopril",
+   "evidence": "lisinopril"
+  },
+  {
+   "note_id": "note-0181",
+   "error": "missed",
+   "display": "Hemoglobin A1c",
+   "evidence": "8.8"
+  },
+  {
+   "note_id": "note-0182",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Hypothyroidism",
+   "evidence": "hypothyroidism"
+  },
+  {
+   "note_id": "note-0182",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "2.41"
+  },
+  {
+   "note_id": "note-0183",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Omeprazole",
+   "evidence": "omeprazole"
+  },
+  {
+   "note_id": "note-0183",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "1.09"
+  },
+  {
+   "note_id": "note-0184",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Hypothyroidism",
+   "evidence": "hypothyroidism"
+  },
+  {
+   "note_id": "note-0184",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "155"
+  },
+  {
+   "note_id": "note-0184",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "91"
+  },
+  {
+   "note_id": "note-0184",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "76"
+  },
+  {
+   "note_id": "note-0184",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.5"
+  },
+  {
+   "note_id": "note-0184",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "98"
+  },
+  {
+   "note_id": "note-0185",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Asthma",
+   "evidence": "asthma"
+  },
+  {
+   "note_id": "note-0185",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Metformin",
+   "evidence": "metformin"
+  },
+  {
+   "note_id": "note-0185",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "1.79"
+  },
+  {
+   "note_id": "note-0186",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Hyperlipidemia",
+   "evidence": "high cholesterol"
+  },
+  {
+   "note_id": "note-0187",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Chronic kidney disease",
+   "evidence": "CKD"
+  },
+  {
+   "note_id": "note-0187",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "146"
+  },
+  {
+   "note_id": "note-0187",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "89"
+  },
+  {
+   "note_id": "note-0187",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "59"
+  },
+  {
+   "note_id": "note-0187",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.4"
+  },
+  {
+   "note_id": "note-0187",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "97"
+  },
+  {
+   "note_id": "note-0187",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "2.08"
+  },
+  {
+   "note_id": "note-0189",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Hyperlipidemia",
+   "evidence": "HLD"
+  },
+  {
+   "note_id": "note-0190",
+   "error": "missed",
+   "display": "Hemoglobin A1c",
+   "evidence": "7.7"
+  },
+  {
+   "note_id": "note-0190",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "139"
+  },
+  {
+   "note_id": "note-0192",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Chronic obstructive pulmonary disease",
+   "evidence": "chronic obstructive pulmonary disease"
+  },
+  {
+   "note_id": "note-0192",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Levothyroxine",
+   "evidence": "levothyroxine"
+  },
+  {
+   "note_id": "note-0193",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Atrial fibrillation",
+   "evidence": "AFib"
+  },
+  {
+   "note_id": "note-0193",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "108"
+  },
+  {
+   "note_id": "note-0194",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Atrial fibrillation",
+   "evidence": "AFib"
+  },
+  {
+   "note_id": "note-0194",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Apixaban",
+   "evidence": "apixaban"
+  },
+  {
+   "note_id": "note-0194",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "171"
+  },
+  {
+   "note_id": "note-0194",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "66"
+  },
+  {
+   "note_id": "note-0194",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "63"
+  },
+  {
+   "note_id": "note-0194",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.6"
+  },
+  {
+   "note_id": "note-0194",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "95"
+  },
+  {
+   "note_id": "note-0194",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "74"
+  },
+  {
+   "note_id": "note-0195",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Hyperlipidemia",
+   "evidence": "HLD"
+  },
+  {
+   "note_id": "note-0196",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Essential hypertension",
+   "evidence": "hypertension"
+  },
+  {
+   "note_id": "note-0196",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Tiotropium",
+   "evidence": "tiotropium"
+  },
+  {
+   "note_id": "note-0197",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Hyperlipidemia",
+   "evidence": "HLD"
+  },
+  {
+   "note_id": "note-0198",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Hypothyroidism",
+   "evidence": "hypothyroidism"
+  },
+  {
+   "note_id": "note-0198",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Levothyroxine",
+   "evidence": "levothyroxine"
+  },
+  {
+   "note_id": "note-0198",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "1.9"
+  },
+  {
+   "note_id": "note-0199",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Hypothyroidism",
+   "evidence": "hypothyroidism"
+  },
+  {
+   "note_id": "note-0199",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "146"
+  },
+  {
+   "note_id": "note-0199",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "72"
+  },
+  {
+   "note_id": "note-0199",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "67"
+  },
+  {
+   "note_id": "note-0199",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.5"
+  },
+  {
+   "note_id": "note-0199",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "99"
+  }
+ ],
+ "invalid_fhir_bundles": 0
+}
