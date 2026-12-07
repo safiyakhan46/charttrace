@@ -1,0 +1,92 @@
+{
+  "facts": [
+    {
+      "type": "condition",
+      "key": "heart_failure",
+      "evidence": "CHF",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "condition",
+      "key": "hypertension",
+      "evidence": "high blood pressure",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "lisinopril",
+      "evidence": "Lisinopril 20 mg QHS",
+      "dose": "20 mg",
+      "frequency": "at bedtime",
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "amlodipine",
+      "evidence": "Amlodipine 10 mg once daily",
+      "dose": "10 mg",
+      "frequency": "once daily",
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "furosemide",
+      "evidence": "Furosemide 20 mg once daily",
+      "dose": "20 mg",
+      "frequency": "once daily",
+      "value": null
+    },
+    {
+      "type": "observation",
+      "key": "systolic_bp",
+      "evidence": "156",
+      "dose": null,
+      "frequency": null,
+      "value": 156
+    },
+    {
+      "type": "observation",
+      "key": "diastolic_bp",
+      "evidence": "97",
+      "dose": null,
+      "frequency": null,
+      "value": 97
+    },
+    {
+      "type": "observation",
+      "key": "heart_rate",
+      "evidence": "66",
+      "dose": null,
+      "frequency": null,
+      "value": 66
+    },
+    {
+      "type": "observation",
+      "key": "temperature",
+      "evidence": "36.6",
+      "dose": null,
+      "frequency": null,
+      "value": 36.6
+    },
+    {
+      "type": "observation",
+      "key": "spo2",
+      "evidence": "95%",
+      "dose": null,
+      "frequency": null,
+      "value": 95
+    },
+    {
+      "type": "observation",
+      "key": "creatinine",
+      "evidence": "2.7",
+      "dose": null,
+      "frequency": null,
+      "value": 2.7
+    }
+  ]
+}

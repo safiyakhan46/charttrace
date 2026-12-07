@@ -7,7 +7,7 @@ note, the item is flagged `grounded: False` (a likely hallucination) and dropped
 from the FHIR output.
 
 Providers (set CHARTTRACE_PROVIDER):
-  gemini  -> pip install google-genai ; export GEMINI_API_KEY=...
+  gemini  -> pip install google-genai ; set GEMINI_API_KEY (default model: gemini-3.6-flash)
   openai  -> pip install openai       ; export OPENAI_API_KEY=...
 Raw responses are cached in data/llm_cache/ so reruns are free and reproducible.
 """
@@ -16,12 +16,14 @@ from __future__ import annotations
 import json
 import os
 import re
+import time
 from pathlib import Path
 
 from .synth import LOINC, RXNORM, SNOMED
 from .vocab import CONDITIONS, MEDICATIONS, OBSERVATIONS, canonical_frequency
 
 CACHE_DIR = Path(__file__).resolve().parent.parent / "data" / "llm_cache"
+DEFAULT_MODELS = {"gemini": "gemini-3.6-flash", "openai": "gpt-4o-mini"}
 
 
 def build_prompt(note: str) -> str:
@@ -62,17 +64,35 @@ def _call_llm(prompt: str, provider: str, model: str | None) -> str:
         from google import genai
         client = genai.Client()
         resp = client.models.generate_content(
-            model=model or "gemini-2.5-flash", contents=prompt,
-            config={"response_mime_type": "application/json", "temperature": 0})
+            model=model, contents=prompt, config={"response_mime_type": "application/json"})
         return resp.text
     if provider == "openai":
         from openai import OpenAI
         client = OpenAI()
         resp = client.chat.completions.create(
-            model=model or "gpt-4o-mini", temperature=0, response_format={"type": "json_object"},
+            model=model, temperature=0, response_format={"type": "json_object"},
             messages=[{"role": "user", "content": prompt}])
         return resp.choices[0].message.content
     raise ValueError(f"Unknown provider: {provider}")
+
+
+def _is_rate_limit(exc: Exception) -> bool:
+    msg = str(exc).lower()
+    return getattr(exc, "code", None) == 429 or "429" in msg or "resource_exhausted" in msg or "rate limit" in msg
+
+
+def _call_with_retry(prompt: str, provider: str, model: str, retries: int = 5) -> str:
+    """Retry rate-limit and transient server errors with exponential backoff (5s, 10s, 20s...)."""
+    for attempt in range(retries):
+        try:
+            return _call_llm(prompt, provider, model)
+        except Exception as exc:
+            transient = _is_rate_limit(exc) or getattr(exc, "code", 0) in (500, 502, 503, 504)
+            if not transient or attempt == retries - 1:
+                raise
+            wait = 5 * 2 ** attempt
+            print(f"\n  rate-limited or server busy; retrying in {wait}s ({exc.__class__.__name__})")
+            time.sleep(wait)
 
 
 def locate(note: str, quote: str) -> list[int] | None:
@@ -129,14 +149,21 @@ def parse_response(raw: str, note: str) -> list[dict]:
     return out
 
 
+def cache_path(note_id: str, provider: str | None = None, model: str | None = None) -> Path:
+    provider = provider or os.environ.get("CHARTTRACE_PROVIDER", "gemini")
+    model = model or os.environ.get("CHARTTRACE_MODEL") or DEFAULT_MODELS[provider]
+    return CACHE_DIR / f"{provider}_{model}_{note_id}.json"
+
+
 def extract(note: str, note_id: str, provider: str | None = None, model: str | None = None,
             use_cache: bool = True) -> list[dict]:
     provider = provider or os.environ.get("CHARTTRACE_PROVIDER", "gemini")
-    cache = CACHE_DIR / f"{provider}_{model or 'default'}_{note_id}.json"
+    model = model or os.environ.get("CHARTTRACE_MODEL") or DEFAULT_MODELS[provider]
+    cache = cache_path(note_id, provider, model)
     if use_cache and cache.exists():
         raw = cache.read_text(encoding="utf-8")
     else:
-        raw = _call_llm(build_prompt(note), provider, model)
+        raw = _call_with_retry(build_prompt(note), provider, model)
         cache.parent.mkdir(parents=True, exist_ok=True)
         cache.write_text(raw, encoding="utf-8")
     return parse_response(raw, note)

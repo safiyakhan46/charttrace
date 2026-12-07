@@ -1,0 +1,140 @@
+{
+  "facts": [
+    {
+      "type": "condition",
+      "key": "afib",
+      "evidence": "atrial fibrillation",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "condition",
+      "key": "t2dm",
+      "evidence": "type II diabetes",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "condition",
+      "key": "ckd",
+      "evidence": "chronic kidney disease",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "condition",
+      "key": "hypertension",
+      "evidence": "HTN",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "condition",
+      "key": "gerd",
+      "evidence": "gastroesophageal reflux disease",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "metformin",
+      "evidence": "Metformin 850 mg once daily",
+      "dose": "850 mg",
+      "frequency": "once daily",
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "lisinopril",
+      "evidence": "Lisinopril 10 mg twice a day",
+      "dose": "10 mg",
+      "frequency": "twice daily",
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "amlodipine",
+      "evidence": "Amlodipine 10 mg QD",
+      "dose": "10 mg",
+      "frequency": "once daily",
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "apixaban",
+      "evidence": "Apixaban 2.5 mg QD",
+      "dose": "2.5 mg",
+      "frequency": "once daily",
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "omeprazole",
+      "evidence": "Omeprazole 40 mg QD",
+      "dose": "40 mg",
+      "frequency": "once daily",
+      "value": null
+    },
+    {
+      "type": "observation",
+      "key": "systolic_bp",
+      "evidence": "160",
+      "dose": null,
+      "frequency": null,
+      "value": 160
+    },
+    {
+      "type": "observation",
+      "key": "diastolic_bp",
+      "evidence": "72",
+      "dose": null,
+      "frequency": null,
+      "value": 72
+    },
+    {
+      "type": "observation",
+      "key": "heart_rate",
+      "evidence": "87",
+      "dose": null,
+      "frequency": null,
+      "value": 87
+    },
+    {
+      "type": "observation",
+      "key": "temperature",
+      "evidence": "37.0",
+      "dose": null,
+      "frequency": null,
+      "value": 37.0
+    },
+    {
+      "type": "observation",
+      "key": "spo2",
+      "evidence": "98%",
+      "dose": null,
+      "frequency": null,
+      "value": 98
+    },
+    {
+      "type": "observation",
+      "key": "hba1c",
+      "evidence": "9.6%",
+      "dose": null,
+      "frequency": null,
+      "value": 9.6
+    },
+    {
+      "type": "observation",
+      "key": "creatinine",
+      "evidence": "2.08",
+      "dose": null,
+      "frequency": null,
+      "value": 2.08
+    }
+  ]
+}

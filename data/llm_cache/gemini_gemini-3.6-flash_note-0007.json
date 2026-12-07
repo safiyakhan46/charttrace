@@ -1,0 +1,140 @@
+{
+  "facts": [
+    {
+      "type": "condition",
+      "key": "hypothyroidism",
+      "evidence": "hypothyroidism",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "condition",
+      "key": "hyperlipidemia",
+      "evidence": "hyperlipidemia",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "condition",
+      "key": "heart_failure",
+      "evidence": "CHF",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "condition",
+      "key": "t2dm",
+      "evidence": "T2DM",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "metformin",
+      "evidence": "Metformin 500 mg once daily",
+      "dose": "500 mg",
+      "frequency": "once daily",
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "insulin_glargine",
+      "evidence": "insulin glargine 20 units QHS",
+      "dose": "20 units",
+      "frequency": "at bedtime",
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "atorvastatin",
+      "evidence": "Atorvastatin 40 mg QD",
+      "dose": "40 mg",
+      "frequency": "once daily",
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "furosemide",
+      "evidence": "Furosemide 40 mg QD",
+      "dose": "40 mg",
+      "frequency": "once daily",
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "levothyroxine",
+      "evidence": "Levothyroxine 50 mcg twice a day",
+      "dose": "50 mcg",
+      "frequency": "twice daily",
+      "value": null
+    },
+    {
+      "type": "observation",
+      "key": "systolic_bp",
+      "evidence": "BP 129/81",
+      "dose": null,
+      "frequency": null,
+      "value": 129
+    },
+    {
+      "type": "observation",
+      "key": "diastolic_bp",
+      "evidence": "BP 129/81",
+      "dose": null,
+      "frequency": null,
+      "value": 81
+    },
+    {
+      "type": "observation",
+      "key": "heart_rate",
+      "evidence": "HR 88",
+      "dose": null,
+      "frequency": null,
+      "value": 88
+    },
+    {
+      "type": "observation",
+      "key": "temperature",
+      "evidence": "Temp 37.3 C",
+      "dose": null,
+      "frequency": null,
+      "value": 37.3
+    },
+    {
+      "type": "observation",
+      "key": "spo2",
+      "evidence": "SpO2 99%",
+      "dose": null,
+      "frequency": null,
+      "value": 99
+    },
+    {
+      "type": "observation",
+      "key": "hba1c",
+      "evidence": "HbA1c 10.4%",
+      "dose": null,
+      "frequency": null,
+      "value": 10.4
+    },
+    {
+      "type": "observation",
+      "key": "ldl",
+      "evidence": "LDL 81 mg/dL",
+      "dose": null,
+      "frequency": null,
+      "value": 81
+    },
+    {
+      "type": "observation",
+      "key": "tsh",
+      "evidence": "TSH 2.7 mIU/L",
+      "dose": null,
+      "frequency": null,
+      "value": 2.7
+    }
+  ]
+}

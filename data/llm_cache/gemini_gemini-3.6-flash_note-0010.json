@@ -1,0 +1,76 @@
+{
+  "facts": [
+    {
+      "type": "condition",
+      "key": "asthma",
+      "evidence": "asthma",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "condition",
+      "key": "copd",
+      "evidence": "chronic obstructive pulmonary disease",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "albuterol",
+      "evidence": "Albuterol 90 mcg PRN",
+      "dose": "90 mcg",
+      "frequency": "as needed",
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "tiotropium",
+      "evidence": "Tiotropium 18 mcg daily",
+      "dose": "18 mcg",
+      "frequency": "once daily",
+      "value": null
+    },
+    {
+      "type": "observation",
+      "key": "systolic_bp",
+      "evidence": "150/92",
+      "dose": null,
+      "frequency": null,
+      "value": 150
+    },
+    {
+      "type": "observation",
+      "key": "diastolic_bp",
+      "evidence": "150/92",
+      "dose": null,
+      "frequency": null,
+      "value": 92
+    },
+    {
+      "type": "observation",
+      "key": "heart_rate",
+      "evidence": "HR 95",
+      "dose": null,
+      "frequency": null,
+      "value": 95
+    },
+    {
+      "type": "observation",
+      "key": "temperature",
+      "evidence": "36.9 C",
+      "dose": null,
+      "frequency": null,
+      "value": 36.9
+    },
+    {
+      "type": "observation",
+      "key": "spo2",
+      "evidence": "98%",
+      "dose": null,
+      "frequency": null,
+      "value": 98
+    }
+  ]
+}

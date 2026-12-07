@@ -1,0 +1,47 @@
+{
+ "n_notes": 20,
+ "by_type": {
+  "condition": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "tp": 61,
+   "fp": 0,
+   "fn": 0
+  },
+  "medication": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "tp": 63,
+   "fp": 0,
+   "fn": 0
+  },
+  "observation": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "tp": 131,
+   "fp": 0,
+   "fn": 0
+  }
+ },
+ "overall": {
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "tp": 255,
+  "fp": 0,
+  "fn": 0
+ },
+ "attribute_accuracy": {
+  "dose": 1.0,
+  "frequency": 1.0,
+  "value": 1.0
+ },
+ "grounding_rate": 1.0,
+ "false_positive_causes": {},
+ "errors": [],
+ "invalid_fhir_bundles": 0,
+ "ungrounded_items_removed": 0
+}

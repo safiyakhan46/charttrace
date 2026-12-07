@@ -13,6 +13,14 @@ right.
 
 > Built for GenHacks 2026 (Healthcare & Environmental track). All patient data is synthetic.
 
+## Documentation
+
+- [Problem statement](docs/PROBLEM_STATEMENT.md): the problem, who it affects, objectives and success criteria
+- [System architecture](docs/ARCHITECTURE.md): layers, components, data model and FHIR mapping
+- [Process flows](docs/FLOW.md): extraction sequence, grounding decision, benchmark and reviewer flows
+
+![System architecture](docs/images/system-architecture.png)
+
 ## What it does
 
 - **Grounded extraction.** The LLM must quote its evidence verbatim; ChartTrace locates the quote itself and never
@@ -33,7 +41,11 @@ right.
 | Method | Condition F1 | Medication F1 | Observation F1 | Overall F1 | Dose acc. | Freq. acc. | Grounded |
 |---|---|---|---|---|---|---|---|
 | Rule-based baseline (dictionary + NegEx + regex) | 0.917 | 0.931 | 0.800 | 0.871 | 1.000 | 1.000 | 100% |
-| LLM + grounding | _TBD_ | _TBD_ | _TBD_ | _TBD_ | _TBD_ | _TBD_ | _TBD_ |
+| LLM, raw (Gemini 3.6 Flash) | _TBD_ | _TBD_ | _TBD_ | _TBD_ | _TBD_ | _TBD_ | _TBD_ |
+| LLM + grounding (Gemini 3.6 Flash) | _TBD_ | _TBD_ | _TBD_ | _TBD_ | _TBD_ | _TBD_ | _TBD_ |
+
+"Raw" scores everything the model returned; "+ grounding" drops values whose evidence cannot be found in the
+note, which is what enters the FHIR record. The gap between the two rows is the value of grounding.
 
 Baseline false positives come entirely from traps it cannot model: family history (129) and discontinued
 medications (102). Its missed observations come from prose-style vitals.
@@ -45,14 +57,17 @@ pip install -r requirements.txt
 python scripts/generate_data.py --n 200 --seed 7       # build the benchmark
 python scripts/run_benchmark.py --methods baseline      # score the baseline
 
-export GEMINI_API_KEY=...                               # free key from Google AI Studio
-python scripts/run_benchmark.py --methods baseline llm --limit 50
+# free key from Google AI Studio; on Windows PowerShell: $env:GEMINI_API_KEY="..."
+export GEMINI_API_KEY=...
+python scripts/run_benchmark.py --methods baseline llm --limit 20 --delay 5
 
 streamlit run app.py                                    # demo
 pytest -q                                               # tests
 ```
 
-LLM responses are cached in `data/llm_cache/`, so reruns are free and results are reproducible.
+LLM responses are cached in `data/llm_cache/`, so reruns are free and results are reproducible. Rate-limit errors
+are retried with backoff; if the daily quota runs out, rerun the same command later and it continues where it
+stopped. Default model: `gemini-3.6-flash` (override with `--model` or `CHARTTRACE_MODEL`).
 
 ## How it works
 
@@ -87,4 +102,4 @@ temporal reasoning (onset dates, medication changes) for longitudinal patient re
 ## Built with
 
 Python, Streamlit, pandas, [fhir.resources](https://github.com/nazrulworld/fhir.resources), Google Gemini API
-(`google-genai`), pytest. AI coding assistance (Claude) was used during development.
+(`google-genai`, Gemini 3.6 Flash), pytest. AI coding assistance (Claude) was used during development.

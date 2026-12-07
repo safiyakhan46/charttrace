@@ -1,0 +1,124 @@
+{
+  "facts": [
+    {
+      "type": "condition",
+      "key": "t2dm",
+      "evidence": "DM2",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "condition",
+      "key": "heart_failure",
+      "evidence": "CHF",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "condition",
+      "key": "hypertension",
+      "evidence": "hypertension",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "condition",
+      "key": "asthma",
+      "evidence": "asthma",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "metformin",
+      "evidence": "Metformin 500 mg QHS",
+      "dose": "500 mg",
+      "frequency": "at bedtime",
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "insulin_glargine",
+      "evidence": "insulin glargine 20 units once daily",
+      "dose": "20 units",
+      "frequency": "once daily",
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "amlodipine",
+      "evidence": "Amlodipine 5 mg nightly",
+      "dose": "5 mg",
+      "frequency": "at bedtime",
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "albuterol",
+      "evidence": "Albuterol 90 mcg as needed",
+      "dose": "90 mcg",
+      "frequency": "as needed",
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "furosemide",
+      "evidence": "Furosemide 40 mg every morning",
+      "dose": "40 mg",
+      "frequency": "once daily",
+      "value": null
+    },
+    {
+      "type": "observation",
+      "key": "systolic_bp",
+      "evidence": "146",
+      "dose": null,
+      "frequency": null,
+      "value": 146
+    },
+    {
+      "type": "observation",
+      "key": "diastolic_bp",
+      "evidence": "60",
+      "dose": null,
+      "frequency": null,
+      "value": 60
+    },
+    {
+      "type": "observation",
+      "key": "heart_rate",
+      "evidence": "75",
+      "dose": null,
+      "frequency": null,
+      "value": 75
+    },
+    {
+      "type": "observation",
+      "key": "temperature",
+      "evidence": "37.5",
+      "dose": null,
+      "frequency": null,
+      "value": 37.5
+    },
+    {
+      "type": "observation",
+      "key": "spo2",
+      "evidence": "98%",
+      "dose": null,
+      "frequency": null,
+      "value": 98
+    },
+    {
+      "type": "observation",
+      "key": "hba1c",
+      "evidence": "9.0%",
+      "dose": null,
+      "frequency": null,
+      "value": 9.0
+    }
+  ]
+}

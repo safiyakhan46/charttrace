@@ -1,0 +1,3745 @@
+{
+ "note-0000": [
+  {
+   "type": "condition",
+   "key": "hypothyroidism",
+   "system": "http://snomed.info/sct",
+   "code": "40930008",
+   "display": "Hypothyroidism",
+   "evidence": "hypothyroidism",
+   "span": [
+    135,
+    149
+   ],
+   "grounded": true
+  },
+  {
+   "type": "condition",
+   "key": "t2dm",
+   "system": "http://snomed.info/sct",
+   "code": "44054006",
+   "display": "Type 2 diabetes mellitus",
+   "evidence": "T2DM",
+   "span": [
+    151,
+    155
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "metformin",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "6809",
+   "display": "Metformin",
+   "dose": "500 mg",
+   "frequency": "once daily",
+   "evidence": "Metformin 500 mg daily",
+   "span": [
+    210,
+    232
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "insulin_glargine",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "274783",
+   "display": "Insulin glargine",
+   "dose": "20 units",
+   "frequency": "once daily",
+   "evidence": "insulin glargine 20 units once daily",
+   "span": [
+    235,
+    271
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "levothyroxine",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "10582",
+   "display": "Levothyroxine",
+   "dose": "50 mcg",
+   "frequency": "once daily",
+   "evidence": "Levothyroxine 50 mcg QD",
+   "span": [
+    274,
+    297
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "systolic_bp",
+   "system": "http://loinc.org",
+   "code": "8480-6",
+   "display": "Systolic blood pressure",
+   "value": 124.0,
+   "unit": "mm[Hg]",
+   "evidence": "124",
+   "span": [
+    395,
+    398
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "diastolic_bp",
+   "system": "http://loinc.org",
+   "code": "8462-4",
+   "display": "Diastolic blood pressure",
+   "value": 95.0,
+   "unit": "mm[Hg]",
+   "evidence": "95",
+   "span": [
+    404,
+    406
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "heart_rate",
+   "system": "http://loinc.org",
+   "code": "8867-4",
+   "display": "Heart rate",
+   "value": 98.0,
+   "unit": "/min",
+   "evidence": "98",
+   "span": [
+    414,
+    416
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "temperature",
+   "system": "http://loinc.org",
+   "code": "8310-5",
+   "display": "Body temperature",
+   "value": 36.5,
+   "unit": "Cel",
+   "evidence": "36.5",
+   "span": [
+    430,
+    434
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "spo2",
+   "system": "http://loinc.org",
+   "code": "59408-5",
+   "display": "Oxygen saturation by pulse oximetry",
+   "value": 99.0,
+   "unit": "%",
+   "evidence": "99",
+   "span": [
+    443,
+    445
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "hba1c",
+   "system": "http://loinc.org",
+   "code": "4548-4",
+   "display": "Hemoglobin A1c",
+   "value": 9.0,
+   "unit": "%",
+   "evidence": "9.0",
+   "span": [
+    468,
+    471
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "tsh",
+   "system": "http://loinc.org",
+   "code": "3016-3",
+   "display": "Thyrotropin [Units/volume] in Serum or Plasma",
+   "value": 4.7,
+   "unit": "m[IU]/L",
+   "evidence": "4.7",
+   "span": [
+    478,
+    481
+   ],
+   "grounded": true
+  }
+ ],
+ "note-0001": [
+  {
+   "type": "condition",
+   "key": "asthma",
+   "system": "http://snomed.info/sct",
+   "code": "195967001",
+   "display": "Asthma",
+   "evidence": "asthma",
+   "span": [
+    182,
+    188
+   ],
+   "grounded": true
+  },
+  {
+   "type": "condition",
+   "key": "hyperlipidemia",
+   "system": "http://snomed.info/sct",
+   "code": "55822004",
+   "display": "Hyperlipidemia",
+   "evidence": "HLD",
+   "span": [
+    190,
+    193
+   ],
+   "grounded": true
+  },
+  {
+   "type": "condition",
+   "key": "t2dm",
+   "system": "http://snomed.info/sct",
+   "code": "44054006",
+   "display": "Type 2 diabetes mellitus",
+   "evidence": "type II diabetes",
+   "span": [
+    195,
+    211
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "metformin",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "6809",
+   "display": "Metformin",
+   "dose": "1000 mg",
+   "frequency": "twice daily",
+   "evidence": "Metformin",
+   "span": [
+    267,
+    276
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "insulin_glargine",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "274783",
+   "display": "Insulin glargine",
+   "dose": "20 units",
+   "frequency": "at bedtime",
+   "evidence": "insulin glargine",
+   "span": [
+    299,
+    315
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "albuterol",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "435",
+   "display": "Albuterol",
+   "dose": "90 mcg",
+   "frequency": "as needed",
+   "evidence": "Albuterol",
+   "span": [
+    335,
+    344
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "systolic_bp",
+   "system": "http://loinc.org",
+   "code": "8480-6",
+   "display": "Systolic blood pressure",
+   "value": 165.0,
+   "unit": "mm[Hg]",
+   "evidence": "165",
+   "span": [
+    368,
+    371
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "diastolic_bp",
+   "system": "http://loinc.org",
+   "code": "8462-4",
+   "display": "Diastolic blood pressure",
+   "value": 77.0,
+   "unit": "mm[Hg]",
+   "evidence": "77",
+   "span": [
+    372,
+    374
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "heart_rate",
+   "system": "http://loinc.org",
+   "code": "8867-4",
+   "display": "Heart rate",
+   "value": 85.0,
+   "unit": "/min",
+   "evidence": "85",
+   "span": [
+    379,
+    381
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "temperature",
+   "system": "http://loinc.org",
+   "code": "8310-5",
+   "display": "Body temperature",
+   "value": 37.4,
+   "unit": "Cel",
+   "evidence": "37.4",
+   "span": [
+    388,
+    392
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "spo2",
+   "system": "http://loinc.org",
+   "code": "59408-5",
+   "display": "Oxygen saturation by pulse oximetry",
+   "value": 95.0,
+   "unit": "%",
+   "evidence": "95%",
+   "span": [
+    401,
+    404
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "hba1c",
+   "system": "http://loinc.org",
+   "code": "4548-4",
+   "display": "Hemoglobin A1c",
+   "value": 9.0,
+   "unit": "%",
+   "evidence": "9.0%",
+   "span": [
+    431,
+    435
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "ldl",
+   "system": "http://loinc.org",
+   "code": "13457-7",
+   "display": "LDL cholesterol (calculated)",
+   "value": 132.0,
+   "unit": "mg/dL",
+   "evidence": "132",
+   "span": [
+    443,
+    446
+   ],
+   "grounded": true
+  }
+ ],
+ "note-0002": [
+  {
+   "type": "condition",
+   "key": "heart_failure",
+   "system": "http://snomed.info/sct",
+   "code": "84114007",
+   "display": "Heart failure",
+   "evidence": "CHF",
+   "span": [
+    176,
+    179
+   ],
+   "grounded": true
+  },
+  {
+   "type": "condition",
+   "key": "hypertension",
+   "system": "http://snomed.info/sct",
+   "code": "38341003",
+   "display": "Essential hypertension",
+   "evidence": "high blood pressure",
+   "span": [
+    181,
+    200
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "lisinopril",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "29046",
+   "display": "Lisinopril",
+   "dose": "20 mg",
+   "frequency": "at bedtime",
+   "evidence": "Lisinopril 20 mg QHS",
+   "span": [
+    245,
+    265
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "amlodipine",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "17767",
+   "display": "Amlodipine",
+   "dose": "10 mg",
+   "frequency": "once daily",
+   "evidence": "Amlodipine 10 mg once daily",
+   "span": [
+    268,
+    295
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "furosemide",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "4603",
+   "display": "Furosemide",
+   "dose": "20 mg",
+   "frequency": "once daily",
+   "evidence": "Furosemide 20 mg once daily",
+   "span": [
+    298,
+    325
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "systolic_bp",
+   "system": "http://loinc.org",
+   "code": "8480-6",
+   "display": "Systolic blood pressure",
+   "value": 156.0,
+   "unit": "mm[Hg]",
+   "evidence": "156",
+   "span": [
+    395,
+    398
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "diastolic_bp",
+   "system": "http://loinc.org",
+   "code": "8462-4",
+   "display": "Diastolic blood pressure",
+   "value": 97.0,
+   "unit": "mm[Hg]",
+   "evidence": "97",
+   "span": [
+    399,
+    401
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "heart_rate",
+   "system": "http://loinc.org",
+   "code": "8867-4",
+   "display": "Heart rate",
+   "value": 66.0,
+   "unit": "/min",
+   "evidence": "66",
+   "span": [
+    406,
+    408
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "temperature",
+   "system": "http://loinc.org",
+   "code": "8310-5",
+   "display": "Body temperature",
+   "value": 36.6,
+   "unit": "Cel",
+   "evidence": "36.6",
+   "span": [
+    415,
+    419
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "spo2",
+   "system": "http://loinc.org",
+   "code": "59408-5",
+   "display": "Oxygen saturation by pulse oximetry",
+   "value": 95.0,
+   "unit": "%",
+   "evidence": "95%",
+   "span": [
+    428,
+    431
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "creatinine",
+   "system": "http://loinc.org",
+   "code": "2160-0",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "value": 2.7,
+   "unit": "mg/dL",
+   "evidence": "2.7",
+   "span": [
+    454,
+    457
+   ],
+   "grounded": true
+  }
+ ],
+ "note-0003": [
+  {
+   "type": "condition",
+   "key": "copd",
+   "system": "http://snomed.info/sct",
+   "code": "13645005",
+   "display": "Chronic obstructive pulmonary disease",
+   "evidence": "COPD",
+   "span": [
+    147,
+    151
+   ],
+   "grounded": true
+  },
+  {
+   "type": "condition",
+   "key": "gerd",
+   "system": "http://snomed.info/sct",
+   "code": "235595009",
+   "display": "Gastro-oesophageal reflux disease",
+   "evidence": "gastroesophageal reflux disease",
+   "span": [
+    153,
+    184
+   ],
+   "grounded": true
+  },
+  {
+   "type": "condition",
+   "key": "hypothyroidism",
+   "system": "http://snomed.info/sct",
+   "code": "40930008",
+   "display": "Hypothyroidism",
+   "evidence": "hypothyroidism",
+   "span": [
+    186,
+    200
+   ],
+   "grounded": true
+  },
+  {
+   "type": "condition",
+   "key": "hypertension",
+   "system": "http://snomed.info/sct",
+   "code": "38341003",
+   "display": "Essential hypertension",
+   "evidence": "HTN",
+   "span": [
+    202,
+    205
+   ],
+   "grounded": true
+  },
+  {
+   "type": "condition",
+   "key": "hyperlipidemia",
+   "system": "http://snomed.info/sct",
+   "code": "55822004",
+   "display": "Hyperlipidemia",
+   "evidence": "hyperlipidemia",
+   "span": [
+    853,
+    867
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "lisinopril",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "29046",
+   "display": "Lisinopril",
+   "dose": "20 mg",
+   "frequency": "once daily",
+   "evidence": "Lisinopril 20 mg daily",
+   "span": [
+    304,
+    326
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "amlodipine",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "17767",
+   "display": "Amlodipine",
+   "dose": "10 mg",
+   "frequency": "at bedtime",
+   "evidence": "Amlodipine 10 mg QHS",
+   "span": [
+    329,
+    349
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "atorvastatin",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "83367",
+   "display": "Atorvastatin",
+   "dose": "40 mg",
+   "frequency": "twice daily",
+   "evidence": "Atorvastatin 40 mg BID",
+   "span": [
+    352,
+    374
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "tiotropium",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "274535",
+   "display": "Tiotropium",
+   "dose": "18 mcg",
+   "frequency": "once daily",
+   "evidence": "Tiotropium 18 mcg QD",
+   "span": [
+    377,
+    397
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "levothyroxine",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "10582",
+   "display": "Levothyroxine",
+   "dose": "100 mcg",
+   "frequency": "twice daily",
+   "evidence": "Levothyroxine 100 mcg twice daily",
+   "span": [
+    400,
+    433
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "omeprazole",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "7646",
+   "display": "Omeprazole",
+   "dose": "20 mg",
+   "frequency": "once daily",
+   "evidence": "Omeprazole 20 mg once daily",
+   "span": [
+    436,
+    463
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "systolic_bp",
+   "system": "http://loinc.org",
+   "code": "8480-6",
+   "display": "Systolic blood pressure",
+   "value": 158.0,
+   "unit": "mm[Hg]",
+   "evidence": "158",
+   "span": [
+    500,
+    503
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "diastolic_bp",
+   "system": "http://loinc.org",
+   "code": "8462-4",
+   "display": "Diastolic blood pressure",
+   "value": 83.0,
+   "unit": "mm[Hg]",
+   "evidence": "83",
+   "span": [
+    509,
+    511
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "heart_rate",
+   "system": "http://loinc.org",
+   "code": "8867-4",
+   "display": "Heart rate",
+   "value": 64.0,
+   "unit": "/min",
+   "evidence": "64 bpm",
+   "span": [
+    524,
+    530
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "temperature",
+   "system": "http://loinc.org",
+   "code": "8310-5",
+   "display": "Body temperature",
+   "value": 37.4,
+   "unit": "Cel",
+   "evidence": "37.4 C",
+   "span": [
+    544,
+    550
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "spo2",
+   "system": "http://loinc.org",
+   "code": "59408-5",
+   "display": "Oxygen saturation by pulse oximetry",
+   "value": 90.0,
+   "unit": "%",
+   "evidence": "90%",
+   "span": [
+    570,
+    573
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "ldl",
+   "system": "http://loinc.org",
+   "code": "13457-7",
+   "display": "LDL cholesterol (calculated)",
+   "value": 117.0,
+   "unit": "mg/dL",
+   "evidence": "117 mg/dL",
+   "span": [
+    594,
+    603
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "tsh",
+   "system": "http://loinc.org",
+   "code": "3016-3",
+   "display": "Thyrotropin [Units/volume] in Serum or Plasma",
+   "value": 5.0,
+   "unit": "m[IU]/L",
+   "evidence": "5.0 mIU/L",
+   "span": [
+    609,
+    618
+   ],
+   "grounded": true
+  }
+ ],
+ "note-0004": [
+  {
+   "type": "condition",
+   "key": "hypothyroidism",
+   "system": "http://snomed.info/sct",
+   "code": "40930008",
+   "display": "Hypothyroidism",
+   "evidence": "hypothyroidism",
+   "span": [
+    178,
+    192
+   ],
+   "grounded": true
+  },
+  {
+   "type": "condition",
+   "key": "heart_failure",
+   "system": "http://snomed.info/sct",
+   "code": "84114007",
+   "display": "Heart failure",
+   "evidence": "congestive heart failure",
+   "span": [
+    194,
+    218
+   ],
+   "grounded": true
+  },
+  {
+   "type": "condition",
+   "key": "afib",
+   "system": "http://snomed.info/sct",
+   "code": "49436004",
+   "display": "Atrial fibrillation",
+   "evidence": "AFib",
+   "span": [
+    220,
+    224
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "apixaban",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "1364430",
+   "display": "Apixaban",
+   "dose": "2.5 mg",
+   "frequency": "once daily",
+   "evidence": "Apixaban 2.5 mg QD",
+   "span": [
+    283,
+    301
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "levothyroxine",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "10582",
+   "display": "Levothyroxine",
+   "dose": "50 mcg",
+   "frequency": "at bedtime",
+   "evidence": "Levothyroxine 50 mcg nightly",
+   "span": [
+    304,
+    332
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "systolic_bp",
+   "system": "http://loinc.org",
+   "code": "8480-6",
+   "display": "Systolic blood pressure",
+   "value": 144.0,
+   "unit": "mm[Hg]",
+   "evidence": "144",
+   "span": [
+    369,
+    372
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "diastolic_bp",
+   "system": "http://loinc.org",
+   "code": "8462-4",
+   "display": "Diastolic blood pressure",
+   "value": 60.0,
+   "unit": "mm[Hg]",
+   "evidence": "60",
+   "span": [
+    378,
+    380
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "heart_rate",
+   "system": "http://loinc.org",
+   "code": "8867-4",
+   "display": "Heart rate",
+   "value": 85.0,
+   "unit": "/min",
+   "evidence": "85 bpm",
+   "span": [
+    388,
+    394
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "temperature",
+   "system": "http://loinc.org",
+   "code": "8310-5",
+   "display": "Body temperature",
+   "value": 37.7,
+   "unit": "Cel",
+   "evidence": "37.7 C",
+   "span": [
+    408,
+    414
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "spo2",
+   "system": "http://loinc.org",
+   "code": "59408-5",
+   "display": "Oxygen saturation by pulse oximetry",
+   "value": 97.0,
+   "unit": "%",
+   "evidence": "97%",
+   "span": [
+    434,
+    437
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "tsh",
+   "system": "http://loinc.org",
+   "code": "3016-3",
+   "display": "Thyrotropin [Units/volume] in Serum or Plasma",
+   "value": 1.9,
+   "unit": "m[IU]/L",
+   "evidence": "1.9 mIU/L",
+   "span": [
+    456,
+    465
+   ],
+   "grounded": true
+  }
+ ],
+ "note-0005": [
+  {
+   "type": "condition",
+   "key": "asthma",
+   "system": "http://snomed.info/sct",
+   "code": "195967001",
+   "display": "Asthma",
+   "evidence": "asthma",
+   "span": [
+    200,
+    206
+   ],
+   "grounded": true
+  },
+  {
+   "type": "condition",
+   "key": "gerd",
+   "system": "http://snomed.info/sct",
+   "code": "235595009",
+   "display": "Gastro-oesophageal reflux disease",
+   "evidence": "GERD",
+   "span": [
+    208,
+    212
+   ],
+   "grounded": true
+  },
+  {
+   "type": "condition",
+   "key": "hypertension",
+   "system": "http://snomed.info/sct",
+   "code": "38341003",
+   "display": "Essential hypertension",
+   "evidence": "hypertension",
+   "span": [
+    214,
+    226
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "lisinopril",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "29046",
+   "display": "Lisinopril",
+   "dose": "10 mg",
+   "frequency": "once daily",
+   "evidence": "Lisinopril 10 mg every morning",
+   "span": [
+    252,
+    282
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "albuterol",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "435",
+   "display": "Albuterol",
+   "dose": "90 mcg",
+   "frequency": "as needed",
+   "evidence": "Albuterol 90 mcg PRN",
+   "span": [
+    285,
+    305
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "omeprazole",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "7646",
+   "display": "Omeprazole",
+   "dose": "20 mg",
+   "frequency": "twice daily",
+   "evidence": "Omeprazole 20 mg BID",
+   "span": [
+    308,
+    328
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "systolic_bp",
+   "system": "http://loinc.org",
+   "code": "8480-6",
+   "display": "Systolic blood pressure",
+   "value": 145.0,
+   "unit": "mm[Hg]",
+   "evidence": "145",
+   "span": [
+    402,
+    405
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "diastolic_bp",
+   "system": "http://loinc.org",
+   "code": "8462-4",
+   "display": "Diastolic blood pressure",
+   "value": 76.0,
+   "unit": "mm[Hg]",
+   "evidence": "76",
+   "span": [
+    406,
+    408
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "heart_rate",
+   "system": "http://loinc.org",
+   "code": "8867-4",
+   "display": "Heart rate",
+   "value": 89.0,
+   "unit": "/min",
+   "evidence": "89",
+   "span": [
+    413,
+    415
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "temperature",
+   "system": "http://loinc.org",
+   "code": "8310-5",
+   "display": "Body temperature",
+   "value": 36.9,
+   "unit": "Cel",
+   "evidence": "36.9",
+   "span": [
+    422,
+    426
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "spo2",
+   "system": "http://loinc.org",
+   "code": "59408-5",
+   "display": "Oxygen saturation by pulse oximetry",
+   "value": 96.0,
+   "unit": "%",
+   "evidence": "96%",
+   "span": [
+    435,
+    438
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "creatinine",
+   "system": "http://loinc.org",
+   "code": "2160-0",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "value": 2.09,
+   "unit": "mg/dL",
+   "evidence": "2.09",
+   "span": [
+    461,
+    465
+   ],
+   "grounded": true
+  }
+ ],
+ "note-0006": [
+  {
+   "type": "condition",
+   "key": "heart_failure",
+   "system": "http://snomed.info/sct",
+   "code": "84114007",
+   "display": "Heart failure",
+   "evidence": "congestive heart failure",
+   "span": [
+    138,
+    162
+   ],
+   "grounded": true
+  },
+  {
+   "type": "condition",
+   "key": "asthma",
+   "system": "http://snomed.info/sct",
+   "code": "195967001",
+   "display": "Asthma",
+   "evidence": "asthma",
+   "span": [
+    164,
+    170
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "albuterol",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "435",
+   "display": "Albuterol",
+   "dose": "90 mcg",
+   "frequency": "as needed",
+   "evidence": "Albuterol 90 mcg PRN",
+   "span": [
+    249,
+    269
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "furosemide",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "4603",
+   "display": "Furosemide",
+   "dose": "20 mg",
+   "frequency": "once daily",
+   "evidence": "Furosemide 20 mg QD",
+   "span": [
+    272,
+    291
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "systolic_bp",
+   "system": "http://loinc.org",
+   "code": "8480-6",
+   "display": "Systolic blood pressure",
+   "value": 133.0,
+   "unit": "mm[Hg]",
+   "evidence": "133/95",
+   "span": [
+    365,
+    371
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "diastolic_bp",
+   "system": "http://loinc.org",
+   "code": "8462-4",
+   "display": "Diastolic blood pressure",
+   "value": 95.0,
+   "unit": "mm[Hg]",
+   "evidence": "133/95",
+   "span": [
+    365,
+    371
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "heart_rate",
+   "system": "http://loinc.org",
+   "code": "8867-4",
+   "display": "Heart rate",
+   "value": 56.0,
+   "unit": "/min",
+   "evidence": "HR 56",
+   "span": [
+    373,
+    378
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "temperature",
+   "system": "http://loinc.org",
+   "code": "8310-5",
+   "display": "Body temperature",
+   "value": 37.5,
+   "unit": "Cel",
+   "evidence": "37.5 C",
+   "span": [
+    385,
+    391
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "spo2",
+   "system": "http://loinc.org",
+   "code": "59408-5",
+   "display": "Oxygen saturation by pulse oximetry",
+   "value": 95.0,
+   "unit": "%",
+   "evidence": "SpO2 95%",
+   "span": [
+    393,
+    401
+   ],
+   "grounded": true
+  }
+ ],
+ "note-0007": [
+  {
+   "type": "condition",
+   "key": "hypothyroidism",
+   "system": "http://snomed.info/sct",
+   "code": "40930008",
+   "display": "Hypothyroidism",
+   "evidence": "hypothyroidism",
+   "span": [
+    187,
+    201
+   ],
+   "grounded": true
+  },
+  {
+   "type": "condition",
+   "key": "hyperlipidemia",
+   "system": "http://snomed.info/sct",
+   "code": "55822004",
+   "display": "Hyperlipidemia",
+   "evidence": "hyperlipidemia",
+   "span": [
+    203,
+    217
+   ],
+   "grounded": true
+  },
+  {
+   "type": "condition",
+   "key": "heart_failure",
+   "system": "http://snomed.info/sct",
+   "code": "84114007",
+   "display": "Heart failure",
+   "evidence": "CHF",
+   "span": [
+    219,
+    222
+   ],
+   "grounded": true
+  },
+  {
+   "type": "condition",
+   "key": "t2dm",
+   "system": "http://snomed.info/sct",
+   "code": "44054006",
+   "display": "Type 2 diabetes mellitus",
+   "evidence": "T2DM",
+   "span": [
+    224,
+    228
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "metformin",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "6809",
+   "display": "Metformin",
+   "dose": "500 mg",
+   "frequency": "once daily",
+   "evidence": "Metformin 500 mg once daily",
+   "span": [
+    286,
+    313
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "insulin_glargine",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "274783",
+   "display": "Insulin glargine",
+   "dose": "20 units",
+   "frequency": "at bedtime",
+   "evidence": "insulin glargine 20 units QHS",
+   "span": [
+    316,
+    345
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "atorvastatin",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "83367",
+   "display": "Atorvastatin",
+   "dose": "40 mg",
+   "frequency": "once daily",
+   "evidence": "Atorvastatin 40 mg QD",
+   "span": [
+    348,
+    369
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "furosemide",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "4603",
+   "display": "Furosemide",
+   "dose": "40 mg",
+   "frequency": "once daily",
+   "evidence": "Furosemide 40 mg QD",
+   "span": [
+    372,
+    391
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "levothyroxine",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "10582",
+   "display": "Levothyroxine",
+   "dose": "50 mcg",
+   "frequency": "twice daily",
+   "evidence": "Levothyroxine 50 mcg twice a day",
+   "span": [
+    394,
+    426
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "systolic_bp",
+   "system": "http://loinc.org",
+   "code": "8480-6",
+   "display": "Systolic blood pressure",
+   "value": 129.0,
+   "unit": "mm[Hg]",
+   "evidence": "BP 129/81",
+   "span": [
+    491,
+    500
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "diastolic_bp",
+   "system": "http://loinc.org",
+   "code": "8462-4",
+   "display": "Diastolic blood pressure",
+   "value": 81.0,
+   "unit": "mm[Hg]",
+   "evidence": "BP 129/81",
+   "span": [
+    491,
+    500
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "heart_rate",
+   "system": "http://loinc.org",
+   "code": "8867-4",
+   "display": "Heart rate",
+   "value": 88.0,
+   "unit": "/min",
+   "evidence": "HR 88",
+   "span": [
+    502,
+    507
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "temperature",
+   "system": "http://loinc.org",
+   "code": "8310-5",
+   "display": "Body temperature",
+   "value": 37.3,
+   "unit": "Cel",
+   "evidence": "Temp 37.3 C",
+   "span": [
+    509,
+    520
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "spo2",
+   "system": "http://loinc.org",
+   "code": "59408-5",
+   "display": "Oxygen saturation by pulse oximetry",
+   "value": 99.0,
+   "unit": "%",
+   "evidence": "SpO2 99%",
+   "span": [
+    522,
+    530
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "hba1c",
+   "system": "http://loinc.org",
+   "code": "4548-4",
+   "display": "Hemoglobin A1c",
+   "value": 10.4,
+   "unit": "%",
+   "evidence": "HbA1c 10.4%",
+   "span": [
+    550,
+    561
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "ldl",
+   "system": "http://loinc.org",
+   "code": "13457-7",
+   "display": "LDL cholesterol (calculated)",
+   "value": 81.0,
+   "unit": "mg/dL",
+   "evidence": "LDL 81 mg/dL",
+   "span": [
+    563,
+    575
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "tsh",
+   "system": "http://loinc.org",
+   "code": "3016-3",
+   "display": "Thyrotropin [Units/volume] in Serum or Plasma",
+   "value": 2.7,
+   "unit": "m[IU]/L",
+   "evidence": "TSH 2.7 mIU/L",
+   "span": [
+    577,
+    590
+   ],
+   "grounded": true
+  }
+ ],
+ "note-0008": [
+  {
+   "type": "condition",
+   "key": "afib",
+   "system": "http://snomed.info/sct",
+   "code": "49436004",
+   "display": "Atrial fibrillation",
+   "evidence": "atrial fibrillation",
+   "span": [
+    165,
+    184
+   ],
+   "grounded": true
+  },
+  {
+   "type": "condition",
+   "key": "t2dm",
+   "system": "http://snomed.info/sct",
+   "code": "44054006",
+   "display": "Type 2 diabetes mellitus",
+   "evidence": "type II diabetes",
+   "span": [
+    186,
+    202
+   ],
+   "grounded": true
+  },
+  {
+   "type": "condition",
+   "key": "ckd",
+   "system": "http://snomed.info/sct",
+   "code": "709044004",
+   "display": "Chronic kidney disease",
+   "evidence": "chronic kidney disease",
+   "span": [
+    204,
+    226
+   ],
+   "grounded": true
+  },
+  {
+   "type": "condition",
+   "key": "hypertension",
+   "system": "http://snomed.info/sct",
+   "code": "38341003",
+   "display": "Essential hypertension",
+   "evidence": "HTN",
+   "span": [
+    228,
+    231
+   ],
+   "grounded": true
+  },
+  {
+   "type": "condition",
+   "key": "gerd",
+   "system": "http://snomed.info/sct",
+   "code": "235595009",
+   "display": "Gastro-oesophageal reflux disease",
+   "evidence": "gastroesophageal reflux disease",
+   "span": [
+    233,
+    264
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "metformin",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "6809",
+   "display": "Metformin",
+   "dose": "850 mg",
+   "frequency": "once daily",
+   "evidence": "Metformin 850 mg once daily",
+   "span": [
+    353,
+    380
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "lisinopril",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "29046",
+   "display": "Lisinopril",
+   "dose": "10 mg",
+   "frequency": "twice daily",
+   "evidence": "Lisinopril 10 mg twice a day",
+   "span": [
+    383,
+    411
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "amlodipine",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "17767",
+   "display": "Amlodipine",
+   "dose": "10 mg",
+   "frequency": "once daily",
+   "evidence": "Amlodipine 10 mg QD",
+   "span": [
+    414,
+    433
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "apixaban",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "1364430",
+   "display": "Apixaban",
+   "dose": "2.5 mg",
+   "frequency": "once daily",
+   "evidence": "Apixaban 2.5 mg QD",
+   "span": [
+    436,
+    454
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "omeprazole",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "7646",
+   "display": "Omeprazole",
+   "dose": "40 mg",
+   "frequency": "once daily",
+   "evidence": "Omeprazole 40 mg QD",
+   "span": [
+    457,
+    476
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "systolic_bp",
+   "system": "http://loinc.org",
+   "code": "8480-6",
+   "display": "Systolic blood pressure",
+   "value": 160.0,
+   "unit": "mm[Hg]",
+   "evidence": "160",
+   "span": [
+    552,
+    555
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "diastolic_bp",
+   "system": "http://loinc.org",
+   "code": "8462-4",
+   "display": "Diastolic blood pressure",
+   "value": 72.0,
+   "unit": "mm[Hg]",
+   "evidence": "72",
+   "span": [
+    556,
+    558
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "heart_rate",
+   "system": "http://loinc.org",
+   "code": "8867-4",
+   "display": "Heart rate",
+   "value": 87.0,
+   "unit": "/min",
+   "evidence": "87",
+   "span": [
+    563,
+    565
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "temperature",
+   "system": "http://loinc.org",
+   "code": "8310-5",
+   "display": "Body temperature",
+   "value": 37.0,
+   "unit": "Cel",
+   "evidence": "37.0",
+   "span": [
+    572,
+    576
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "spo2",
+   "system": "http://loinc.org",
+   "code": "59408-5",
+   "display": "Oxygen saturation by pulse oximetry",
+   "value": 98.0,
+   "unit": "%",
+   "evidence": "98%",
+   "span": [
+    585,
+    588
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "hba1c",
+   "system": "http://loinc.org",
+   "code": "4548-4",
+   "display": "Hemoglobin A1c",
+   "value": 9.6,
+   "unit": "%",
+   "evidence": "9.6%",
+   "span": [
+    615,
+    619
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "creatinine",
+   "system": "http://loinc.org",
+   "code": "2160-0",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "value": 2.08,
+   "unit": "mg/dL",
+   "evidence": "2.08",
+   "span": [
+    624,
+    628
+   ],
+   "grounded": true
+  }
+ ],
+ "note-0009": [
+  {
+   "type": "condition",
+   "key": "asthma",
+   "system": "http://snomed.info/sct",
+   "code": "195967001",
+   "display": "Asthma",
+   "evidence": "asthma",
+   "span": [
+    158,
+    164
+   ],
+   "grounded": true
+  },
+  {
+   "type": "condition",
+   "key": "hypertension",
+   "system": "http://snomed.info/sct",
+   "code": "38341003",
+   "display": "Essential hypertension",
+   "evidence": "high blood pressure",
+   "span": [
+    166,
+    185
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "lisinopril",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "29046",
+   "display": "Lisinopril",
+   "dose": "20 mg",
+   "frequency": "once daily",
+   "evidence": "Lisinopril 20 mg once daily",
+   "span": [
+    260,
+    287
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "amlodipine",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "17767",
+   "display": "Amlodipine",
+   "dose": "10 mg",
+   "frequency": "at bedtime",
+   "evidence": "Amlodipine 10 mg at bedtime",
+   "span": [
+    290,
+    317
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "albuterol",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "435",
+   "display": "Albuterol",
+   "dose": "90 mcg",
+   "frequency": "as needed",
+   "evidence": "Albuterol 90 mcg as needed",
+   "span": [
+    320,
+    346
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "systolic_bp",
+   "system": "http://loinc.org",
+   "code": "8480-6",
+   "display": "Systolic blood pressure",
+   "value": 160.0,
+   "unit": "mm[Hg]",
+   "evidence": "160/80",
+   "span": [
+    359,
+    365
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "diastolic_bp",
+   "system": "http://loinc.org",
+   "code": "8462-4",
+   "display": "Diastolic blood pressure",
+   "value": 80.0,
+   "unit": "mm[Hg]",
+   "evidence": "160/80",
+   "span": [
+    359,
+    365
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "heart_rate",
+   "system": "http://loinc.org",
+   "code": "8867-4",
+   "display": "Heart rate",
+   "value": 70.0,
+   "unit": "/min",
+   "evidence": "HR 70",
+   "span": [
+    367,
+    372
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "temperature",
+   "system": "http://loinc.org",
+   "code": "8310-5",
+   "display": "Body temperature",
+   "value": 36.3,
+   "unit": "Cel",
+   "evidence": "Temp 36.3 C",
+   "span": [
+    374,
+    385
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "spo2",
+   "system": "http://loinc.org",
+   "code": "59408-5",
+   "display": "Oxygen saturation by pulse oximetry",
+   "value": 97.0,
+   "unit": "%",
+   "evidence": "SpO2 97%",
+   "span": [
+    387,
+    395
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "creatinine",
+   "system": "http://loinc.org",
+   "code": "2160-0",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "value": 0.88,
+   "unit": "mg/dL",
+   "evidence": "Cr 0.88 mg/dL",
+   "span": [
+    415,
+    428
+   ],
+   "grounded": true
+  }
+ ],
+ "note-0010": [
+  {
+   "type": "condition",
+   "key": "asthma",
+   "system": "http://snomed.info/sct",
+   "code": "195967001",
+   "display": "Asthma",
+   "evidence": "asthma",
+   "span": [
+    179,
+    185
+   ],
+   "grounded": true
+  },
+  {
+   "type": "condition",
+   "key": "copd",
+   "system": "http://snomed.info/sct",
+   "code": "13645005",
+   "display": "Chronic obstructive pulmonary disease",
+   "evidence": "chronic obstructive pulmonary disease",
+   "span": [
+    187,
+    224
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "albuterol",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "435",
+   "display": "Albuterol",
+   "dose": "90 mcg",
+   "frequency": "as needed",
+   "evidence": "Albuterol 90 mcg PRN",
+   "span": [
+    250,
+    270
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "tiotropium",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "274535",
+   "display": "Tiotropium",
+   "dose": "18 mcg",
+   "frequency": "once daily",
+   "evidence": "Tiotropium 18 mcg daily",
+   "span": [
+    273,
+    296
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "systolic_bp",
+   "system": "http://loinc.org",
+   "code": "8480-6",
+   "display": "Systolic blood pressure",
+   "value": 150.0,
+   "unit": "mm[Hg]",
+   "evidence": "150/92",
+   "span": [
+    309,
+    315
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "diastolic_bp",
+   "system": "http://loinc.org",
+   "code": "8462-4",
+   "display": "Diastolic blood pressure",
+   "value": 92.0,
+   "unit": "mm[Hg]",
+   "evidence": "150/92",
+   "span": [
+    309,
+    315
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "heart_rate",
+   "system": "http://loinc.org",
+   "code": "8867-4",
+   "display": "Heart rate",
+   "value": 95.0,
+   "unit": "/min",
+   "evidence": "HR 95",
+   "span": [
+    317,
+    322
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "temperature",
+   "system": "http://loinc.org",
+   "code": "8310-5",
+   "display": "Body temperature",
+   "value": 36.9,
+   "unit": "Cel",
+   "evidence": "36.9 C",
+   "span": [
+    329,
+    335
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "spo2",
+   "system": "http://loinc.org",
+   "code": "59408-5",
+   "display": "Oxygen saturation by pulse oximetry",
+   "value": 98.0,
+   "unit": "%",
+   "evidence": "98%",
+   "span": [
+    342,
+    345
+   ],
+   "grounded": true
+  }
+ ],
+ "note-0011": [
+  {
+   "type": "condition",
+   "key": "t2dm",
+   "system": "http://snomed.info/sct",
+   "code": "44054006",
+   "display": "Type 2 diabetes mellitus",
+   "evidence": "type 2 diabetes",
+   "span": [
+    145,
+    160
+   ],
+   "grounded": true
+  },
+  {
+   "type": "condition",
+   "key": "copd",
+   "system": "http://snomed.info/sct",
+   "code": "13645005",
+   "display": "Chronic obstructive pulmonary disease",
+   "evidence": "COPD",
+   "span": [
+    162,
+    166
+   ],
+   "grounded": true
+  },
+  {
+   "type": "condition",
+   "key": "heart_failure",
+   "system": "http://snomed.info/sct",
+   "code": "84114007",
+   "display": "Heart failure",
+   "evidence": "congestive heart failure",
+   "span": [
+    168,
+    192
+   ],
+   "grounded": true
+  },
+  {
+   "type": "condition",
+   "key": "ckd",
+   "system": "http://snomed.info/sct",
+   "code": "709044004",
+   "display": "Chronic kidney disease",
+   "evidence": "CKD",
+   "span": [
+    194,
+    197
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "metformin",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "6809",
+   "display": "Metformin",
+   "dose": "850 mg",
+   "frequency": "at bedtime",
+   "evidence": "Metformin 850 mg at bedtime",
+   "span": [
+    277,
+    304
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "insulin_glargine",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "274783",
+   "display": "Insulin glargine",
+   "dose": "20 units",
+   "frequency": "twice daily",
+   "evidence": "insulin glargine 20 units BID",
+   "span": [
+    307,
+    336
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "tiotropium",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "274535",
+   "display": "Tiotropium",
+   "dose": "18 mcg",
+   "frequency": "once daily",
+   "evidence": "Tiotropium 18 mcg once daily",
+   "span": [
+    339,
+    367
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "furosemide",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "4603",
+   "display": "Furosemide",
+   "dose": "40 mg",
+   "frequency": "twice daily",
+   "evidence": "Furosemide 40 mg twice a day",
+   "span": [
+    370,
+    398
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "systolic_bp",
+   "system": "http://loinc.org",
+   "code": "8480-6",
+   "display": "Systolic blood pressure",
+   "value": 124.0,
+   "unit": "mm[Hg]",
+   "evidence": "124",
+   "span": [
+    411,
+    414
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "diastolic_bp",
+   "system": "http://loinc.org",
+   "code": "8462-4",
+   "display": "Diastolic blood pressure",
+   "value": 96.0,
+   "unit": "mm[Hg]",
+   "evidence": "96",
+   "span": [
+    415,
+    417
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "heart_rate",
+   "system": "http://loinc.org",
+   "code": "8867-4",
+   "display": "Heart rate",
+   "value": 63.0,
+   "unit": "/min",
+   "evidence": "63",
+   "span": [
+    422,
+    424
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "temperature",
+   "system": "http://loinc.org",
+   "code": "8310-5",
+   "display": "Body temperature",
+   "value": 36.2,
+   "unit": "Cel",
+   "evidence": "36.2",
+   "span": [
+    431,
+    435
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "spo2",
+   "system": "http://loinc.org",
+   "code": "59408-5",
+   "display": "Oxygen saturation by pulse oximetry",
+   "value": 90.0,
+   "unit": "%",
+   "evidence": "90%",
+   "span": [
+    444,
+    447
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "hba1c",
+   "system": "http://loinc.org",
+   "code": "4548-4",
+   "display": "Hemoglobin A1c",
+   "value": 10.4,
+   "unit": "%",
+   "evidence": "10.4%",
+   "span": [
+    473,
+    478
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "creatinine",
+   "system": "http://loinc.org",
+   "code": "2160-0",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "value": 2.15,
+   "unit": "mg/dL",
+   "evidence": "2.15",
+   "span": [
+    491,
+    495
+   ],
+   "grounded": true
+  }
+ ],
+ "note-0012": [
+  {
+   "type": "condition",
+   "key": "t2dm",
+   "system": "http://snomed.info/sct",
+   "code": "44054006",
+   "display": "Type 2 diabetes mellitus",
+   "evidence": "DM2",
+   "span": [
+    153,
+    156
+   ],
+   "grounded": true
+  },
+  {
+   "type": "condition",
+   "key": "heart_failure",
+   "system": "http://snomed.info/sct",
+   "code": "84114007",
+   "display": "Heart failure",
+   "evidence": "CHF",
+   "span": [
+    158,
+    161
+   ],
+   "grounded": true
+  },
+  {
+   "type": "condition",
+   "key": "hypertension",
+   "system": "http://snomed.info/sct",
+   "code": "38341003",
+   "display": "Essential hypertension",
+   "evidence": "hypertension",
+   "span": [
+    163,
+    175
+   ],
+   "grounded": true
+  },
+  {
+   "type": "condition",
+   "key": "asthma",
+   "system": "http://snomed.info/sct",
+   "code": "195967001",
+   "display": "Asthma",
+   "evidence": "asthma",
+   "span": [
+    177,
+    183
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "metformin",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "6809",
+   "display": "Metformin",
+   "dose": "500 mg",
+   "frequency": "at bedtime",
+   "evidence": "Metformin 500 mg QHS",
+   "span": [
+    209,
+    229
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "insulin_glargine",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "274783",
+   "display": "Insulin glargine",
+   "dose": "20 units",
+   "frequency": "once daily",
+   "evidence": "insulin glargine 20 units once daily",
+   "span": [
+    232,
+    268
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "amlodipine",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "17767",
+   "display": "Amlodipine",
+   "dose": "5 mg",
+   "frequency": "at bedtime",
+   "evidence": "Amlodipine 5 mg nightly",
+   "span": [
+    271,
+    294
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "albuterol",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "435",
+   "display": "Albuterol",
+   "dose": "90 mcg",
+   "frequency": "as needed",
+   "evidence": "Albuterol 90 mcg as needed",
+   "span": [
+    297,
+    323
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "furosemide",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "4603",
+   "display": "Furosemide",
+   "dose": "40 mg",
+   "frequency": "once daily",
+   "evidence": "Furosemide 40 mg every morning",
+   "span": [
+    326,
+    356
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "systolic_bp",
+   "system": "http://loinc.org",
+   "code": "8480-6",
+   "display": "Systolic blood pressure",
+   "value": 146.0,
+   "unit": "mm[Hg]",
+   "evidence": "146",
+   "span": [
+    424,
+    427
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "diastolic_bp",
+   "system": "http://loinc.org",
+   "code": "8462-4",
+   "display": "Diastolic blood pressure",
+   "value": 60.0,
+   "unit": "mm[Hg]",
+   "evidence": "60",
+   "span": [
+    428,
+    430
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "heart_rate",
+   "system": "http://loinc.org",
+   "code": "8867-4",
+   "display": "Heart rate",
+   "value": 75.0,
+   "unit": "/min",
+   "evidence": "75",
+   "span": [
+    435,
+    437
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "temperature",
+   "system": "http://loinc.org",
+   "code": "8310-5",
+   "display": "Body temperature",
+   "value": 37.5,
+   "unit": "Cel",
+   "evidence": "37.5",
+   "span": [
+    444,
+    448
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "spo2",
+   "system": "http://loinc.org",
+   "code": "59408-5",
+   "display": "Oxygen saturation by pulse oximetry",
+   "value": 98.0,
+   "unit": "%",
+   "evidence": "98%",
+   "span": [
+    457,
+    460
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "hba1c",
+   "system": "http://loinc.org",
+   "code": "4548-4",
+   "display": "Hemoglobin A1c",
+   "value": 9.0,
+   "unit": "%",
+   "evidence": "9.0%",
+   "span": [
+    486,
+    490
+   ],
+   "grounded": true
+  }
+ ],
+ "note-0013": [
+  {
+   "type": "condition",
+   "key": "hypertension",
+   "system": "http://snomed.info/sct",
+   "code": "38341003",
+   "display": "Essential hypertension",
+   "evidence": "hypertension",
+   "span": [
+    166,
+    178
+   ],
+   "grounded": true
+  },
+  {
+   "type": "condition",
+   "key": "ckd",
+   "system": "http://snomed.info/sct",
+   "code": "709044004",
+   "display": "Chronic kidney disease",
+   "evidence": "CKD",
+   "span": [
+    180,
+    183
+   ],
+   "grounded": true
+  },
+  {
+   "type": "condition",
+   "key": "t2dm",
+   "system": "http://snomed.info/sct",
+   "code": "44054006",
+   "display": "Type 2 diabetes mellitus",
+   "evidence": "T2DM",
+   "span": [
+    185,
+    189
+   ],
+   "grounded": true
+  },
+  {
+   "type": "condition",
+   "key": "gerd",
+   "system": "http://snomed.info/sct",
+   "code": "235595009",
+   "display": "Gastro-oesophageal reflux disease",
+   "evidence": "gastroesophageal reflux disease",
+   "span": [
+    191,
+    222
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "metformin",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "6809",
+   "display": "Metformin",
+   "dose": "500 mg",
+   "frequency": "once daily",
+   "evidence": "Metformin 500 mg once daily",
+   "span": [
+    311,
+    338
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "insulin_glargine",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "274783",
+   "display": "Insulin glargine",
+   "dose": "20 units",
+   "frequency": "at bedtime",
+   "evidence": "insulin glargine 20 units QHS",
+   "span": [
+    341,
+    370
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "amlodipine",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "17767",
+   "display": "Amlodipine",
+   "dose": "10 mg",
+   "frequency": "twice daily",
+   "evidence": "Amlodipine 10 mg twice daily",
+   "span": [
+    373,
+    401
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "omeprazole",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "7646",
+   "display": "Omeprazole",
+   "dose": "40 mg",
+   "frequency": "at bedtime",
+   "evidence": "Omeprazole 40 mg nightly",
+   "span": [
+    404,
+    428
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "systolic_bp",
+   "system": "http://loinc.org",
+   "code": "8480-6",
+   "display": "Systolic blood pressure",
+   "value": 167.0,
+   "unit": "mm[Hg]",
+   "evidence": "167",
+   "span": [
+    502,
+    505
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "diastolic_bp",
+   "system": "http://loinc.org",
+   "code": "8462-4",
+   "display": "Diastolic blood pressure",
+   "value": 85.0,
+   "unit": "mm[Hg]",
+   "evidence": "85",
+   "span": [
+    506,
+    508
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "heart_rate",
+   "system": "http://loinc.org",
+   "code": "8867-4",
+   "display": "Heart rate",
+   "value": 62.0,
+   "unit": "/min",
+   "evidence": "62",
+   "span": [
+    513,
+    515
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "temperature",
+   "system": "http://loinc.org",
+   "code": "8310-5",
+   "display": "Body temperature",
+   "value": 36.5,
+   "unit": "Cel",
+   "evidence": "36.5",
+   "span": [
+    522,
+    526
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "spo2",
+   "system": "http://loinc.org",
+   "code": "59408-5",
+   "display": "Oxygen saturation by pulse oximetry",
+   "value": 96.0,
+   "unit": "%",
+   "evidence": "96%",
+   "span": [
+    535,
+    538
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "hba1c",
+   "system": "http://loinc.org",
+   "code": "4548-4",
+   "display": "Hemoglobin A1c",
+   "value": 8.0,
+   "unit": "%",
+   "evidence": "8.0%",
+   "span": [
+    564,
+    568
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "creatinine",
+   "system": "http://loinc.org",
+   "code": "2160-0",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "value": 1.86,
+   "unit": "mg/dL",
+   "evidence": "1.86",
+   "span": [
+    573,
+    577
+   ],
+   "grounded": true
+  }
+ ],
+ "note-0014": [
+  {
+   "type": "condition",
+   "key": "afib",
+   "system": "http://snomed.info/sct",
+   "code": "49436004",
+   "display": "Atrial fibrillation",
+   "evidence": "AFib",
+   "span": [
+    193,
+    197
+   ],
+   "grounded": true
+  },
+  {
+   "type": "condition",
+   "key": "hypothyroidism",
+   "system": "http://snomed.info/sct",
+   "code": "40930008",
+   "display": "Hypothyroidism",
+   "evidence": "hypothyroidism",
+   "span": [
+    199,
+    213
+   ],
+   "grounded": true
+  },
+  {
+   "type": "condition",
+   "key": "t2dm",
+   "system": "http://snomed.info/sct",
+   "code": "44054006",
+   "display": "Type 2 diabetes mellitus",
+   "evidence": "DM2",
+   "span": [
+    215,
+    218
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "metformin",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "6809",
+   "display": "Metformin",
+   "dose": "1000 mg",
+   "frequency": "once daily",
+   "evidence": "Metformin 1000 mg daily",
+   "span": [
+    278,
+    301
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "insulin_glargine",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "274783",
+   "display": "Insulin glargine",
+   "dose": "20 units",
+   "frequency": "once daily",
+   "evidence": "insulin glargine 20 units every morning",
+   "span": [
+    304,
+    343
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "apixaban",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "1364430",
+   "display": "Apixaban",
+   "dose": "2.5 mg",
+   "frequency": "at bedtime",
+   "evidence": "Apixaban 2.5 mg QHS",
+   "span": [
+    346,
+    365
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "levothyroxine",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "10582",
+   "display": "Levothyroxine",
+   "dose": "75 mcg",
+   "frequency": "once daily",
+   "evidence": "Levothyroxine 75 mcg once daily",
+   "span": [
+    368,
+    399
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "systolic_bp",
+   "system": "http://loinc.org",
+   "code": "8480-6",
+   "display": "Systolic blood pressure",
+   "value": 142.0,
+   "unit": "mm[Hg]",
+   "evidence": "142",
+   "span": [
+    464,
+    467
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "diastolic_bp",
+   "system": "http://loinc.org",
+   "code": "8462-4",
+   "display": "Diastolic blood pressure",
+   "value": 91.0,
+   "unit": "mm[Hg]",
+   "evidence": "91",
+   "span": [
+    468,
+    470
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "heart_rate",
+   "system": "http://loinc.org",
+   "code": "8867-4",
+   "display": "Heart rate",
+   "value": 55.0,
+   "unit": "/min",
+   "evidence": "55",
+   "span": [
+    475,
+    477
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "temperature",
+   "system": "http://loinc.org",
+   "code": "8310-5",
+   "display": "Body temperature",
+   "value": 36.3,
+   "unit": "Cel",
+   "evidence": "36.3",
+   "span": [
+    484,
+    488
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "spo2",
+   "system": "http://loinc.org",
+   "code": "59408-5",
+   "display": "Oxygen saturation by pulse oximetry",
+   "value": 99.0,
+   "unit": "%",
+   "evidence": "99%",
+   "span": [
+    497,
+    500
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "hba1c",
+   "system": "http://loinc.org",
+   "code": "4548-4",
+   "display": "Hemoglobin A1c",
+   "value": 6.7,
+   "unit": "%",
+   "evidence": "6.7%",
+   "span": [
+    526,
+    530
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "creatinine",
+   "system": "http://loinc.org",
+   "code": "2160-0",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "value": 1.02,
+   "unit": "mg/dL",
+   "evidence": "1.02",
+   "span": [
+    543,
+    547
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "tsh",
+   "system": "http://loinc.org",
+   "code": "3016-3",
+   "display": "Thyrotropin [Units/volume] in Serum or Plasma",
+   "value": 1.3,
+   "unit": "m[IU]/L",
+   "evidence": "1.3",
+   "span": [
+    559,
+    562
+   ],
+   "grounded": true
+  }
+ ],
+ "note-0015": [
+  {
+   "type": "condition",
+   "key": "gerd",
+   "system": "http://snomed.info/sct",
+   "code": "235595009",
+   "display": "Gastro-oesophageal reflux disease",
+   "evidence": "GERD",
+   "span": [
+    207,
+    211
+   ],
+   "grounded": true
+  },
+  {
+   "type": "condition",
+   "key": "hypertension",
+   "system": "http://snomed.info/sct",
+   "code": "38341003",
+   "display": "Essential hypertension",
+   "evidence": "HTN",
+   "span": [
+    213,
+    216
+   ],
+   "grounded": true
+  },
+  {
+   "type": "condition",
+   "key": "ckd",
+   "system": "http://snomed.info/sct",
+   "code": "709044004",
+   "display": "Chronic kidney disease",
+   "evidence": "CKD",
+   "span": [
+    218,
+    221
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "amlodipine",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "17767",
+   "display": "Amlodipine",
+   "dose": "10 mg",
+   "frequency": "once daily",
+   "evidence": "Amlodipine",
+   "span": [
+    299,
+    309
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "omeprazole",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "7646",
+   "display": "Omeprazole",
+   "dose": "20 mg",
+   "frequency": "once daily",
+   "evidence": "Omeprazole",
+   "span": [
+    332,
+    342
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "systolic_bp",
+   "system": "http://loinc.org",
+   "code": "8480-6",
+   "display": "Systolic blood pressure",
+   "value": 170.0,
+   "unit": "mm[Hg]",
+   "evidence": "170",
+   "span": [
+    391,
+    394
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "diastolic_bp",
+   "system": "http://loinc.org",
+   "code": "8462-4",
+   "display": "Diastolic blood pressure",
+   "value": 79.0,
+   "unit": "mm[Hg]",
+   "evidence": "79",
+   "span": [
+    400,
+    402
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "heart_rate",
+   "system": "http://loinc.org",
+   "code": "8867-4",
+   "display": "Heart rate",
+   "value": 58.0,
+   "unit": "/min",
+   "evidence": "58",
+   "span": [
+    415,
+    417
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "temperature",
+   "system": "http://loinc.org",
+   "code": "8310-5",
+   "display": "Body temperature",
+   "value": 36.2,
+   "unit": "Cel",
+   "evidence": "36.2",
+   "span": [
+    435,
+    439
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "spo2",
+   "system": "http://loinc.org",
+   "code": "59408-5",
+   "display": "Oxygen saturation by pulse oximetry",
+   "value": 98.0,
+   "unit": "%",
+   "evidence": "98",
+   "span": [
+    461,
+    463
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "creatinine",
+   "system": "http://loinc.org",
+   "code": "2160-0",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "value": 2.64,
+   "unit": "mg/dL",
+   "evidence": "2.64",
+   "span": [
+    482,
+    486
+   ],
+   "grounded": true
+  }
+ ],
+ "note-0016": [
+  {
+   "type": "condition",
+   "key": "hypertension",
+   "system": "http://snomed.info/sct",
+   "code": "38341003",
+   "display": "Essential hypertension",
+   "evidence": "high blood pressure",
+   "span": [
+    159,
+    178
+   ],
+   "grounded": true
+  },
+  {
+   "type": "condition",
+   "key": "ckd",
+   "system": "http://snomed.info/sct",
+   "code": "709044004",
+   "display": "Chronic kidney disease",
+   "evidence": "CKD",
+   "span": [
+    180,
+    183
+   ],
+   "grounded": true
+  },
+  {
+   "type": "condition",
+   "key": "t2dm",
+   "system": "http://snomed.info/sct",
+   "code": "44054006",
+   "display": "Type 2 diabetes mellitus",
+   "evidence": "T2DM",
+   "span": [
+    185,
+    189
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "metformin",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "6809",
+   "display": "Metformin",
+   "dose": "850 mg",
+   "frequency": "once daily",
+   "evidence": "Metformin",
+   "span": [
+    258,
+    267
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "lisinopril",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "29046",
+   "display": "Lisinopril",
+   "dose": "10 mg",
+   "frequency": "once daily",
+   "evidence": "Lisinopril",
+   "span": [
+    288,
+    298
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "amlodipine",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "17767",
+   "display": "Amlodipine",
+   "dose": "5 mg",
+   "frequency": "once daily",
+   "evidence": "Amlodipine",
+   "span": [
+    321,
+    331
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "systolic_bp",
+   "system": "http://loinc.org",
+   "code": "8480-6",
+   "display": "Systolic blood pressure",
+   "value": 171.0,
+   "unit": "mm[Hg]",
+   "evidence": "171",
+   "span": [
+    414,
+    417
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "diastolic_bp",
+   "system": "http://loinc.org",
+   "code": "8462-4",
+   "display": "Diastolic blood pressure",
+   "value": 67.0,
+   "unit": "mm[Hg]",
+   "evidence": "67",
+   "span": [
+    418,
+    420
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "heart_rate",
+   "system": "http://loinc.org",
+   "code": "8867-4",
+   "display": "Heart rate",
+   "value": 60.0,
+   "unit": "/min",
+   "evidence": "60",
+   "span": [
+    425,
+    427
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "temperature",
+   "system": "http://loinc.org",
+   "code": "8310-5",
+   "display": "Body temperature",
+   "value": 37.8,
+   "unit": "Cel",
+   "evidence": "37.8",
+   "span": [
+    434,
+    438
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "spo2",
+   "system": "http://loinc.org",
+   "code": "59408-5",
+   "display": "Oxygen saturation by pulse oximetry",
+   "value": 97.0,
+   "unit": "%",
+   "evidence": "97",
+   "span": [
+    447,
+    449
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "hba1c",
+   "system": "http://loinc.org",
+   "code": "4548-4",
+   "display": "Hemoglobin A1c",
+   "value": 8.7,
+   "unit": "%",
+   "evidence": "8.7",
+   "span": [
+    476,
+    479
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "creatinine",
+   "system": "http://loinc.org",
+   "code": "2160-0",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "value": 0.77,
+   "unit": "mg/dL",
+   "evidence": "0.77",
+   "span": [
+    485,
+    489
+   ],
+   "grounded": true
+  }
+ ],
+ "note-0017": [
+  {
+   "type": "condition",
+   "key": "ckd",
+   "system": "http://snomed.info/sct",
+   "code": "709044004",
+   "display": "Chronic kidney disease",
+   "evidence": "chronic kidney disease",
+   "span": [
+    174,
+    196
+   ],
+   "grounded": true
+  },
+  {
+   "type": "condition",
+   "key": "t2dm",
+   "system": "http://snomed.info/sct",
+   "code": "44054006",
+   "display": "Type 2 diabetes mellitus",
+   "evidence": "type II diabetes",
+   "span": [
+    198,
+    214
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "metformin",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "6809",
+   "display": "Metformin",
+   "dose": "850 mg",
+   "frequency": "once daily",
+   "evidence": "Metformin 850 mg every morning",
+   "span": [
+    320,
+    350
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "systolic_bp",
+   "system": "http://loinc.org",
+   "code": "8480-6",
+   "display": "Systolic blood pressure",
+   "value": 109.0,
+   "unit": "mm[Hg]",
+   "evidence": "109 over 63",
+   "span": [
+    439,
+    450
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "diastolic_bp",
+   "system": "http://loinc.org",
+   "code": "8462-4",
+   "display": "Diastolic blood pressure",
+   "value": 63.0,
+   "unit": "mm[Hg]",
+   "evidence": "109 over 63",
+   "span": [
+    439,
+    450
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "heart_rate",
+   "system": "http://loinc.org",
+   "code": "8867-4",
+   "display": "Heart rate",
+   "value": 71.0,
+   "unit": "/min",
+   "evidence": "71",
+   "span": [
+    463,
+    465
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "temperature",
+   "system": "http://loinc.org",
+   "code": "8310-5",
+   "display": "Body temperature",
+   "value": 36.5,
+   "unit": "Cel",
+   "evidence": "36.5 C",
+   "span": [
+    479,
+    485
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "spo2",
+   "system": "http://loinc.org",
+   "code": "59408-5",
+   "display": "Oxygen saturation by pulse oximetry",
+   "value": 95.0,
+   "unit": "%",
+   "evidence": "95%",
+   "span": [
+    505,
+    508
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "hba1c",
+   "system": "http://loinc.org",
+   "code": "4548-4",
+   "display": "Hemoglobin A1c",
+   "value": 10.3,
+   "unit": "%",
+   "evidence": "10.3%",
+   "span": [
+    529,
+    534
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "creatinine",
+   "system": "http://loinc.org",
+   "code": "2160-0",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "value": 1.25,
+   "unit": "mg/dL",
+   "evidence": "1.25 mg/dL",
+   "span": [
+    547,
+    557
+   ],
+   "grounded": true
+  }
+ ],
+ "note-0018": [
+  {
+   "type": "condition",
+   "key": "hyperlipidemia",
+   "system": "http://snomed.info/sct",
+   "code": "55822004",
+   "display": "Hyperlipidemia",
+   "evidence": "HLD",
+   "span": [
+    170,
+    173
+   ],
+   "grounded": true
+  },
+  {
+   "type": "condition",
+   "key": "t2dm",
+   "system": "http://snomed.info/sct",
+   "code": "44054006",
+   "display": "Type 2 diabetes mellitus",
+   "evidence": "T2DM",
+   "span": [
+    175,
+    179
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "metformin",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "6809",
+   "display": "Metformin",
+   "dose": "850 mg",
+   "frequency": "twice daily",
+   "evidence": "Metformin",
+   "span": [
+    225,
+    234
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "systolic_bp",
+   "system": "http://loinc.org",
+   "code": "8480-6",
+   "display": "Systolic blood pressure",
+   "value": 117.0,
+   "unit": "mm[Hg]",
+   "evidence": "117",
+   "span": [
+    327,
+    330
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "diastolic_bp",
+   "system": "http://loinc.org",
+   "code": "8462-4",
+   "display": "Diastolic blood pressure",
+   "value": 85.0,
+   "unit": "mm[Hg]",
+   "evidence": "85",
+   "span": [
+    235,
+    237
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "heart_rate",
+   "system": "http://loinc.org",
+   "code": "8867-4",
+   "display": "Heart rate",
+   "value": 103.0,
+   "unit": "/min",
+   "evidence": "103",
+   "span": [
+    338,
+    341
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "temperature",
+   "system": "http://loinc.org",
+   "code": "8310-5",
+   "display": "Body temperature",
+   "value": 36.5,
+   "unit": "Cel",
+   "evidence": "36.5",
+   "span": [
+    348,
+    352
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "spo2",
+   "system": "http://loinc.org",
+   "code": "59408-5",
+   "display": "Oxygen saturation by pulse oximetry",
+   "value": 98.0,
+   "unit": "%",
+   "evidence": "98%",
+   "span": [
+    361,
+    364
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "hba1c",
+   "system": "http://loinc.org",
+   "code": "4548-4",
+   "display": "Hemoglobin A1c",
+   "value": 5.6,
+   "unit": "%",
+   "evidence": "5.6%",
+   "span": [
+    391,
+    395
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "ldl",
+   "system": "http://loinc.org",
+   "code": "13457-7",
+   "display": "LDL cholesterol (calculated)",
+   "value": 101.0,
+   "unit": "mg/dL",
+   "evidence": "101",
+   "span": [
+    403,
+    406
+   ],
+   "grounded": true
+  }
+ ],
+ "note-0019": [
+  {
+   "type": "condition",
+   "key": "t2dm",
+   "system": "http://snomed.info/sct",
+   "code": "44054006",
+   "display": "Type 2 diabetes mellitus",
+   "evidence": "DM2",
+   "span": [
+    199,
+    202
+   ],
+   "grounded": true
+  },
+  {
+   "type": "condition",
+   "key": "copd",
+   "system": "http://snomed.info/sct",
+   "code": "13645005",
+   "display": "Chronic obstructive pulmonary disease",
+   "evidence": "chronic obstructive pulmonary disease",
+   "span": [
+    204,
+    241
+   ],
+   "grounded": true
+  },
+  {
+   "type": "condition",
+   "key": "heart_failure",
+   "system": "http://snomed.info/sct",
+   "code": "84114007",
+   "display": "Heart failure",
+   "evidence": "congestive heart failure",
+   "span": [
+    243,
+    267
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "tiotropium",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "274535",
+   "display": "Tiotropium",
+   "dose": "18 mcg",
+   "frequency": "once daily",
+   "evidence": "Tiotropium 18 mcg once daily",
+   "span": [
+    376,
+    404
+   ],
+   "grounded": true
+  },
+  {
+   "type": "medication",
+   "key": "furosemide",
+   "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+   "code": "4603",
+   "display": "Furosemide",
+   "dose": "40 mg",
+   "frequency": "once daily",
+   "evidence": "Furosemide 40 mg QD",
+   "span": [
+    407,
+    426
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "systolic_bp",
+   "system": "http://loinc.org",
+   "code": "8480-6",
+   "display": "Systolic blood pressure",
+   "value": 137.0,
+   "unit": "mm[Hg]",
+   "evidence": "137",
+   "span": [
+    510,
+    513
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "diastolic_bp",
+   "system": "http://loinc.org",
+   "code": "8462-4",
+   "display": "Diastolic blood pressure",
+   "value": 93.0,
+   "unit": "mm[Hg]",
+   "evidence": "93",
+   "span": [
+    519,
+    521
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "heart_rate",
+   "system": "http://loinc.org",
+   "code": "8867-4",
+   "display": "Heart rate",
+   "value": 69.0,
+   "unit": "/min",
+   "evidence": "69",
+   "span": [
+    534,
+    536
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "temperature",
+   "system": "http://loinc.org",
+   "code": "8310-5",
+   "display": "Body temperature",
+   "value": 37.3,
+   "unit": "Cel",
+   "evidence": "37.3\u00b0C",
+   "span": [
+    554,
+    560
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "spo2",
+   "system": "http://loinc.org",
+   "code": "59408-5",
+   "display": "Oxygen saturation by pulse oximetry",
+   "value": 91.0,
+   "unit": "%",
+   "evidence": "91%",
+   "span": [
+    567,
+    570
+   ],
+   "grounded": true
+  },
+  {
+   "type": "observation",
+   "key": "hba1c",
+   "system": "http://loinc.org",
+   "code": "4548-4",
+   "display": "Hemoglobin A1c",
+   "value": 7.8,
+   "unit": "%",
+   "evidence": "7.8%",
+   "span": [
+    591,
+    595
+   ],
+   "grounded": true
+  }
+ ]
+}

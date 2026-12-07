@@ -1,0 +1,84 @@
+{
+  "facts": [
+    {
+      "type": "condition",
+      "key": "hyperlipidemia",
+      "evidence": "HLD",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "condition",
+      "key": "t2dm",
+      "evidence": "T2DM",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "metformin",
+      "evidence": "Metformin",
+      "dose": "850 mg",
+      "frequency": "twice daily",
+      "value": null
+    },
+    {
+      "type": "observation",
+      "key": "systolic_bp",
+      "evidence": "117",
+      "dose": null,
+      "frequency": null,
+      "value": 117
+    },
+    {
+      "type": "observation",
+      "key": "diastolic_bp",
+      "evidence": "85",
+      "dose": null,
+      "frequency": null,
+      "value": 85
+    },
+    {
+      "type": "observation",
+      "key": "heart_rate",
+      "evidence": "103",
+      "dose": null,
+      "frequency": null,
+      "value": 103
+    },
+    {
+      "type": "observation",
+      "key": "temperature",
+      "evidence": "36.5",
+      "dose": null,
+      "frequency": null,
+      "value": 36.5
+    },
+    {
+      "type": "observation",
+      "key": "spo2",
+      "evidence": "98%",
+      "dose": null,
+      "frequency": null,
+      "value": 98
+    },
+    {
+      "type": "observation",
+      "key": "hba1c",
+      "evidence": "5.6%",
+      "dose": null,
+      "frequency": null,
+      "value": 5.6
+    },
+    {
+      "type": "observation",
+      "key": "ldl",
+      "evidence": "101",
+      "dose": null,
+      "frequency": null,
+      "value": 101
+    }
+  ]
+}

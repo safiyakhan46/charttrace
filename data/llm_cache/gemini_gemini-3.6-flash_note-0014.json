@@ -1,0 +1,124 @@
+{
+  "facts": [
+    {
+      "type": "condition",
+      "key": "afib",
+      "evidence": "AFib",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "condition",
+      "key": "hypothyroidism",
+      "evidence": "hypothyroidism",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "condition",
+      "key": "t2dm",
+      "evidence": "DM2",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "metformin",
+      "evidence": "Metformin 1000 mg daily",
+      "dose": "1000 mg",
+      "frequency": "once daily",
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "insulin_glargine",
+      "evidence": "insulin glargine 20 units every morning",
+      "dose": "20 units",
+      "frequency": "once daily",
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "apixaban",
+      "evidence": "Apixaban 2.5 mg QHS",
+      "dose": "2.5 mg",
+      "frequency": "at bedtime",
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "levothyroxine",
+      "evidence": "Levothyroxine 75 mcg once daily",
+      "dose": "75 mcg",
+      "frequency": "once daily",
+      "value": null
+    },
+    {
+      "type": "observation",
+      "key": "systolic_bp",
+      "evidence": "142",
+      "dose": null,
+      "frequency": null,
+      "value": 142
+    },
+    {
+      "type": "observation",
+      "key": "diastolic_bp",
+      "evidence": "91",
+      "dose": null,
+      "frequency": null,
+      "value": 91
+    },
+    {
+      "type": "observation",
+      "key": "heart_rate",
+      "evidence": "55",
+      "dose": null,
+      "frequency": null,
+      "value": 55
+    },
+    {
+      "type": "observation",
+      "key": "temperature",
+      "evidence": "36.3",
+      "dose": null,
+      "frequency": null,
+      "value": 36.3
+    },
+    {
+      "type": "observation",
+      "key": "spo2",
+      "evidence": "99%",
+      "dose": null,
+      "frequency": null,
+      "value": 99
+    },
+    {
+      "type": "observation",
+      "key": "hba1c",
+      "evidence": "6.7%",
+      "dose": null,
+      "frequency": null,
+      "value": 6.7
+    },
+    {
+      "type": "observation",
+      "key": "creatinine",
+      "evidence": "1.02",
+      "dose": null,
+      "frequency": null,
+      "value": 1.02
+    },
+    {
+      "type": "observation",
+      "key": "tsh",
+      "evidence": "1.3",
+      "dose": null,
+      "frequency": null,
+      "value": 1.3
+    }
+  ]
+}

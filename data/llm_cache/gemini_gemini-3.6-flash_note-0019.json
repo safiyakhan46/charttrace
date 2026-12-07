@@ -1,0 +1,92 @@
+{
+  "facts": [
+    {
+      "type": "condition",
+      "key": "t2dm",
+      "evidence": "DM2",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "condition",
+      "key": "copd",
+      "evidence": "chronic obstructive pulmonary disease",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "condition",
+      "key": "heart_failure",
+      "evidence": "congestive heart failure",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "tiotropium",
+      "evidence": "Tiotropium 18 mcg once daily",
+      "dose": "18 mcg",
+      "frequency": "once daily",
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "furosemide",
+      "evidence": "Furosemide 40 mg QD",
+      "dose": "40 mg",
+      "frequency": "once daily",
+      "value": null
+    },
+    {
+      "type": "observation",
+      "key": "systolic_bp",
+      "evidence": "137",
+      "dose": null,
+      "frequency": null,
+      "value": 137
+    },
+    {
+      "type": "observation",
+      "key": "diastolic_bp",
+      "evidence": "93",
+      "dose": null,
+      "frequency": null,
+      "value": 93
+    },
+    {
+      "type": "observation",
+      "key": "heart_rate",
+      "evidence": "69",
+      "dose": null,
+      "frequency": null,
+      "value": 69
+    },
+    {
+      "type": "observation",
+      "key": "temperature",
+      "evidence": "37.3°C",
+      "dose": null,
+      "frequency": null,
+      "value": 37.3
+    },
+    {
+      "type": "observation",
+      "key": "spo2",
+      "evidence": "91%",
+      "dose": null,
+      "frequency": null,
+      "value": 91
+    },
+    {
+      "type": "observation",
+      "key": "hba1c",
+      "evidence": "7.8%",
+      "dose": null,
+      "frequency": null,
+      "value": 7.8
+    }
+  ]
+}

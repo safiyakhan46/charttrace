@@ -1,0 +1,92 @@
+{
+  "facts": [
+    {
+      "type": "condition",
+      "key": "hypothyroidism",
+      "evidence": "hypothyroidism",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "condition",
+      "key": "heart_failure",
+      "evidence": "congestive heart failure",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "condition",
+      "key": "afib",
+      "evidence": "AFib",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "apixaban",
+      "evidence": "Apixaban 2.5 mg QD",
+      "dose": "2.5 mg",
+      "frequency": "once daily",
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "levothyroxine",
+      "evidence": "Levothyroxine 50 mcg nightly",
+      "dose": "50 mcg",
+      "frequency": "at bedtime",
+      "value": null
+    },
+    {
+      "type": "observation",
+      "key": "systolic_bp",
+      "evidence": "144",
+      "dose": null,
+      "frequency": null,
+      "value": 144
+    },
+    {
+      "type": "observation",
+      "key": "diastolic_bp",
+      "evidence": "60",
+      "dose": null,
+      "frequency": null,
+      "value": 60
+    },
+    {
+      "type": "observation",
+      "key": "heart_rate",
+      "evidence": "85 bpm",
+      "dose": null,
+      "frequency": null,
+      "value": 85
+    },
+    {
+      "type": "observation",
+      "key": "temperature",
+      "evidence": "37.7 C",
+      "dose": null,
+      "frequency": null,
+      "value": 37.7
+    },
+    {
+      "type": "observation",
+      "key": "spo2",
+      "evidence": "97%",
+      "dose": null,
+      "frequency": null,
+      "value": 97
+    },
+    {
+      "type": "observation",
+      "key": "tsh",
+      "evidence": "1.9 mIU/L",
+      "dose": null,
+      "frequency": null,
+      "value": 1.9
+    }
+  ]
+}
