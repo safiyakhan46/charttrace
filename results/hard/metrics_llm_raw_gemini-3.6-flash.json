@@ -1,11 +1,11 @@
 {
- "n_notes": 20,
+ "n_notes": 18,
  "by_type": {
   "condition": {
    "precision": 1.0,
    "recall": 1.0,
    "f1": 1.0,
-   "tp": 61,
+   "tp": 56,
    "fp": 0,
    "fn": 0
   },
@@ -13,7 +13,7 @@
    "precision": 1.0,
    "recall": 1.0,
    "f1": 1.0,
-   "tp": 63,
+   "tp": 57,
    "fp": 0,
    "fn": 0
   },
@@ -21,7 +21,7 @@
    "precision": 1.0,
    "recall": 1.0,
    "f1": 1.0,
-   "tp": 131,
+   "tp": 130,
    "fp": 0,
    "fn": 0
   }
@@ -30,7 +30,7 @@
   "precision": 1.0,
   "recall": 1.0,
   "f1": 1.0,
-  "tp": 255,
+  "tp": 243,
   "fp": 0,
   "fn": 0
  },
@@ -43,5 +43,6 @@
  "false_positive_causes": {},
  "errors": [],
  "invalid_fhir_bundles": 0,
- "ungrounded_items_removed": 0
+ "method": "gemini-3.6-flash, raw",
+ "dataset": "notes_hard"
 }

@@ -1,0 +1,124 @@
+{
+  "facts": [
+    {
+      "type": "condition",
+      "key": "copd",
+      "evidence": "COPD",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "condition",
+      "key": "asthma",
+      "evidence": "asthma",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "condition",
+      "key": "gerd",
+      "evidence": "gastroesophageal reflux disease",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "condition",
+      "key": "t2dm",
+      "evidence": "T2DM",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "metformin",
+      "evidence": "Metformin increased from 500 mg to 1000 mg every morning",
+      "dose": "1000 mg",
+      "frequency": "once daily",
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "insulin_glargine",
+      "evidence": "insulin glargine 10 units twice daily",
+      "dose": "10 units",
+      "frequency": "twice daily",
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "albuterol",
+      "evidence": "Albuterol 90 mcg PRN",
+      "dose": "90 mcg",
+      "frequency": "as needed",
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "tiotropium",
+      "evidence": "Spiriva 18 mcg QD",
+      "dose": "18 mcg",
+      "frequency": "once daily",
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "omeprazole",
+      "evidence": "Omeprazole 40 mg nightly",
+      "dose": "40 mg",
+      "frequency": "at bedtime",
+      "value": null
+    },
+    {
+      "type": "observation",
+      "key": "systolic_bp",
+      "evidence": "156",
+      "dose": null,
+      "frequency": null,
+      "value": 156
+    },
+    {
+      "type": "observation",
+      "key": "diastolic_bp",
+      "evidence": "64",
+      "dose": null,
+      "frequency": null,
+      "value": 64
+    },
+    {
+      "type": "observation",
+      "key": "heart_rate",
+      "evidence": "90",
+      "dose": null,
+      "frequency": null,
+      "value": 90
+    },
+    {
+      "type": "observation",
+      "key": "temperature",
+      "evidence": "37.2 C",
+      "dose": null,
+      "frequency": null,
+      "value": 37.2
+    },
+    {
+      "type": "observation",
+      "key": "spo2",
+      "evidence": "90%",
+      "dose": null,
+      "frequency": null,
+      "value": 90
+    },
+    {
+      "type": "observation",
+      "key": "hba1c",
+      "evidence": "7.4%",
+      "dose": null,
+      "frequency": null,
+      "value": 7.4
+    }
+  ]
+}

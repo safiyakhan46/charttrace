@@ -1,0 +1,132 @@
+{
+  "facts": [
+    {
+      "type": "condition",
+      "key": "gerd",
+      "evidence": "gastroesophageal reflux disease",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "condition",
+      "key": "t2dm",
+      "evidence": "DM2",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "condition",
+      "key": "heart_failure",
+      "evidence": "congestive heart failure",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "condition",
+      "key": "asthma",
+      "evidence": "asthma",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "condition",
+      "key": "hyperlipidemia",
+      "evidence": "HLD",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "atorvastatin",
+      "evidence": "Atorvastatin 80 mg twice daily",
+      "dose": "80 mg",
+      "frequency": "twice daily",
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "albuterol",
+      "evidence": "Albuterol 90 mcg PRN",
+      "dose": "90 mcg",
+      "frequency": "as needed",
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "furosemide",
+      "evidence": "Furosemide reduced from 40 mg to 20 mg at bedtime",
+      "dose": "20 mg",
+      "frequency": "at bedtime",
+      "value": null
+    },
+    {
+      "type": "observation",
+      "key": "systolic_bp",
+      "evidence": "147/85",
+      "dose": null,
+      "frequency": null,
+      "value": 147
+    },
+    {
+      "type": "observation",
+      "key": "diastolic_bp",
+      "evidence": "147/85",
+      "dose": null,
+      "frequency": null,
+      "value": 85
+    },
+    {
+      "type": "observation",
+      "key": "heart_rate",
+      "evidence": "70",
+      "dose": null,
+      "frequency": null,
+      "value": 70
+    },
+    {
+      "type": "observation",
+      "key": "temperature",
+      "evidence": "99.9 F",
+      "dose": null,
+      "frequency": null,
+      "value": 37.72
+    },
+    {
+      "type": "observation",
+      "key": "spo2",
+      "evidence": "100%",
+      "dose": null,
+      "frequency": null,
+      "value": 100
+    },
+    {
+      "type": "observation",
+      "key": "hba1c",
+      "evidence": "9.5%",
+      "dose": null,
+      "frequency": null,
+      "value": 9.5
+    },
+    {
+      "type": "observation",
+      "key": "creatinine",
+      "evidence": "1.89 mg/dL",
+      "dose": null,
+      "frequency": null,
+      "value": 1.89
+    },
+    {
+      "type": "observation",
+      "key": "ldl",
+      "evidence": "85 mg/dL",
+      "dose": null,
+      "frequency": null,
+      "value": 85
+    }
+  ]
+}

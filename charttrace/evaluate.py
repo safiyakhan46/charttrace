@@ -62,7 +62,8 @@ def evaluate(records: list[dict], predictions: dict[str, list[dict]]) -> dict:
                 elif t == "observation":
                     attr["value"]["total"] += 1
                     try:
-                        attr["value"]["correct"] += abs(float(p.get("value")) - float(g["value"])) < 0.011
+                        tol = 0.11 if g.get("key") == "temperature" else 0.011  # F->C rounding
+                        attr["value"]["correct"] += abs(float(p.get("value")) - float(g["value"])) < tol
                     except (TypeError, ValueError):
                         pass
             else:

@@ -1,0 +1,116 @@
+{
+  "facts": [
+    {
+      "type": "condition",
+      "key": "hyperlipidemia",
+      "evidence": "hyperlipidemia",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "condition",
+      "key": "t2dm",
+      "evidence": "T2DM",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "condition",
+      "key": "hypertension",
+      "evidence": "hypertension",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "insulin_glargine",
+      "evidence": "insulin glargine 20 units at bedtime",
+      "dose": "20 units",
+      "frequency": "at bedtime",
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "lisinopril",
+      "evidence": "Zestril 20 mg QHS",
+      "dose": "20 mg",
+      "frequency": "at bedtime",
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "atorvastatin",
+      "evidence": "Lipitor 40 mg daily",
+      "dose": "40 mg",
+      "frequency": "once daily",
+      "value": null
+    },
+    {
+      "type": "observation",
+      "key": "systolic_bp",
+      "evidence": "172/90",
+      "dose": null,
+      "frequency": null,
+      "value": 172
+    },
+    {
+      "type": "observation",
+      "key": "diastolic_bp",
+      "evidence": "172/90",
+      "dose": null,
+      "frequency": null,
+      "value": 90
+    },
+    {
+      "type": "observation",
+      "key": "heart_rate",
+      "evidence": "91",
+      "dose": null,
+      "frequency": null,
+      "value": 91
+    },
+    {
+      "type": "observation",
+      "key": "temperature",
+      "evidence": "36.2 C",
+      "dose": null,
+      "frequency": null,
+      "value": 36.2
+    },
+    {
+      "type": "observation",
+      "key": "spo2",
+      "evidence": "100%",
+      "dose": null,
+      "frequency": null,
+      "value": 100
+    },
+    {
+      "type": "observation",
+      "key": "hba1c",
+      "evidence": "10.1%",
+      "dose": null,
+      "frequency": null,
+      "value": 10.1
+    },
+    {
+      "type": "observation",
+      "key": "creatinine",
+      "evidence": "2.1 mg/dL",
+      "dose": null,
+      "frequency": null,
+      "value": 2.1
+    },
+    {
+      "type": "observation",
+      "key": "ldl",
+      "evidence": "120 mg/dL",
+      "dose": null,
+      "frequency": null,
+      "value": 120
+    }
+  ]
+}

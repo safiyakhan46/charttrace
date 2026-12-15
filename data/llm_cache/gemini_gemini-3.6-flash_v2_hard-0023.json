@@ -1,0 +1,132 @@
+{
+  "facts": [
+    {
+      "type": "condition",
+      "key": "ckd",
+      "evidence": "CKD",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "condition",
+      "key": "afib",
+      "evidence": "a-fib",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "condition",
+      "key": "t2dm",
+      "evidence": "DM2",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "condition",
+      "key": "hypertension",
+      "evidence": "HTN",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "metformin",
+      "evidence": "Metformin 1000 mg daily",
+      "dose": "1000 mg",
+      "frequency": "once daily",
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "insulin_glargine",
+      "evidence": "insulin glargine 20 units every morning",
+      "dose": "20 units",
+      "frequency": "once daily",
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "lisinopril",
+      "evidence": "Zestril 40 mg at bedtime",
+      "dose": "40 mg",
+      "frequency": "at bedtime",
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "amlodipine",
+      "evidence": "Norvasc 10 mg QD",
+      "dose": "10 mg",
+      "frequency": "once daily",
+      "value": null
+    },
+    {
+      "type": "observation",
+      "key": "systolic_bp",
+      "evidence": "150",
+      "dose": null,
+      "frequency": null,
+      "value": 150
+    },
+    {
+      "type": "observation",
+      "key": "diastolic_bp",
+      "evidence": "76",
+      "dose": null,
+      "frequency": null,
+      "value": 76
+    },
+    {
+      "type": "observation",
+      "key": "heart_rate",
+      "evidence": "100",
+      "dose": null,
+      "frequency": null,
+      "value": 100
+    },
+    {
+      "type": "observation",
+      "key": "temperature",
+      "evidence": "37.3°C",
+      "dose": null,
+      "frequency": null,
+      "value": 37.3
+    },
+    {
+      "type": "observation",
+      "key": "spo2",
+      "evidence": "97%",
+      "dose": null,
+      "frequency": null,
+      "value": 97
+    },
+    {
+      "type": "observation",
+      "key": "hba1c",
+      "evidence": "9.6%",
+      "dose": null,
+      "frequency": null,
+      "value": 9.6
+    },
+    {
+      "type": "observation",
+      "key": "creatinine",
+      "evidence": "2.05 mg/dL",
+      "dose": null,
+      "frequency": null,
+      "value": 2.05
+    },
+    {
+      "type": "observation",
+      "key": "ldl",
+      "evidence": "101 mg/dL",
+      "dose": null,
+      "frequency": null,
+      "value": 101
+    }
+  ]
+}

@@ -32,25 +32,25 @@ NEGATABLE_SYMPTOMS = ["chest pain", "shortness of breath", "fever", "palpitation
                       "nausea", "dizziness", "cough", "leg swelling"]
 
 MEDICATIONS = {
-    "metformin": {"rxnorm": "6809", "display": "Metformin", "doses": ["500 mg", "850 mg", "1000 mg"],
+    "metformin": {"rxnorm": "6809", "brand": "Glucophage", "display": "Metformin", "doses": ["500 mg", "850 mg", "1000 mg"],
                   "treats": "t2dm"},
     "insulin_glargine": {"rxnorm": "274783", "display": "Insulin glargine", "doses": ["10 units", "20 units"],
                          "treats": "t2dm", "surface": "insulin glargine"},
-    "lisinopril": {"rxnorm": "29046", "display": "Lisinopril", "doses": ["10 mg", "20 mg", "40 mg"],
+    "lisinopril": {"rxnorm": "29046", "brand": "Zestril", "display": "Lisinopril", "doses": ["10 mg", "20 mg", "40 mg"],
                    "treats": "hypertension"},
-    "amlodipine": {"rxnorm": "17767", "display": "Amlodipine", "doses": ["5 mg", "10 mg"],
+    "amlodipine": {"rxnorm": "17767", "brand": "Norvasc", "display": "Amlodipine", "doses": ["5 mg", "10 mg"],
                    "treats": "hypertension"},
-    "atorvastatin": {"rxnorm": "83367", "display": "Atorvastatin", "doses": ["20 mg", "40 mg", "80 mg"],
+    "atorvastatin": {"rxnorm": "83367", "brand": "Lipitor", "display": "Atorvastatin", "doses": ["20 mg", "40 mg", "80 mg"],
                      "treats": "hyperlipidemia"},
-    "albuterol": {"rxnorm": "435", "display": "Albuterol", "doses": ["90 mcg"],
+    "albuterol": {"rxnorm": "435", "brand": "Ventolin", "display": "Albuterol", "doses": ["90 mcg"],
                   "treats": "asthma", "freq_override": ["PRN", "as needed"]},
-    "tiotropium": {"rxnorm": "274535", "display": "Tiotropium", "doses": ["18 mcg"], "treats": "copd"},
-    "apixaban": {"rxnorm": "1364430", "display": "Apixaban", "doses": ["5 mg", "2.5 mg"], "treats": "afib"},
-    "furosemide": {"rxnorm": "4603", "display": "Furosemide", "doses": ["20 mg", "40 mg"],
+    "tiotropium": {"rxnorm": "274535", "brand": "Spiriva", "display": "Tiotropium", "doses": ["18 mcg"], "treats": "copd"},
+    "apixaban": {"rxnorm": "1364430", "brand": "Eliquis", "display": "Apixaban", "doses": ["5 mg", "2.5 mg"], "treats": "afib"},
+    "furosemide": {"rxnorm": "4603", "brand": "Lasix", "display": "Furosemide", "doses": ["20 mg", "40 mg"],
                    "treats": "heart_failure"},
-    "levothyroxine": {"rxnorm": "10582", "display": "Levothyroxine", "doses": ["50 mcg", "75 mcg", "100 mcg"],
+    "levothyroxine": {"rxnorm": "10582", "brand": "Synthroid", "display": "Levothyroxine", "doses": ["50 mcg", "75 mcg", "100 mcg"],
                       "treats": "hypothyroidism"},
-    "omeprazole": {"rxnorm": "7646", "display": "Omeprazole", "doses": ["20 mg", "40 mg"], "treats": "gerd"},
+    "omeprazole": {"rxnorm": "7646", "brand": "Prilosec", "display": "Omeprazole", "doses": ["20 mg", "40 mg"], "treats": "gerd"},
 }
 
 # Canonical frequency -> surface variants

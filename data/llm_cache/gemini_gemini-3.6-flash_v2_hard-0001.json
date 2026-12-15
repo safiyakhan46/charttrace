@@ -1,0 +1,108 @@
+{
+  "facts": [
+    {
+      "type": "condition",
+      "key": "copd",
+      "evidence": "chronic obstructive pulmonary disease",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "condition",
+      "key": "t2dm",
+      "evidence": "T2DM",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "metformin",
+      "evidence": "Glucophage 850 mg daily",
+      "dose": "850 mg",
+      "frequency": "once daily",
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "insulin_glargine",
+      "evidence": "insulin glargine increased from 10 units to 20 units once daily",
+      "dose": "20 units",
+      "frequency": "once daily",
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "tiotropium",
+      "evidence": "Tiotropium 18 mcg once daily",
+      "dose": "18 mcg",
+      "frequency": "once daily",
+      "value": null
+    },
+    {
+      "type": "observation",
+      "key": "systolic_bp",
+      "evidence": "129/64",
+      "dose": null,
+      "frequency": null,
+      "value": 129
+    },
+    {
+      "type": "observation",
+      "key": "diastolic_bp",
+      "evidence": "129/64",
+      "dose": null,
+      "frequency": null,
+      "value": 64
+    },
+    {
+      "type": "observation",
+      "key": "heart_rate",
+      "evidence": "HR 59",
+      "dose": null,
+      "frequency": null,
+      "value": 59
+    },
+    {
+      "type": "observation",
+      "key": "temperature",
+      "evidence": "T 97.5 F",
+      "dose": null,
+      "frequency": null,
+      "value": 36.39
+    },
+    {
+      "type": "observation",
+      "key": "spo2",
+      "evidence": "SpO2 99%",
+      "dose": null,
+      "frequency": null,
+      "value": 99
+    },
+    {
+      "type": "observation",
+      "key": "hba1c",
+      "evidence": "HbA1c 8.6%",
+      "dose": null,
+      "frequency": null,
+      "value": 8.6
+    },
+    {
+      "type": "observation",
+      "key": "creatinine",
+      "evidence": "Cr 2.45 mg/dL",
+      "dose": null,
+      "frequency": null,
+      "value": 2.45
+    },
+    {
+      "type": "observation",
+      "key": "ldl",
+      "evidence": "LDL-C 106 mg/dL",
+      "dose": null,
+      "frequency": null,
+      "value": 106
+    }
+  ]
+}

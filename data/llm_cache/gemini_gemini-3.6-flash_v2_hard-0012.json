@@ -1,0 +1,84 @@
+{
+  "facts": [
+    {
+      "type": "condition",
+      "key": "copd",
+      "evidence": "chronic obstructive pulmonary disease",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "condition",
+      "key": "t2dm",
+      "evidence": "T2DM",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "tiotropium",
+      "evidence": "Spiriva 18 mcg twice a day",
+      "dose": "18 mcg",
+      "frequency": "twice daily",
+      "value": null
+    },
+    {
+      "type": "observation",
+      "key": "systolic_bp",
+      "evidence": "154",
+      "dose": null,
+      "frequency": null,
+      "value": 154
+    },
+    {
+      "type": "observation",
+      "key": "diastolic_bp",
+      "evidence": "71",
+      "dose": null,
+      "frequency": null,
+      "value": 71
+    },
+    {
+      "type": "observation",
+      "key": "heart_rate",
+      "evidence": "58",
+      "dose": null,
+      "frequency": null,
+      "value": 58
+    },
+    {
+      "type": "observation",
+      "key": "temperature",
+      "evidence": "37.5",
+      "dose": null,
+      "frequency": null,
+      "value": 37.5
+    },
+    {
+      "type": "observation",
+      "key": "spo2",
+      "evidence": "90%",
+      "dose": null,
+      "frequency": null,
+      "value": 90
+    },
+    {
+      "type": "observation",
+      "key": "hba1c",
+      "evidence": "6.3%",
+      "dose": null,
+      "frequency": null,
+      "value": 6.3
+    },
+    {
+      "type": "observation",
+      "key": "creatinine",
+      "evidence": "1.96",
+      "dose": null,
+      "frequency": null,
+      "value": 1.96
+    }
+  ]
+}

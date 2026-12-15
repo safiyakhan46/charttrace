@@ -3,11 +3,22 @@
 Because each note is built from structured facts, we know the exact character
 span of every mention -- the gold labels and their evidence come for free.
 
-The notes deliberately include traps that break naive extractors:
+The notes deliberately include traps that break naive extractors. Standard notes have:
   * negated mentions        ("No history of asthma.", "Denies chest pain.")
   * family history          ("Mother had heart failure.")
   * discontinued medications ("Previously on amlodipine, stopped due to ankle oedema.")
   * abbreviations           (HTN, T2DM, BID, QHS)
+
+Hard notes (hard=True) add traps that also challenge LLMs:
+  * brand names             ("Lipitor 40 mg" = atorvastatin)
+  * dose changes            ("increased from 10 mg to 20 mg" -> current dose is 20 mg)
+  * planned medications     ("Consider starting amlodipine if BP remains high")
+  * uncertain diagnoses     ("Possible COPD, spirometry requested")
+  * resolved conditions     ("Asthma in childhood, resolved")
+  * repeated measurements   ("BP 168/96 on arrival, repeat 142/84" -> most recent counts)
+  * unit conversion         ("T 99.1 F" -> 37.3 Cel)
+Standard notes consume exactly the same random draws with or without this code, so
+standard results stay reproducible.
 """
 from __future__ import annotations
 
@@ -53,7 +64,7 @@ def _pick_surface(rng, options):
     return rng.choice(options)
 
 
-def generate_note(rng: random.Random, note_id: str) -> dict:
+def generate_note(rng: random.Random, note_id: str, hard: bool = False) -> dict:
     nb = NoteBuilder()
     facts: dict[str, dict] = {}
     distractors: list[dict] = []
@@ -97,6 +108,13 @@ def generate_note(rng: random.Random, note_id: str) -> dict:
         s = nb.add(_pick_surface(rng, CONDITIONS[neg]["surface"]))
         distractors.append({"kind": "negated_condition", "key": neg, "text": nb.text[s[0]:s[1]], "span": list(s)})
         nb.add(".")
+    if hard and absent_conds and rng.random() < 0.5:
+        res = rng.choice(absent_conds)
+        nb.add(" ")
+        surf = _pick_surface(rng, CONDITIONS[res]["surface"])
+        s = nb.add(surf[0].upper() + surf[1:])
+        distractors.append({"kind": "resolved_condition", "key": res, "text": nb.text[s[0]:s[1]], "span": list(s)})
+        nb.add(rng.choice([" in childhood, resolved.", " (resolved, no treatment for 10+ years)."]))
     nb.add("\n")
 
     # ---- family history (distractor) --------------------------------------
@@ -121,10 +139,21 @@ def generate_note(rng: random.Random, note_id: str) -> dict:
         else:
             canon_freq = rng.choice(["once daily", "once daily", "twice daily", "at bedtime"])
             freq_surface = rng.choice(FREQUENCIES[canon_freq])
+        name = m.get("surface", m["display"])
+        if hard and "brand" in m and rng.random() < 0.35:
+            name = m["brand"]
         nb.add("- ")
         start = nb.length
-        nb.add(m.get("surface", m["display"]))
-        nb.add(f" {dose} {freq_surface}")
+        if hard and len(m["doses"]) > 1 and rng.random() < 0.3:
+            old = rng.choice([d for d in m["doses"] if d != dose])
+            verb = "increased" if float(dose.split()[0]) > float(old.split()[0]) else "reduced"
+            nb.add(f"{name} {verb} from ")
+            s_old = nb.add(old)
+            distractors.append({"kind": "previous_dose", "key": mk, "text": old, "span": list(s_old)})
+            nb.add(f" to {dose} {freq_surface}")
+        else:
+            nb.add(name)
+            nb.add(f" {dose} {freq_surface}")
         fact(f"med:{mk}", {"type": "medication", "key": mk, "system": RXNORM, "code": m["rxnorm"],
                            "display": m["display"], "dose": dose, "frequency": canon_freq},
              (start, nb.length))
@@ -149,7 +178,35 @@ def generate_note(rng: random.Random, note_id: str) -> dict:
     temp = round(rng.uniform(36.2, 37.9), 1)
     spo2 = rng.randint(90, 100) if "copd" in cond_keys else rng.randint(95, 100)
     style = rng.choice(["compact", "compact", "prose"])
-    if style == "compact":
+    if hard and rng.random() < 0.5:
+        style = rng.choice(["repeat_bp", "fahrenheit"])
+    if style in ("repeat_bp", "fahrenheit"):
+        nb.add("Vitals: BP ")
+        if style == "repeat_bp":
+            s1 = nb.add(str(sbp + rng.randint(10, 25)))
+            nb.add("/")
+            s2 = nb.add(str(dbp + rng.randint(4, 10)))
+            for sp in (s1, s2):
+                distractors.append({"kind": "superseded_value", "text": nb.text[sp[0]:sp[1]], "span": list(sp)})
+            nb.add(" on arrival, repeat ")
+        obs("systolic_bp", sbp, nb.add(str(sbp)))
+        nb.add("/")
+        obs("diastolic_bp", dbp, nb.add(str(dbp)))
+        nb.add(" after 5 minutes' rest" if style == "repeat_bp" else "")
+        nb.add(", HR ")
+        obs("heart_rate", hr, nb.add(str(hr)))
+        if style == "fahrenheit":
+            temp_f = round(temp * 9 / 5 + 32, 1)
+            nb.add(", T ")
+            obs("temperature", round((temp_f - 32) * 5 / 9, 1), nb.add(str(temp_f)))
+            nb.add(" F, SpO2 ")
+        else:
+            nb.add(", Temp ")
+            obs("temperature", temp, nb.add(str(temp)))
+            nb.add(" C, SpO2 ")
+        obs("spo2", spo2, nb.add(str(spo2)))
+        nb.add("% on room air.\n")
+    elif style == "compact":
         nb.add("Vitals: BP ")
         obs("systolic_bp", sbp, nb.add(str(sbp)))
         nb.add("/")
@@ -200,13 +257,30 @@ def generate_note(rng: random.Random, note_id: str) -> dict:
         fact(f"cond:{ck}", {}, s)
         treating = [MEDICATIONS[m]["display"].lower() for m in med_keys if MEDICATIONS[m]["treats"] == ck]
         nb.add(f" - continue {treating[0]}.\n" if treating else " - monitor, lifestyle advice given.\n")
+    if hard:
+        n = len(cond_keys)
+        if absent_conds and rng.random() < 0.5:
+            unc = rng.choice(absent_conds)
+            n += 1
+            nb.add(f"{n}. {rng.choice(['Possible ', 'Query ', 'Suspected '])}")
+            s = nb.add(_pick_surface(rng, CONDITIONS[unc]["surface"]))
+            distractors.append({"kind": "uncertain_condition", "key": unc, "text": nb.text[s[0]:s[1]], "span": list(s)})
+            nb.add(" - not confirmed; further tests requested.\n")
+        if absent_meds and rng.random() < 0.6:
+            plan = rng.choice(absent_meds)
+            pm = MEDICATIONS[plan]
+            nb.add(rng.choice(["Consider starting ", "If no improvement, may start ", "Discussed possibly adding "]))
+            s = nb.add(pm["display"].lower())
+            distractors.append({"kind": "planned_med", "key": plan, "text": nb.text[s[0]:s[1]], "span": list(s)})
+            nb.add(f" {rng.choice(pm['doses'])} daily at next review.\n")
 
     return {"note_id": note_id, "text": nb.text, "facts": list(facts.values()), "distractors": distractors}
 
 
-def generate_corpus(n: int = 200, seed: int = 7) -> list[dict]:
+def generate_corpus(n: int = 200, seed: int = 7, hard: bool = False) -> list[dict]:
     rng = random.Random(seed)
-    return [generate_note(rng, f"note-{i:04d}") for i in range(n)]
+    prefix = "hard" if hard else "note"
+    return [generate_note(rng, f"{prefix}-{i:04d}", hard=hard) for i in range(n)]
 
 
 def save_jsonl(records: list[dict], path: str | Path) -> None:

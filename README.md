@@ -36,30 +36,52 @@ right.
 
 ## Results
 
-200 synthetic notes, 2,768 gold facts, 759 traps.
+Two benchmark sets, both fully synthetic:
 
-| Method | Condition F1 | Medication F1 | Observation F1 | Overall F1 | Dose acc. | Freq. acc. | Grounded |
-|---|---|---|---|---|---|---|---|
-| Rule-based baseline (dictionary + NegEx + regex) | 0.917 | 0.931 | 0.800 | 0.871 | 1.000 | 1.000 | 100% |
-| LLM, raw (Gemini 3.6 Flash) | _TBD_ | _TBD_ | _TBD_ | _TBD_ | _TBD_ | _TBD_ | _TBD_ |
-| LLM + grounding (Gemini 3.6 Flash) | _TBD_ | _TBD_ | _TBD_ | _TBD_ | _TBD_ | _TBD_ | _TBD_ |
+- **Standard** (200 notes, 2,768 gold facts, 759 traps): negation, family history, discontinued medications,
+  abbreviations, varied phrasing.
+- **Hard** (100 notes, 1,353 gold facts, 681 traps): everything above, plus brand names, dose changes, planned
+  medications, possible/suspected diagnoses, resolved conditions, repeated measurements and Fahrenheit temperatures.
 
-"Raw" scores everything the model returned; "+ grounding" drops values whose evidence cannot be found in the
-note, which is what enters the FHIR record. The gap between the two rows is the value of grounding.
+The LLM was run on the notes the Gemini free tier allowed (about 20 requests per day): 20 standard and 18 hard
+notes, **498 gold facts and 196 traps** in total. The baseline is scored on exactly the same notes.
 
-Baseline false positives come entirely from traps it cannot model: family history (129) and discontinued
-medications (102). Its missed observations come from prose-style vitals.
+| Set (notes) | Method | Overall F1 | Dose acc. | Value acc. | False positives | Ungrounded removed |
+|---|---|---|---|---|---|---|
+| Standard (20)¹ | Rule-based baseline | 0.860 | 1.000 | 1.000 | 25 | — |
+| Standard (20)¹ | Gemini 3.6 Flash + grounding | **1.000** | 1.000 | 1.000 | **0** | 0 |
+| Hard (18) | Rule-based baseline | 0.819 | 0.673 | 0.850 | 51 | — |
+| Hard (18) | Gemini 3.6 Flash, raw | **1.000** | 1.000 | 1.000 | **0** | — |
+| Hard (18) | Gemini 3.6 Flash + grounding | **1.000** | 1.000 | 1.000 | **0** | 0 |
+
+¹ Pilot run with the first prompt version (before hard-set rules were added).
+
+Full-set baseline: 0.871 F1 (standard, 200 notes) and 0.835 F1 (hard, 100 notes); see `results/summary.md`.
+
+**What the results show**
+
+- **The LLM handled every trap.** Gemini 3.6 Flash extracted all 498 facts correctly with no false positives,
+  including dose changes, planned medications, uncertain diagnoses and repeated measurements.
+- **The rule-based baseline was fooled 76 times on the same notes**, by exactly the context it cannot model:
+  planned medications, family history, resolved conditions, uncertain diagnoses and stopped medications. On the hard
+  notes it read the old dose in "reduced from 100 mcg to 75 mcg" and missed brand names (dose accuracy 0.673).
+- **Grounding verified all 498 values against the note, and none needed removing.** The value of grounding here is
+  not a higher score but a guarantee: every value in the FHIR record is proven to come from the note, instead of
+  trusting that the model was right.
 
 ## Quick start
 
 ```bash
 pip install -r requirements.txt
-python scripts/generate_data.py --n 200 --seed 7       # build the benchmark
-python scripts/run_benchmark.py --methods baseline      # score the baseline
+python scripts/generate_data.py --n 200 --seed 7               # standard set
+python scripts/generate_data.py --hard --n 100 --seed 11       # hard set
+python scripts/run_benchmark.py --methods baseline              # score the baseline
 
 # free key from Google AI Studio; on Windows PowerShell: $env:GEMINI_API_KEY="..."
 export GEMINI_API_KEY=...
-python scripts/run_benchmark.py --methods baseline llm --limit 20 --delay 5
+python scripts/run_benchmark.py --methods baseline llm --data data/notes_hard.jsonl --out results/hard --delay 5
+python scripts/run_benchmark.py --methods baseline llm --limit 100 --delay 5
+python scripts/summarize.py                                     # one table across sets and models
 
 streamlit run app.py                                    # demo
 pytest -q                                               # tests
@@ -80,15 +102,21 @@ synthetic note ──► extractor (baseline | LLM) ──► grounding check �
 | File | Purpose |
 |---|---|
 | `charttrace/vocab.py` | Concept vocabulary with SNOMED, ICD-10, RxNorm, LOINC and UCUM codes |
-| `charttrace/synth.py` | Synthetic note generator with gold spans and traps |
+| `charttrace/synth.py` | Synthetic note generator with gold spans and traps (standard and hard sets) |
 | `charttrace/baseline.py` | Rule-based extractor (dictionary + NegEx-style negation + regex) |
 | `charttrace/llm_extract.py` | Closed-vocabulary LLM extractor with deterministic evidence grounding |
 | `charttrace/fhir_export.py` | FHIR R4 Bundle builder with source-span provenance, plus validation |
 | `charttrace/evaluate.py` | Metrics and false-positive analysis by trap type |
 | `app.py` | Streamlit review interface |
+| `scripts/summarize.py` | Combines all results into `results/summary.md` |
 
 ## Limitations
 
+- The LLM sample is small (38 notes) because of free-tier quotas; a perfect score on 38 synthetic notes does not
+  mean the model never errs on real clinical text.
+- Grounding catches **fabricated** values (evidence not in the note). It does not catch a **reasoning** error where
+  the quote is real but misread, such as recording a planned medication as current. That is what the trap
+  benchmark measures.
 - Notes are template-generated, so they are cleaner and more regular than real clinical text. Results show relative
   behaviour of methods, not real-world accuracy.
 - The vocabulary is closed (10 conditions, 11 medications, 9 observations); unseen concepts are ignored.

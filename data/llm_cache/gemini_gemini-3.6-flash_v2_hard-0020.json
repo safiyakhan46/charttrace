@@ -1,0 +1,100 @@
+{
+  "facts": [
+    {
+      "type": "condition",
+      "key": "hypothyroidism",
+      "evidence": "hypothyroidism",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "condition",
+      "key": "hyperlipidemia",
+      "evidence": "hyperlipidemia",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "atorvastatin",
+      "evidence": "Atorvastatin reduced from 80 mg to 20 mg QHS",
+      "dose": "20 mg",
+      "frequency": "at bedtime",
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "levothyroxine",
+      "evidence": "Levothyroxine 50 mcg once daily",
+      "dose": "50 mcg",
+      "frequency": "once daily",
+      "value": null
+    },
+    {
+      "type": "observation",
+      "key": "systolic_bp",
+      "evidence": "BP 153/79",
+      "dose": null,
+      "frequency": null,
+      "value": 153
+    },
+    {
+      "type": "observation",
+      "key": "diastolic_bp",
+      "evidence": "BP 153/79",
+      "dose": null,
+      "frequency": null,
+      "value": 79
+    },
+    {
+      "type": "observation",
+      "key": "heart_rate",
+      "evidence": "HR 85",
+      "dose": null,
+      "frequency": null,
+      "value": 85
+    },
+    {
+      "type": "observation",
+      "key": "temperature",
+      "evidence": "T 98.6 F",
+      "dose": null,
+      "frequency": null,
+      "value": 37
+    },
+    {
+      "type": "observation",
+      "key": "spo2",
+      "evidence": "SpO2 100%",
+      "dose": null,
+      "frequency": null,
+      "value": 100
+    },
+    {
+      "type": "observation",
+      "key": "creatinine",
+      "evidence": "Creatinine 0.8 mg/dL",
+      "dose": null,
+      "frequency": null,
+      "value": 0.8
+    },
+    {
+      "type": "observation",
+      "key": "ldl",
+      "evidence": "LDL-C 152 mg/dL",
+      "dose": null,
+      "frequency": null,
+      "value": 152
+    },
+    {
+      "type": "observation",
+      "key": "tsh",
+      "evidence": "TSH 8.6 mIU/L",
+      "dose": null,
+      "frequency": null,
+      "value": 8.6
+    }
+  ]
+}

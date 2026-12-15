@@ -1,0 +1,156 @@
+{
+  "facts": [
+    {
+      "type": "condition",
+      "key": "afib",
+      "evidence": "AFib",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "condition",
+      "key": "hypothyroidism",
+      "evidence": "hypothyroidism",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "condition",
+      "key": "t2dm",
+      "evidence": "type II diabetes",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "condition",
+      "key": "hyperlipidemia",
+      "evidence": "hyperlipidemia",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "condition",
+      "key": "heart_failure",
+      "evidence": "congestive heart failure",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "metformin",
+      "evidence": "Metformin",
+      "dose": "1000 mg",
+      "frequency": "once daily",
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "insulin_glargine",
+      "evidence": "insulin glargine",
+      "dose": "10 units",
+      "frequency": "once daily",
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "atorvastatin",
+      "evidence": "Atorvastatin",
+      "dose": "20 mg",
+      "frequency": "twice daily",
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "apixaban",
+      "evidence": "Apixaban",
+      "dose": "2.5 mg",
+      "frequency": "at bedtime",
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "levothyroxine",
+      "evidence": "Levothyroxine",
+      "dose": "100 mcg",
+      "frequency": "twice daily",
+      "value": null
+    },
+    {
+      "type": "observation",
+      "key": "systolic_bp",
+      "evidence": "110",
+      "dose": null,
+      "frequency": null,
+      "value": 110
+    },
+    {
+      "type": "observation",
+      "key": "diastolic_bp",
+      "evidence": "88",
+      "dose": null,
+      "frequency": null,
+      "value": 88
+    },
+    {
+      "type": "observation",
+      "key": "heart_rate",
+      "evidence": "68",
+      "dose": null,
+      "frequency": null,
+      "value": 68
+    },
+    {
+      "type": "observation",
+      "key": "temperature",
+      "evidence": "97.3 F",
+      "dose": null,
+      "frequency": null,
+      "value": 36.28
+    },
+    {
+      "type": "observation",
+      "key": "spo2",
+      "evidence": "98%",
+      "dose": null,
+      "frequency": null,
+      "value": 98
+    },
+    {
+      "type": "observation",
+      "key": "hba1c",
+      "evidence": "7.0%",
+      "dose": null,
+      "frequency": null,
+      "value": 7.0
+    },
+    {
+      "type": "observation",
+      "key": "creatinine",
+      "evidence": "2.79 mg/dL",
+      "dose": null,
+      "frequency": null,
+      "value": 2.79
+    },
+    {
+      "type": "observation",
+      "key": "ldl",
+      "evidence": "152 mg/dL",
+      "dose": null,
+      "frequency": null,
+      "value": 152
+    },
+    {
+      "type": "observation",
+      "key": "tsh",
+      "evidence": "1.0 mIU/L",
+      "dose": null,
+      "frequency": null,
+      "value": 1.0
+    }
+  ]
+}

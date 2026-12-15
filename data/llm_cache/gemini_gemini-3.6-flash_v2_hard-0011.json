@@ -1,0 +1,116 @@
+{
+  "facts": [
+    {
+      "type": "condition",
+      "key": "heart_failure",
+      "evidence": "congestive heart failure",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "condition",
+      "key": "ckd",
+      "evidence": "CKD",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "condition",
+      "key": "gerd",
+      "evidence": "gastroesophageal reflux disease",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "condition",
+      "key": "hypothyroidism",
+      "evidence": "hypothyroidism",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "furosemide",
+      "evidence": "Furosemide 20 mg daily",
+      "dose": "20 mg",
+      "frequency": "once daily",
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "levothyroxine",
+      "evidence": "Levothyroxine 75 mcg once daily",
+      "dose": "75 mcg",
+      "frequency": "once daily",
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "omeprazole",
+      "evidence": "Prilosec 40 mg every morning",
+      "dose": "40 mg",
+      "frequency": "once daily",
+      "value": null
+    },
+    {
+      "type": "observation",
+      "key": "systolic_bp",
+      "evidence": "110/81",
+      "dose": null,
+      "frequency": null,
+      "value": 110.0
+    },
+    {
+      "type": "observation",
+      "key": "diastolic_bp",
+      "evidence": "110/81",
+      "dose": null,
+      "frequency": null,
+      "value": 81.0
+    },
+    {
+      "type": "observation",
+      "key": "heart_rate",
+      "evidence": "HR 60",
+      "dose": null,
+      "frequency": null,
+      "value": 60.0
+    },
+    {
+      "type": "observation",
+      "key": "temperature",
+      "evidence": "36.7 C",
+      "dose": null,
+      "frequency": null,
+      "value": 36.7
+    },
+    {
+      "type": "observation",
+      "key": "spo2",
+      "evidence": "95%",
+      "dose": null,
+      "frequency": null,
+      "value": 95.0
+    },
+    {
+      "type": "observation",
+      "key": "creatinine",
+      "evidence": "1.22 mg/dL",
+      "dose": null,
+      "frequency": null,
+      "value": 1.22
+    },
+    {
+      "type": "observation",
+      "key": "tsh",
+      "evidence": "7.0 mIU/L",
+      "dose": null,
+      "frequency": null,
+      "value": 7.0
+    }
+  ]
+}

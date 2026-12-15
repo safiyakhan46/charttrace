@@ -1,0 +1,116 @@
+{
+  "facts": [
+    {
+      "type": "condition",
+      "key": "hypothyroidism",
+      "evidence": "hypothyroidism",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "condition",
+      "key": "hyperlipidemia",
+      "evidence": "hyperlipidemia",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "condition",
+      "key": "hypertension",
+      "evidence": "hypertension",
+      "dose": null,
+      "frequency": null,
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "lisinopril",
+      "evidence": "Lisinopril 20 mg daily",
+      "dose": "20 mg",
+      "frequency": "once daily",
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "amlodipine",
+      "evidence": "Amlodipine 5 mg QHS",
+      "dose": "5 mg",
+      "frequency": "at bedtime",
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "atorvastatin",
+      "evidence": "Atorvastatin 20 mg BID",
+      "dose": "20 mg",
+      "frequency": "twice daily",
+      "value": null
+    },
+    {
+      "type": "medication",
+      "key": "levothyroxine",
+      "evidence": "Levothyroxine 75 mcg twice a day",
+      "dose": "75 mcg",
+      "frequency": "twice daily",
+      "value": null
+    },
+    {
+      "type": "observation",
+      "key": "systolic_bp",
+      "evidence": "162",
+      "dose": null,
+      "frequency": null,
+      "value": 162
+    },
+    {
+      "type": "observation",
+      "key": "diastolic_bp",
+      "evidence": "66",
+      "dose": null,
+      "frequency": null,
+      "value": 66
+    },
+    {
+      "type": "observation",
+      "key": "heart_rate",
+      "evidence": "84",
+      "dose": null,
+      "frequency": null,
+      "value": 84
+    },
+    {
+      "type": "observation",
+      "key": "temperature",
+      "evidence": "99.9 F",
+      "dose": null,
+      "frequency": null,
+      "value": 37.7
+    },
+    {
+      "type": "observation",
+      "key": "spo2",
+      "evidence": "95%",
+      "dose": null,
+      "frequency": null,
+      "value": 95
+    },
+    {
+      "type": "observation",
+      "key": "ldl",
+      "evidence": "79",
+      "dose": null,
+      "frequency": null,
+      "value": 79
+    },
+    {
+      "type": "observation",
+      "key": "tsh",
+      "evidence": "3.1",
+      "dose": null,
+      "frequency": null,
+      "value": 3.1
+    }
+  ]
+}

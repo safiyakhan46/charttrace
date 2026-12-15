@@ -14,23 +14,28 @@ from charttrace.synth import generate_corpus, load_jsonl
 
 ROOT = Path(__file__).resolve().parent
 COLORS = {"condition": "#fde68a", "medication": "#bfdbfe", "observation": "#bbf7d0", "trap": "#fecaca"}
-
 st.set_page_config(page_title="ChartTrace", layout="wide")
+
 st.title("ChartTrace")
 st.caption("Clinical notes → FHIR R4, where every extracted value links back to the exact words it came from. "
            "All patients are synthetic.")
 
 
-@st.cache_data
-def load_notes():
-    path = ROOT / "data" / "notes.jsonl"
-    return load_jsonl(path) if path.exists() else generate_corpus(50, seed=7)
+DATASETS = {"Standard notes": ("notes.jsonl", "results"), "Hard notes": ("notes_hard.jsonl", "results/hard")}
 
 
 @st.cache_data
-def load_saved_predictions(method):
-    path = ROOT / "results" / f"predictions_{method}.json"
-    return json.loads(path.read_text()) if path.exists() else {}
+def load_notes(filename):
+    path = ROOT / "data" / filename
+    return load_jsonl(path) if path.exists() else generate_corpus(50, seed=7, hard="hard" in filename)
+
+
+@st.cache_data
+def load_saved_predictions(results_dir):
+    """Saved LLM predictions for this dataset (prefers Gemini 3.6 Flash if several models were run)."""
+    files = sorted((ROOT / results_dir).glob("predictions_llm_*.json"),
+                   key=lambda f: ("3.6-flash" not in f.name, f.name))
+    return json.loads(files[0].read_text()) if files else {}
 
 
 def highlight(text, facts, traps=()):
@@ -50,11 +55,13 @@ def highlight(text, facts, traps=()):
             'line-height:1.6;border:1px solid #e5e7eb;border-radius:8px;padding:12px">' + "".join(out) + "</div>")
 
 
-notes = load_notes()
-llm_saved = load_saved_predictions("llm")
+with st.sidebar:
+    dataset = st.radio("Benchmark set", list(DATASETS))
+    source = st.radio("Note", ["Benchmark note", "Paste your own"])
+notes = load_notes(DATASETS[dataset][0])
+llm_saved = load_saved_predictions(DATASETS[dataset][1])
 
 with st.sidebar:
-    source = st.radio("Note", ["Benchmark note", "Paste your own"])
     methods = ["Rule-based baseline"]
     if llm_saved or os.environ.get("GEMINI_API_KEY") or os.environ.get("OPENAI_API_KEY"):
         methods.append("LLM + grounding")
@@ -75,11 +82,20 @@ else:
     if not text.strip():
         st.stop()
 
+HAS_KEY = bool(os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY") or os.environ.get("OPENAI_API_KEY"))
 if method.startswith("LLM"):
     facts = llm_saved.get(note_id) if note_id in llm_saved else None
-    if facts is None:
-        with st.spinner("Calling the LLM…"):
-            facts = llm_extract.extract(text, note_id)
+    if facts is None and not HAS_KEY:
+        st.info("Live LLM extraction is turned off in this public demo, so this note uses the rule-based baseline. "
+                "Benchmark notes show saved Gemini results.")
+        facts = baseline.extract(text)
+    elif facts is None:
+        try:
+            with st.spinner("Calling the LLM…"):
+                facts = llm_extract.extract(text, note_id)
+        except Exception as exc:
+            st.warning(f"LLM call failed ({exc.__class__.__name__}); showing the rule-based baseline instead.")
+            facts = baseline.extract(text)
 else:
     facts = baseline.extract(text)
 

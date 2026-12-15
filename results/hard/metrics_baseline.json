@@ -1,0 +1,3078 @@
+{
+ "n_notes": 100,
+ "by_type": {
+  "condition": {
+   "precision": 0.6862,
+   "recall": 1.0,
+   "f1": 0.8139,
+   "tp": 339,
+   "fp": 155,
+   "fn": 0
+  },
+  "medication": {
+   "precision": 0.7324,
+   "recall": 0.9781,
+   "f1": 0.8376,
+   "tp": 312,
+   "fp": 114,
+   "fn": 7
+  },
+  "observation": {
+   "precision": 1.0,
+   "recall": 0.7367,
+   "f1": 0.8484,
+   "tp": 512,
+   "fp": 0,
+   "fn": 183
+  }
+ },
+ "overall": {
+  "precision": 0.8122,
+  "recall": 0.8596,
+  "f1": 0.8352,
+  "tp": 1163,
+  "fp": 269,
+  "fn": 190
+ },
+ "attribute_accuracy": {
+  "dose": 0.6058,
+  "frequency": 0.7821,
+  "value": 0.8516
+ },
+ "grounding_rate": 1.0,
+ "false_positive_causes": {
+  "family_history": 56,
+  "uncertain_condition": 48,
+  "discontinued_med": 50,
+  "planned_med": 64,
+  "resolved_condition": 51
+ },
+ "errors": [
+  {
+   "note_id": "hard-0000",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Essential hypertension",
+   "evidence": "hypertension"
+  },
+  {
+   "note_id": "hard-0000",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Chronic obstructive pulmonary disease",
+   "evidence": "chronic obstructive pulmonary disease"
+  },
+  {
+   "note_id": "hard-0000",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Amlodipine",
+   "evidence": "amlodipine"
+  },
+  {
+   "note_id": "hard-0000",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Apixaban",
+   "evidence": "apixaban 2.5 mg daily"
+  },
+  {
+   "note_id": "hard-0001",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Hypothyroidism",
+   "evidence": "hypothyroidism"
+  },
+  {
+   "note_id": "hard-0001",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Furosemide",
+   "evidence": "furosemide"
+  },
+  {
+   "note_id": "hard-0001",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "97.5"
+  },
+  {
+   "note_id": "hard-0001",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "2.45"
+  },
+  {
+   "note_id": "hard-0001",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "106"
+  },
+  {
+   "note_id": "hard-0002",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Asthma",
+   "evidence": "Asthma"
+  },
+  {
+   "note_id": "hard-0002",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Chronic kidney disease",
+   "evidence": "chronic kidney disease"
+  },
+  {
+   "note_id": "hard-0002",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Furosemide",
+   "evidence": "furosemide"
+  },
+  {
+   "note_id": "hard-0002",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "1.85"
+  },
+  {
+   "note_id": "hard-0003",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Albuterol",
+   "evidence": "albuterol 90 mcg daily"
+  },
+  {
+   "note_id": "hard-0003",
+   "error": "missed",
+   "display": "Hemoglobin A1c",
+   "evidence": "8.1"
+  },
+  {
+   "note_id": "hard-0004",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Atrial fibrillation",
+   "evidence": "AFib"
+  },
+  {
+   "note_id": "hard-0004",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Heart failure",
+   "evidence": "heart failure"
+  },
+  {
+   "note_id": "hard-0004",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Furosemide",
+   "evidence": "furosemide"
+  },
+  {
+   "note_id": "hard-0004",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Omeprazole",
+   "evidence": "omeprazole 20 mg daily"
+  },
+  {
+   "note_id": "hard-0004",
+   "error": "missed",
+   "display": "Amlodipine",
+   "evidence": "Norvasc 5 mg once daily"
+  },
+  {
+   "note_id": "hard-0004",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "186"
+  },
+  {
+   "note_id": "hard-0005",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Hypothyroidism",
+   "evidence": "hypothyroidism"
+  },
+  {
+   "note_id": "hard-0005",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Lisinopril",
+   "evidence": "lisinopril 40 mg daily"
+  },
+  {
+   "note_id": "hard-0005",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Furosemide",
+   "evidence": "furosemide"
+  },
+  {
+   "note_id": "hard-0006",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Atrial fibrillation",
+   "evidence": "AFib"
+  },
+  {
+   "note_id": "hard-0006",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Lisinopril",
+   "evidence": "lisinopril"
+  },
+  {
+   "note_id": "hard-0006",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "0.94"
+  },
+  {
+   "note_id": "hard-0007",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Type 2 diabetes mellitus",
+   "evidence": "type II diabetes"
+  },
+  {
+   "note_id": "hard-0007",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Asthma",
+   "evidence": "asthma"
+  },
+  {
+   "note_id": "hard-0007",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "108"
+  },
+  {
+   "note_id": "hard-0008",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Atrial fibrillation",
+   "evidence": "AFib"
+  },
+  {
+   "note_id": "hard-0008",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Atorvastatin",
+   "evidence": "atorvastatin 80 mg daily"
+  },
+  {
+   "note_id": "hard-0009",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Asthma",
+   "evidence": "asthma"
+  },
+  {
+   "note_id": "hard-0009",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Gastro-oesophageal reflux disease",
+   "evidence": "Acid reflux"
+  },
+  {
+   "note_id": "hard-0009",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "129"
+  },
+  {
+   "note_id": "hard-0010",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Asthma",
+   "evidence": "Asthma"
+  },
+  {
+   "note_id": "hard-0010",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Gastro-oesophageal reflux disease",
+   "evidence": "acid reflux"
+  },
+  {
+   "note_id": "hard-0010",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Albuterol",
+   "evidence": "albuterol 90 mcg daily"
+  },
+  {
+   "note_id": "hard-0010",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Omeprazole",
+   "evidence": "omeprazole"
+  },
+  {
+   "note_id": "hard-0010",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "99.9"
+  },
+  {
+   "note_id": "hard-0011",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Asthma",
+   "evidence": "asthma"
+  },
+  {
+   "note_id": "hard-0011",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Hyperlipidemia",
+   "evidence": "high cholesterol"
+  },
+  {
+   "note_id": "hard-0011",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Albuterol",
+   "evidence": "albuterol 90 mcg daily"
+  },
+  {
+   "note_id": "hard-0011",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "1.22"
+  },
+  {
+   "note_id": "hard-0012",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Hyperlipidemia",
+   "evidence": "HLD"
+  },
+  {
+   "note_id": "hard-0012",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Atrial fibrillation",
+   "evidence": "atrial fibrillation"
+  },
+  {
+   "note_id": "hard-0013",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Chronic kidney disease",
+   "evidence": "Chronic kidney disease"
+  },
+  {
+   "note_id": "hard-0013",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "97.3"
+  },
+  {
+   "note_id": "hard-0013",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "2.79"
+  },
+  {
+   "note_id": "hard-0014",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Heart failure",
+   "evidence": "heart failure"
+  },
+  {
+   "note_id": "hard-0014",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Apixaban",
+   "evidence": "apixaban 2.5 mg daily"
+  },
+  {
+   "note_id": "hard-0014",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Levothyroxine",
+   "evidence": "levothyroxine"
+  },
+  {
+   "note_id": "hard-0014",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "2.01"
+  },
+  {
+   "note_id": "hard-0014",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "141"
+  },
+  {
+   "note_id": "hard-0015",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Asthma",
+   "evidence": "Asthma"
+  },
+  {
+   "note_id": "hard-0015",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Chronic obstructive pulmonary disease",
+   "evidence": "chronic obstructive pulmonary disease"
+  },
+  {
+   "note_id": "hard-0015",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Amlodipine",
+   "evidence": "amlodipine 10 mg daily"
+  },
+  {
+   "note_id": "hard-0015",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Tiotropium",
+   "evidence": "tiotropium"
+  },
+  {
+   "note_id": "hard-0015",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "1.99"
+  },
+  {
+   "note_id": "hard-0016",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Essential hypertension",
+   "evidence": "HTN"
+  },
+  {
+   "note_id": "hard-0016",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Atrial fibrillation",
+   "evidence": "AFib"
+  },
+  {
+   "note_id": "hard-0016",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Tiotropium",
+   "evidence": "tiotropium 18 mcg daily"
+  },
+  {
+   "note_id": "hard-0016",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "99.9"
+  },
+  {
+   "note_id": "hard-0016",
+   "error": "missed",
+   "display": "Hemoglobin A1c",
+   "evidence": "9.5"
+  },
+  {
+   "note_id": "hard-0016",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "1.89"
+  },
+  {
+   "note_id": "hard-0017",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Heart failure",
+   "evidence": "CHF"
+  },
+  {
+   "note_id": "hard-0017",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Levothyroxine",
+   "evidence": "levothyroxine"
+  },
+  {
+   "note_id": "hard-0017",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "2.36"
+  },
+  {
+   "note_id": "hard-0018",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Essential hypertension",
+   "evidence": "hypertension"
+  },
+  {
+   "note_id": "hard-0018",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Chronic kidney disease",
+   "evidence": "CKD"
+  },
+  {
+   "note_id": "hard-0018",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Atrial fibrillation",
+   "evidence": "Atrial fibrillation"
+  },
+  {
+   "note_id": "hard-0018",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Albuterol",
+   "evidence": "albuterol 90 mcg daily"
+  },
+  {
+   "note_id": "hard-0018",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "148"
+  },
+  {
+   "note_id": "hard-0018",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "93"
+  },
+  {
+   "note_id": "hard-0018",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "102"
+  },
+  {
+   "note_id": "hard-0018",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.8"
+  },
+  {
+   "note_id": "hard-0018",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "96"
+  },
+  {
+   "note_id": "hard-0019",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Chronic kidney disease",
+   "evidence": "CKD"
+  },
+  {
+   "note_id": "hard-0019",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Metformin",
+   "evidence": "metformin"
+  },
+  {
+   "note_id": "hard-0019",
+   "error": "missed",
+   "display": "Amlodipine",
+   "evidence": "Norvasc 5 mg QHS"
+  },
+  {
+   "note_id": "hard-0019",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "156"
+  },
+  {
+   "note_id": "hard-0019",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "98"
+  },
+  {
+   "note_id": "hard-0019",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "63"
+  },
+  {
+   "note_id": "hard-0019",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "36.4"
+  },
+  {
+   "note_id": "hard-0019",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "98"
+  },
+  {
+   "note_id": "hard-0019",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "180"
+  },
+  {
+   "note_id": "hard-0020",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Asthma",
+   "evidence": "Asthma"
+  },
+  {
+   "note_id": "hard-0020",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Atrial fibrillation",
+   "evidence": "AFib"
+  },
+  {
+   "note_id": "hard-0020",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Albuterol",
+   "evidence": "albuterol 90 mcg daily"
+  },
+  {
+   "note_id": "hard-0020",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "98.6"
+  },
+  {
+   "note_id": "hard-0020",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "152"
+  },
+  {
+   "note_id": "hard-0021",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Chronic kidney disease",
+   "evidence": "CKD"
+  },
+  {
+   "note_id": "hard-0021",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Chronic obstructive pulmonary disease",
+   "evidence": "Chronic obstructive pulmonary disease"
+  },
+  {
+   "note_id": "hard-0021",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Metformin",
+   "evidence": "metformin"
+  },
+  {
+   "note_id": "hard-0021",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Omeprazole",
+   "evidence": "omeprazole 40 mg daily"
+  },
+  {
+   "note_id": "hard-0021",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "2.1"
+  },
+  {
+   "note_id": "hard-0021",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "120"
+  },
+  {
+   "note_id": "hard-0022",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Essential hypertension",
+   "evidence": "HTN"
+  },
+  {
+   "note_id": "hard-0022",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Atrial fibrillation",
+   "evidence": "atrial fibrillation"
+  },
+  {
+   "note_id": "hard-0022",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Heart failure",
+   "evidence": "CHF"
+  },
+  {
+   "note_id": "hard-0022",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Furosemide",
+   "evidence": "furosemide"
+  },
+  {
+   "note_id": "hard-0022",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Levothyroxine",
+   "evidence": "levothyroxine 100 mcg daily"
+  },
+  {
+   "note_id": "hard-0023",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Hyperlipidemia",
+   "evidence": "HLD"
+  },
+  {
+   "note_id": "hard-0023",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Albuterol",
+   "evidence": "albuterol 90 mcg daily"
+  },
+  {
+   "note_id": "hard-0023",
+   "error": "missed",
+   "display": "Amlodipine",
+   "evidence": "Norvasc 10 mg QD"
+  },
+  {
+   "note_id": "hard-0023",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "150"
+  },
+  {
+   "note_id": "hard-0023",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "76"
+  },
+  {
+   "note_id": "hard-0023",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "100"
+  },
+  {
+   "note_id": "hard-0023",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.3"
+  },
+  {
+   "note_id": "hard-0023",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "97"
+  },
+  {
+   "note_id": "hard-0023",
+   "error": "missed",
+   "display": "Hemoglobin A1c",
+   "evidence": "9.6"
+  },
+  {
+   "note_id": "hard-0023",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "2.05"
+  },
+  {
+   "note_id": "hard-0023",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "101"
+  },
+  {
+   "note_id": "hard-0024",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Hyperlipidemia",
+   "evidence": "HLD"
+  },
+  {
+   "note_id": "hard-0024",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Gastro-oesophageal reflux disease",
+   "evidence": "Acid reflux"
+  },
+  {
+   "note_id": "hard-0024",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Lisinopril",
+   "evidence": "lisinopril"
+  },
+  {
+   "note_id": "hard-0024",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Omeprazole",
+   "evidence": "omeprazole 20 mg daily"
+  },
+  {
+   "note_id": "hard-0024",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "1.72"
+  },
+  {
+   "note_id": "hard-0025",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Type 2 diabetes mellitus",
+   "evidence": "type II diabetes"
+  },
+  {
+   "note_id": "hard-0025",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Chronic obstructive pulmonary disease",
+   "evidence": "COPD"
+  },
+  {
+   "note_id": "hard-0025",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Heart failure",
+   "evidence": "heart failure"
+  },
+  {
+   "note_id": "hard-0025",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Tiotropium",
+   "evidence": "tiotropium 18 mcg daily"
+  },
+  {
+   "note_id": "hard-0025",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Furosemide",
+   "evidence": "furosemide"
+  },
+  {
+   "note_id": "hard-0026",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Essential hypertension",
+   "evidence": "hypertension"
+  },
+  {
+   "note_id": "hard-0026",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Chronic kidney disease",
+   "evidence": "CKD"
+  },
+  {
+   "note_id": "hard-0026",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Furosemide",
+   "evidence": "furosemide"
+  },
+  {
+   "note_id": "hard-0026",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Levothyroxine",
+   "evidence": "levothyroxine 75 mcg daily"
+  },
+  {
+   "note_id": "hard-0026",
+   "error": "missed",
+   "display": "Hemoglobin A1c",
+   "evidence": "10.1"
+  },
+  {
+   "note_id": "hard-0026",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "1.62"
+  },
+  {
+   "note_id": "hard-0027",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Essential hypertension",
+   "evidence": "Hypertension"
+  },
+  {
+   "note_id": "hard-0027",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Chronic obstructive pulmonary disease",
+   "evidence": "chronic obstructive pulmonary disease"
+  },
+  {
+   "note_id": "hard-0027",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Lisinopril",
+   "evidence": "lisinopril"
+  },
+  {
+   "note_id": "hard-0027",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "2.71"
+  },
+  {
+   "note_id": "hard-0028",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Type 2 diabetes mellitus",
+   "evidence": "type 2 diabetes"
+  },
+  {
+   "note_id": "hard-0028",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Metformin",
+   "evidence": "metformin"
+  },
+  {
+   "note_id": "hard-0029",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Hyperlipidemia",
+   "evidence": "Hyperlipidemia"
+  },
+  {
+   "note_id": "hard-0029",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Heart failure",
+   "evidence": "heart failure"
+  },
+  {
+   "note_id": "hard-0029",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Amlodipine",
+   "evidence": "amlodipine 10 mg daily"
+  },
+  {
+   "note_id": "hard-0030",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Chronic kidney disease",
+   "evidence": "chronic kidney disease"
+  },
+  {
+   "note_id": "hard-0030",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Hypothyroidism",
+   "evidence": "hypothyroidism"
+  },
+  {
+   "note_id": "hard-0030",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Atorvastatin",
+   "evidence": "atorvastatin 80 mg daily"
+  },
+  {
+   "note_id": "hard-0030",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "132"
+  },
+  {
+   "note_id": "hard-0030",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "86"
+  },
+  {
+   "note_id": "hard-0030",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "55"
+  },
+  {
+   "note_id": "hard-0030",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "36.6"
+  },
+  {
+   "note_id": "hard-0030",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "91"
+  },
+  {
+   "note_id": "hard-0031",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Essential hypertension",
+   "evidence": "hypertension"
+  },
+  {
+   "note_id": "hard-0031",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Hypothyroidism",
+   "evidence": "hypothyroidism"
+  },
+  {
+   "note_id": "hard-0031",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Atorvastatin",
+   "evidence": "atorvastatin"
+  },
+  {
+   "note_id": "hard-0031",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Omeprazole",
+   "evidence": "omeprazole 20 mg daily"
+  },
+  {
+   "note_id": "hard-0031",
+   "error": "missed",
+   "display": "Hemoglobin A1c",
+   "evidence": "8.4"
+  },
+  {
+   "note_id": "hard-0032",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Type 2 diabetes mellitus",
+   "evidence": "T2DM"
+  },
+  {
+   "note_id": "hard-0032",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Chronic kidney disease",
+   "evidence": "chronic kidney disease"
+  },
+  {
+   "note_id": "hard-0033",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Atrial fibrillation",
+   "evidence": "AFib"
+  },
+  {
+   "note_id": "hard-0033",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Apixaban",
+   "evidence": "apixaban"
+  },
+  {
+   "note_id": "hard-0033",
+   "error": "missed",
+   "display": "Hemoglobin A1c",
+   "evidence": "9.2"
+  },
+  {
+   "note_id": "hard-0033",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "0.95"
+  },
+  {
+   "note_id": "hard-0034",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Heart failure",
+   "evidence": "Heart failure"
+  },
+  {
+   "note_id": "hard-0035",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Chronic kidney disease",
+   "evidence": "chronic kidney disease"
+  },
+  {
+   "note_id": "hard-0035",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Levothyroxine",
+   "evidence": "levothyroxine 75 mcg daily"
+  },
+  {
+   "note_id": "hard-0035",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Omeprazole",
+   "evidence": "omeprazole"
+  },
+  {
+   "note_id": "hard-0036",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Type 2 diabetes mellitus",
+   "evidence": "DM2"
+  },
+  {
+   "note_id": "hard-0036",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Asthma",
+   "evidence": "Asthma"
+  },
+  {
+   "note_id": "hard-0036",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Chronic obstructive pulmonary disease",
+   "evidence": "chronic obstructive pulmonary disease"
+  },
+  {
+   "note_id": "hard-0036",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Albuterol",
+   "evidence": "albuterol 90 mcg daily"
+  },
+  {
+   "note_id": "hard-0036",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "76"
+  },
+  {
+   "note_id": "hard-0037",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Hyperlipidemia",
+   "evidence": "high cholesterol"
+  },
+  {
+   "note_id": "hard-0037",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Chronic kidney disease",
+   "evidence": "CKD"
+  },
+  {
+   "note_id": "hard-0037",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Metformin",
+   "evidence": "metformin 850 mg daily"
+  },
+  {
+   "note_id": "hard-0037",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Omeprazole",
+   "evidence": "omeprazole"
+  },
+  {
+   "note_id": "hard-0037",
+   "error": "missed",
+   "display": "Hemoglobin A1c",
+   "evidence": "7.4"
+  },
+  {
+   "note_id": "hard-0038",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Chronic obstructive pulmonary disease",
+   "evidence": "Chronic obstructive pulmonary disease"
+  },
+  {
+   "note_id": "hard-0038",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Atorvastatin",
+   "evidence": "atorvastatin 80 mg daily"
+  },
+  {
+   "note_id": "hard-0038",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Albuterol",
+   "evidence": "albuterol"
+  },
+  {
+   "note_id": "hard-0039",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Hyperlipidemia",
+   "evidence": "hyperlipidemia"
+  },
+  {
+   "note_id": "hard-0039",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Gastro-oesophageal reflux disease",
+   "evidence": "gastroesophageal reflux disease"
+  },
+  {
+   "note_id": "hard-0039",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Furosemide",
+   "evidence": "furosemide 40 mg daily"
+  },
+  {
+   "note_id": "hard-0040",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Chronic obstructive pulmonary disease",
+   "evidence": "chronic obstructive pulmonary disease"
+  },
+  {
+   "note_id": "hard-0040",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Levothyroxine",
+   "evidence": "levothyroxine 75 mcg daily"
+  },
+  {
+   "note_id": "hard-0040",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Omeprazole",
+   "evidence": "omeprazole"
+  },
+  {
+   "note_id": "hard-0041",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Essential hypertension",
+   "evidence": "High blood pressure"
+  },
+  {
+   "note_id": "hard-0041",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Asthma",
+   "evidence": "asthma"
+  },
+  {
+   "note_id": "hard-0041",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Hyperlipidemia",
+   "evidence": "HLD"
+  },
+  {
+   "note_id": "hard-0041",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Furosemide",
+   "evidence": "furosemide"
+  },
+  {
+   "note_id": "hard-0041",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "97.3"
+  },
+  {
+   "note_id": "hard-0041",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "2.23"
+  },
+  {
+   "note_id": "hard-0042",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Atrial fibrillation",
+   "evidence": "atrial fibrillation"
+  },
+  {
+   "note_id": "hard-0042",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Omeprazole",
+   "evidence": "omeprazole 40 mg daily"
+  },
+  {
+   "note_id": "hard-0042",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "98.2"
+  },
+  {
+   "note_id": "hard-0042",
+   "error": "missed",
+   "display": "Hemoglobin A1c",
+   "evidence": "6.2"
+  },
+  {
+   "note_id": "hard-0042",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "190"
+  },
+  {
+   "note_id": "hard-0043",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Essential hypertension",
+   "evidence": "HTN"
+  },
+  {
+   "note_id": "hard-0043",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Tiotropium",
+   "evidence": "tiotropium"
+  },
+  {
+   "note_id": "hard-0044",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Albuterol",
+   "evidence": "albuterol 90 mcg daily"
+  },
+  {
+   "note_id": "hard-0045",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Hypothyroidism",
+   "evidence": "hypothyroidism"
+  },
+  {
+   "note_id": "hard-0045",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "2.52"
+  },
+  {
+   "note_id": "hard-0046",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Lisinopril",
+   "evidence": "lisinopril"
+  },
+  {
+   "note_id": "hard-0046",
+   "error": "missed",
+   "display": "Hemoglobin A1c",
+   "evidence": "6.5"
+  },
+  {
+   "note_id": "hard-0046",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "0.77"
+  },
+  {
+   "note_id": "hard-0047",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Type 2 diabetes mellitus",
+   "evidence": "T2DM"
+  },
+  {
+   "note_id": "hard-0047",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Atrial fibrillation",
+   "evidence": "AFib"
+  },
+  {
+   "note_id": "hard-0047",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Furosemide",
+   "evidence": "furosemide"
+  },
+  {
+   "note_id": "hard-0047",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Levothyroxine",
+   "evidence": "levothyroxine 50 mcg daily"
+  },
+  {
+   "note_id": "hard-0047",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "97.5"
+  },
+  {
+   "note_id": "hard-0048",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Asthma",
+   "evidence": "asthma"
+  },
+  {
+   "note_id": "hard-0048",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Albuterol",
+   "evidence": "albuterol"
+  },
+  {
+   "note_id": "hard-0048",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "1.31"
+  },
+  {
+   "note_id": "hard-0048",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "93"
+  },
+  {
+   "note_id": "hard-0049",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "135"
+  },
+  {
+   "note_id": "hard-0049",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "92"
+  },
+  {
+   "note_id": "hard-0049",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "95"
+  },
+  {
+   "note_id": "hard-0049",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "36.2"
+  },
+  {
+   "note_id": "hard-0049",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "98"
+  },
+  {
+   "note_id": "hard-0050",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Atrial fibrillation",
+   "evidence": "AFib"
+  },
+  {
+   "note_id": "hard-0050",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Heart failure",
+   "evidence": "CHF"
+  },
+  {
+   "note_id": "hard-0050",
+   "error": "missed",
+   "display": "Amlodipine",
+   "evidence": "Norvasc 5 mg BID"
+  },
+  {
+   "note_id": "hard-0051",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Asthma",
+   "evidence": "Asthma"
+  },
+  {
+   "note_id": "hard-0051",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Hyperlipidemia",
+   "evidence": "hyperlipidemia"
+  },
+  {
+   "note_id": "hard-0051",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Hypothyroidism",
+   "evidence": "hypothyroidism"
+  },
+  {
+   "note_id": "hard-0051",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Atorvastatin",
+   "evidence": "atorvastatin 20 mg daily"
+  },
+  {
+   "note_id": "hard-0051",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "98.4"
+  },
+  {
+   "note_id": "hard-0052",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Chronic kidney disease",
+   "evidence": "chronic kidney disease"
+  },
+  {
+   "note_id": "hard-0052",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Metformin",
+   "evidence": "metformin 1000 mg daily"
+  },
+  {
+   "note_id": "hard-0052",
+   "error": "missed",
+   "display": "Hemoglobin A1c",
+   "evidence": "8.5"
+  },
+  {
+   "note_id": "hard-0052",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "1.68"
+  },
+  {
+   "note_id": "hard-0052",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "141"
+  },
+  {
+   "note_id": "hard-0053",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Heart failure",
+   "evidence": "heart failure"
+  },
+  {
+   "note_id": "hard-0053",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Atorvastatin",
+   "evidence": "atorvastatin 40 mg daily"
+  },
+  {
+   "note_id": "hard-0053",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "0.92"
+  },
+  {
+   "note_id": "hard-0054",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Hyperlipidemia",
+   "evidence": "HLD"
+  },
+  {
+   "note_id": "hard-0054",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Gastro-oesophageal reflux disease",
+   "evidence": "Acid reflux"
+  },
+  {
+   "note_id": "hard-0054",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Levothyroxine",
+   "evidence": "levothyroxine"
+  },
+  {
+   "note_id": "hard-0055",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Asthma",
+   "evidence": "asthma"
+  },
+  {
+   "note_id": "hard-0055",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Chronic obstructive pulmonary disease",
+   "evidence": "Chronic obstructive pulmonary disease"
+  },
+  {
+   "note_id": "hard-0055",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Gastro-oesophageal reflux disease",
+   "evidence": "GERD"
+  },
+  {
+   "note_id": "hard-0055",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Atorvastatin",
+   "evidence": "atorvastatin"
+  },
+  {
+   "note_id": "hard-0055",
+   "error": "missed",
+   "display": "Amlodipine",
+   "evidence": "Norvasc reduced from 10 mg to 5 mg QD"
+  },
+  {
+   "note_id": "hard-0055",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "1.54"
+  },
+  {
+   "note_id": "hard-0056",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Heart failure",
+   "evidence": "heart failure"
+  },
+  {
+   "note_id": "hard-0056",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Hypothyroidism",
+   "evidence": "Hypothyroidism"
+  },
+  {
+   "note_id": "hard-0056",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Apixaban",
+   "evidence": "apixaban 2.5 mg daily"
+  },
+  {
+   "note_id": "hard-0056",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "162"
+  },
+  {
+   "note_id": "hard-0056",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "69"
+  },
+  {
+   "note_id": "hard-0056",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "98"
+  },
+  {
+   "note_id": "hard-0056",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "36.7"
+  },
+  {
+   "note_id": "hard-0056",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "99"
+  },
+  {
+   "note_id": "hard-0057",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Asthma",
+   "evidence": "asthma"
+  },
+  {
+   "note_id": "hard-0057",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Chronic obstructive pulmonary disease",
+   "evidence": "chronic obstructive pulmonary disease"
+  },
+  {
+   "note_id": "hard-0057",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Atorvastatin",
+   "evidence": "atorvastatin 40 mg daily"
+  },
+  {
+   "note_id": "hard-0057",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Omeprazole",
+   "evidence": "omeprazole"
+  },
+  {
+   "note_id": "hard-0058",
+   "error": "missed",
+   "display": "Hemoglobin A1c",
+   "evidence": "6.4"
+  },
+  {
+   "note_id": "hard-0059",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Essential hypertension",
+   "evidence": "HTN"
+  },
+  {
+   "note_id": "hard-0059",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Metformin",
+   "evidence": "metformin"
+  },
+  {
+   "note_id": "hard-0059",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "2.5"
+  },
+  {
+   "note_id": "hard-0060",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Hyperlipidemia",
+   "evidence": "hyperlipidemia"
+  },
+  {
+   "note_id": "hard-0060",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Amlodipine",
+   "evidence": "amlodipine 10 mg daily"
+  },
+  {
+   "note_id": "hard-0060",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "139"
+  },
+  {
+   "note_id": "hard-0060",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "87"
+  },
+  {
+   "note_id": "hard-0060",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "61"
+  },
+  {
+   "note_id": "hard-0060",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.0"
+  },
+  {
+   "note_id": "hard-0060",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "95"
+  },
+  {
+   "note_id": "hard-0060",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "87"
+  },
+  {
+   "note_id": "hard-0061",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Hyperlipidemia",
+   "evidence": "high cholesterol"
+  },
+  {
+   "note_id": "hard-0061",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Tiotropium",
+   "evidence": "tiotropium 18 mcg daily"
+  },
+  {
+   "note_id": "hard-0061",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Omeprazole",
+   "evidence": "omeprazole"
+  },
+  {
+   "note_id": "hard-0061",
+   "error": "missed",
+   "display": "Hemoglobin A1c",
+   "evidence": "9.6"
+  },
+  {
+   "note_id": "hard-0061",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "0.94"
+  },
+  {
+   "note_id": "hard-0062",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Chronic kidney disease",
+   "evidence": "CKD"
+  },
+  {
+   "note_id": "hard-0062",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Amlodipine",
+   "evidence": "amlodipine 5 mg daily"
+  },
+  {
+   "note_id": "hard-0062",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Atorvastatin",
+   "evidence": "atorvastatin"
+  },
+  {
+   "note_id": "hard-0063",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Essential hypertension",
+   "evidence": "high blood pressure"
+  },
+  {
+   "note_id": "hard-0063",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Lisinopril",
+   "evidence": "lisinopril"
+  },
+  {
+   "note_id": "hard-0063",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "155"
+  },
+  {
+   "note_id": "hard-0063",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "62"
+  },
+  {
+   "note_id": "hard-0063",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "74"
+  },
+  {
+   "note_id": "hard-0063",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.4"
+  },
+  {
+   "note_id": "hard-0063",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "95"
+  },
+  {
+   "note_id": "hard-0063",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "1.27"
+  },
+  {
+   "note_id": "hard-0064",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Asthma",
+   "evidence": "asthma"
+  },
+  {
+   "note_id": "hard-0064",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Amlodipine",
+   "evidence": "amlodipine"
+  },
+  {
+   "note_id": "hard-0064",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Furosemide",
+   "evidence": "furosemide 20 mg daily"
+  },
+  {
+   "note_id": "hard-0064",
+   "error": "missed",
+   "display": "Hemoglobin A1c",
+   "evidence": "6.3"
+  },
+  {
+   "note_id": "hard-0064",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "1.69"
+  },
+  {
+   "note_id": "hard-0064",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "115"
+  },
+  {
+   "note_id": "hard-0065",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Atrial fibrillation",
+   "evidence": "AFib"
+  },
+  {
+   "note_id": "hard-0065",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Apixaban",
+   "evidence": "apixaban 2.5 mg daily"
+  },
+  {
+   "note_id": "hard-0065",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "159"
+  },
+  {
+   "note_id": "hard-0065",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "82"
+  },
+  {
+   "note_id": "hard-0065",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "78"
+  },
+  {
+   "note_id": "hard-0065",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "36.9"
+  },
+  {
+   "note_id": "hard-0065",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "91"
+  },
+  {
+   "note_id": "hard-0065",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "147"
+  },
+  {
+   "note_id": "hard-0066",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Essential hypertension",
+   "evidence": "Hypertension"
+  },
+  {
+   "note_id": "hard-0066",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Type 2 diabetes mellitus",
+   "evidence": "T2DM"
+  },
+  {
+   "note_id": "hard-0066",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Albuterol",
+   "evidence": "albuterol 90 mcg daily"
+  },
+  {
+   "note_id": "hard-0066",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "151"
+  },
+  {
+   "note_id": "hard-0066",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "75"
+  },
+  {
+   "note_id": "hard-0066",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "92"
+  },
+  {
+   "note_id": "hard-0066",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "36.4"
+  },
+  {
+   "note_id": "hard-0066",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "90"
+  },
+  {
+   "note_id": "hard-0066",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "1.71"
+  },
+  {
+   "note_id": "hard-0067",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Chronic obstructive pulmonary disease",
+   "evidence": "COPD"
+  },
+  {
+   "note_id": "hard-0068",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Hypothyroidism",
+   "evidence": "hypothyroidism"
+  },
+  {
+   "note_id": "hard-0068",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Gastro-oesophageal reflux disease",
+   "evidence": "Gastroesophageal reflux disease"
+  },
+  {
+   "note_id": "hard-0068",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Lisinopril",
+   "evidence": "lisinopril"
+  },
+  {
+   "note_id": "hard-0068",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Levothyroxine",
+   "evidence": "levothyroxine 50 mcg daily"
+  },
+  {
+   "note_id": "hard-0068",
+   "error": "missed",
+   "display": "Hemoglobin A1c",
+   "evidence": "5.5"
+  },
+  {
+   "note_id": "hard-0069",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Essential hypertension",
+   "evidence": "HTN"
+  },
+  {
+   "note_id": "hard-0069",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Gastro-oesophageal reflux disease",
+   "evidence": "GERD"
+  },
+  {
+   "note_id": "hard-0069",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Tiotropium",
+   "evidence": "tiotropium 18 mcg daily"
+  },
+  {
+   "note_id": "hard-0069",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "99.7"
+  },
+  {
+   "note_id": "hard-0070",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Chronic obstructive pulmonary disease",
+   "evidence": "COPD"
+  },
+  {
+   "note_id": "hard-0070",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Gastro-oesophageal reflux disease",
+   "evidence": "gastroesophageal reflux disease"
+  },
+  {
+   "note_id": "hard-0070",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Amlodipine",
+   "evidence": "amlodipine"
+  },
+  {
+   "note_id": "hard-0070",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Levothyroxine",
+   "evidence": "levothyroxine 75 mcg daily"
+  },
+  {
+   "note_id": "hard-0071",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Gastro-oesophageal reflux disease",
+   "evidence": "GERD"
+  },
+  {
+   "note_id": "hard-0071",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Amlodipine",
+   "evidence": "amlodipine 5 mg daily"
+  },
+  {
+   "note_id": "hard-0071",
+   "error": "missed",
+   "display": "Hemoglobin A1c",
+   "evidence": "7.9"
+  },
+  {
+   "note_id": "hard-0071",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "1.49"
+  },
+  {
+   "note_id": "hard-0072",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Lisinopril",
+   "evidence": "lisinopril"
+  },
+  {
+   "note_id": "hard-0072",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Amlodipine",
+   "evidence": "amlodipine 10 mg daily"
+  },
+  {
+   "note_id": "hard-0072",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "144"
+  },
+  {
+   "note_id": "hard-0072",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "89"
+  },
+  {
+   "note_id": "hard-0072",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "60"
+  },
+  {
+   "note_id": "hard-0072",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.7"
+  },
+  {
+   "note_id": "hard-0072",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "95"
+  },
+  {
+   "note_id": "hard-0072",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "69"
+  },
+  {
+   "note_id": "hard-0073",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Hypothyroidism",
+   "evidence": "Hypothyroidism"
+  },
+  {
+   "note_id": "hard-0073",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Metformin",
+   "evidence": "metformin 1000 mg daily"
+  },
+  {
+   "note_id": "hard-0073",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "130"
+  },
+  {
+   "note_id": "hard-0073",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "76"
+  },
+  {
+   "note_id": "hard-0073",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "62"
+  },
+  {
+   "note_id": "hard-0073",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.2"
+  },
+  {
+   "note_id": "hard-0073",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "95"
+  },
+  {
+   "note_id": "hard-0073",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "172"
+  },
+  {
+   "note_id": "hard-0074",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Essential hypertension",
+   "evidence": "HTN"
+  },
+  {
+   "note_id": "hard-0074",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Type 2 diabetes mellitus",
+   "evidence": "type 2 diabetes"
+  },
+  {
+   "note_id": "hard-0074",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Asthma",
+   "evidence": "asthma"
+  },
+  {
+   "note_id": "hard-0074",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Amlodipine",
+   "evidence": "amlodipine 10 mg daily"
+  },
+  {
+   "note_id": "hard-0074",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "2.38"
+  },
+  {
+   "note_id": "hard-0075",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Heart failure",
+   "evidence": "heart failure"
+  },
+  {
+   "note_id": "hard-0075",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Metformin",
+   "evidence": "metformin"
+  },
+  {
+   "note_id": "hard-0075",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Apixaban",
+   "evidence": "apixaban 2.5 mg daily"
+  },
+  {
+   "note_id": "hard-0075",
+   "error": "missed",
+   "display": "Hemoglobin A1c",
+   "evidence": "6.5"
+  },
+  {
+   "note_id": "hard-0075",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "63"
+  },
+  {
+   "note_id": "hard-0076",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Asthma",
+   "evidence": "Asthma"
+  },
+  {
+   "note_id": "hard-0076",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Omeprazole",
+   "evidence": "omeprazole 40 mg daily"
+  },
+  {
+   "note_id": "hard-0077",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Essential hypertension",
+   "evidence": "HTN"
+  },
+  {
+   "note_id": "hard-0077",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Gastro-oesophageal reflux disease",
+   "evidence": "acid reflux"
+  },
+  {
+   "note_id": "hard-0077",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Lisinopril",
+   "evidence": "lisinopril"
+  },
+  {
+   "note_id": "hard-0078",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Heart failure",
+   "evidence": "heart failure"
+  },
+  {
+   "note_id": "hard-0078",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "1.76"
+  },
+  {
+   "note_id": "hard-0078",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "99"
+  },
+  {
+   "note_id": "hard-0079",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Chronic obstructive pulmonary disease",
+   "evidence": "COPD"
+  },
+  {
+   "note_id": "hard-0079",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Hypothyroidism",
+   "evidence": "Hypothyroidism"
+  },
+  {
+   "note_id": "hard-0079",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Lisinopril",
+   "evidence": "lisinopril"
+  },
+  {
+   "note_id": "hard-0079",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Amlodipine",
+   "evidence": "amlodipine 10 mg daily"
+  },
+  {
+   "note_id": "hard-0080",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Gastro-oesophageal reflux disease",
+   "evidence": "Gastroesophageal reflux disease"
+  },
+  {
+   "note_id": "hard-0080",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Metformin",
+   "evidence": "metformin 500 mg daily"
+  },
+  {
+   "note_id": "hard-0080",
+   "error": "missed",
+   "display": "Amlodipine",
+   "evidence": "Norvasc 5 mg daily"
+  },
+  {
+   "note_id": "hard-0080",
+   "error": "missed",
+   "display": "Hemoglobin A1c",
+   "evidence": "7.4"
+  },
+  {
+   "note_id": "hard-0080",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "2.13"
+  },
+  {
+   "note_id": "hard-0081",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Hyperlipidemia",
+   "evidence": "high cholesterol"
+  },
+  {
+   "note_id": "hard-0081",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Chronic obstructive pulmonary disease",
+   "evidence": "COPD"
+  },
+  {
+   "note_id": "hard-0082",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Asthma",
+   "evidence": "asthma"
+  },
+  {
+   "note_id": "hard-0082",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "140"
+  },
+  {
+   "note_id": "hard-0083",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Chronic obstructive pulmonary disease",
+   "evidence": "chronic obstructive pulmonary disease"
+  },
+  {
+   "note_id": "hard-0083",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Atorvastatin",
+   "evidence": "atorvastatin"
+  },
+  {
+   "note_id": "hard-0083",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Tiotropium",
+   "evidence": "tiotropium 18 mcg daily"
+  },
+  {
+   "note_id": "hard-0084",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Type 2 diabetes mellitus",
+   "evidence": "type II diabetes"
+  },
+  {
+   "note_id": "hard-0084",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Chronic obstructive pulmonary disease",
+   "evidence": "chronic obstructive pulmonary disease"
+  },
+  {
+   "note_id": "hard-0084",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "159"
+  },
+  {
+   "note_id": "hard-0085",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Chronic kidney disease",
+   "evidence": "chronic kidney disease"
+  },
+  {
+   "note_id": "hard-0085",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "143"
+  },
+  {
+   "note_id": "hard-0085",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "90"
+  },
+  {
+   "note_id": "hard-0085",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "85"
+  },
+  {
+   "note_id": "hard-0085",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.8"
+  },
+  {
+   "note_id": "hard-0085",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "96"
+  },
+  {
+   "note_id": "hard-0085",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "137"
+  },
+  {
+   "note_id": "hard-0086",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Essential hypertension",
+   "evidence": "HTN"
+  },
+  {
+   "note_id": "hard-0086",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Amlodipine",
+   "evidence": "amlodipine 5 mg daily"
+  },
+  {
+   "note_id": "hard-0086",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "99.3"
+  },
+  {
+   "note_id": "hard-0086",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "1.74"
+  },
+  {
+   "note_id": "hard-0087",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Hypothyroidism",
+   "evidence": "Hypothyroidism"
+  },
+  {
+   "note_id": "hard-0087",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Tiotropium",
+   "evidence": "tiotropium 18 mcg daily"
+  },
+  {
+   "note_id": "hard-0087",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Omeprazole",
+   "evidence": "omeprazole"
+  },
+  {
+   "note_id": "hard-0088",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Hyperlipidemia",
+   "evidence": "high cholesterol"
+  },
+  {
+   "note_id": "hard-0088",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Chronic obstructive pulmonary disease",
+   "evidence": "COPD"
+  },
+  {
+   "note_id": "hard-0088",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Apixaban",
+   "evidence": "apixaban 2.5 mg daily"
+  },
+  {
+   "note_id": "hard-0089",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Asthma",
+   "evidence": "asthma"
+  },
+  {
+   "note_id": "hard-0089",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Heart failure",
+   "evidence": "Heart failure"
+  },
+  {
+   "note_id": "hard-0089",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "120"
+  },
+  {
+   "note_id": "hard-0089",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "78"
+  },
+  {
+   "note_id": "hard-0089",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "90"
+  },
+  {
+   "note_id": "hard-0089",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.0"
+  },
+  {
+   "note_id": "hard-0089",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "97"
+  },
+  {
+   "note_id": "hard-0089",
+   "error": "missed",
+   "display": "Hemoglobin A1c",
+   "evidence": "8.2"
+  },
+  {
+   "note_id": "hard-0089",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "129"
+  },
+  {
+   "note_id": "hard-0090",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Hypothyroidism",
+   "evidence": "Hypothyroidism"
+  },
+  {
+   "note_id": "hard-0090",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Gastro-oesophageal reflux disease",
+   "evidence": "gastroesophageal reflux disease"
+  },
+  {
+   "note_id": "hard-0090",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "168"
+  },
+  {
+   "note_id": "hard-0091",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Hyperlipidemia",
+   "evidence": "Hyperlipidemia"
+  },
+  {
+   "note_id": "hard-0091",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Hypothyroidism",
+   "evidence": "hypothyroidism"
+  },
+  {
+   "note_id": "hard-0091",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Atorvastatin",
+   "evidence": "atorvastatin 40 mg daily"
+  },
+  {
+   "note_id": "hard-0091",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Albuterol",
+   "evidence": "albuterol"
+  },
+  {
+   "note_id": "hard-0091",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "171"
+  },
+  {
+   "note_id": "hard-0091",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "86"
+  },
+  {
+   "note_id": "hard-0091",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "71"
+  },
+  {
+   "note_id": "hard-0091",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.2"
+  },
+  {
+   "note_id": "hard-0091",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "97"
+  },
+  {
+   "note_id": "hard-0091",
+   "error": "missed",
+   "display": "Hemoglobin A1c",
+   "evidence": "8.7"
+  },
+  {
+   "note_id": "hard-0092",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Chronic kidney disease",
+   "evidence": "CKD"
+  },
+  {
+   "note_id": "hard-0092",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Chronic obstructive pulmonary disease",
+   "evidence": "COPD"
+  },
+  {
+   "note_id": "hard-0092",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Tiotropium",
+   "evidence": "tiotropium"
+  },
+  {
+   "note_id": "hard-0092",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Apixaban",
+   "evidence": "apixaban 5 mg daily"
+  },
+  {
+   "note_id": "hard-0093",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Essential hypertension",
+   "evidence": "hypertension"
+  },
+  {
+   "note_id": "hard-0093",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Atrial fibrillation",
+   "evidence": "atrial fibrillation"
+  },
+  {
+   "note_id": "hard-0093",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Amlodipine",
+   "evidence": "amlodipine 10 mg daily"
+  },
+  {
+   "note_id": "hard-0093",
+   "error": "missed",
+   "display": "Hemoglobin A1c",
+   "evidence": "8.4"
+  },
+  {
+   "note_id": "hard-0094",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Essential hypertension",
+   "evidence": "high blood pressure"
+  },
+  {
+   "note_id": "hard-0094",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Asthma",
+   "evidence": "Asthma"
+  },
+  {
+   "note_id": "hard-0094",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Amlodipine",
+   "evidence": "amlodipine"
+  },
+  {
+   "note_id": "hard-0094",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Apixaban",
+   "evidence": "apixaban 2.5 mg daily"
+  },
+  {
+   "note_id": "hard-0094",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "123"
+  },
+  {
+   "note_id": "hard-0094",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "94"
+  },
+  {
+   "note_id": "hard-0094",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "87"
+  },
+  {
+   "note_id": "hard-0094",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "36.8"
+  },
+  {
+   "note_id": "hard-0094",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "93"
+  },
+  {
+   "note_id": "hard-0094",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "1.69"
+  },
+  {
+   "note_id": "hard-0095",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Hypothyroidism",
+   "evidence": "hypothyroidism"
+  },
+  {
+   "note_id": "hard-0095",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Tiotropium",
+   "evidence": "tiotropium 18 mcg daily"
+  },
+  {
+   "note_id": "hard-0095",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Furosemide",
+   "evidence": "furosemide"
+  },
+  {
+   "note_id": "hard-0095",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "90"
+  },
+  {
+   "note_id": "hard-0096",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Type 2 diabetes mellitus",
+   "evidence": "DM2"
+  },
+  {
+   "note_id": "hard-0096",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Chronic kidney disease",
+   "evidence": "CKD"
+  },
+  {
+   "note_id": "hard-0096",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Heart failure",
+   "evidence": "CHF"
+  },
+  {
+   "note_id": "hard-0096",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Metformin",
+   "evidence": "metformin 1000 mg daily"
+  },
+  {
+   "note_id": "hard-0096",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "77"
+  },
+  {
+   "note_id": "hard-0097",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Chronic kidney disease",
+   "evidence": "chronic kidney disease"
+  },
+  {
+   "note_id": "hard-0097",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Omeprazole",
+   "evidence": "omeprazole 40 mg daily"
+  },
+  {
+   "note_id": "hard-0097",
+   "error": "missed",
+   "display": "Amlodipine",
+   "evidence": "Norvasc 10 mg twice a day"
+  },
+  {
+   "note_id": "hard-0097",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "161"
+  },
+  {
+   "note_id": "hard-0097",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "84"
+  },
+  {
+   "note_id": "hard-0097",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "74"
+  },
+  {
+   "note_id": "hard-0097",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.1"
+  },
+  {
+   "note_id": "hard-0097",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "97"
+  },
+  {
+   "note_id": "hard-0098",
+   "error": "false_positive",
+   "cause": "uncertain_condition",
+   "display": "Type 2 diabetes mellitus",
+   "evidence": "T2DM"
+  },
+  {
+   "note_id": "hard-0098",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Heart failure",
+   "evidence": "heart failure"
+  },
+  {
+   "note_id": "hard-0098",
+   "error": "false_positive",
+   "cause": "planned_med",
+   "display": "Furosemide",
+   "evidence": "furosemide 20 mg daily"
+  },
+  {
+   "note_id": "hard-0098",
+   "error": "missed",
+   "display": "LDL cholesterol (calculated)",
+   "evidence": "110"
+  },
+  {
+   "note_id": "hard-0099",
+   "error": "false_positive",
+   "cause": "family_history",
+   "display": "Heart failure",
+   "evidence": "heart failure"
+  },
+  {
+   "note_id": "hard-0099",
+   "error": "false_positive",
+   "cause": "resolved_condition",
+   "display": "Hypothyroidism",
+   "evidence": "Hypothyroidism"
+  },
+  {
+   "note_id": "hard-0099",
+   "error": "false_positive",
+   "cause": "discontinued_med",
+   "display": "Furosemide",
+   "evidence": "furosemide"
+  },
+  {
+   "note_id": "hard-0099",
+   "error": "missed",
+   "display": "Systolic blood pressure",
+   "evidence": "166"
+  },
+  {
+   "note_id": "hard-0099",
+   "error": "missed",
+   "display": "Diastolic blood pressure",
+   "evidence": "77"
+  },
+  {
+   "note_id": "hard-0099",
+   "error": "missed",
+   "display": "Heart rate",
+   "evidence": "86"
+  },
+  {
+   "note_id": "hard-0099",
+   "error": "missed",
+   "display": "Body temperature",
+   "evidence": "37.5"
+  },
+  {
+   "note_id": "hard-0099",
+   "error": "missed",
+   "display": "Oxygen saturation by pulse oximetry",
+   "evidence": "97"
+  },
+  {
+   "note_id": "hard-0099",
+   "error": "missed",
+   "display": "Creatinine [Mass/volume] in Serum or Plasma",
+   "evidence": "2.44"
+  }
+ ],
+ "invalid_fhir_bundles": 0,
+ "method": "Rule-based baseline",
+ "dataset": "notes_hard"
+}
