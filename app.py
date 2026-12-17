@@ -107,7 +107,7 @@ left, right = st.columns([1.1, 1])
 with left:
     st.subheader("Source note")
     traps = record["distractors"] if (record and show_traps) else []
-    st.markdown(highlight(text, grounded, traps), unsafe_allow_html=True)
+    st.html(highlight(text, grounded, traps))  # raw HTML: no Markdown parsing of "- " lines
 
 with right:
     st.subheader("Extracted facts")

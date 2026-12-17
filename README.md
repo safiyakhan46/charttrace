@@ -13,6 +13,8 @@ right.
 
 > Built for GenHacks 2026 (Healthcare & Environmental track). All patient data is synthetic.
 
+![ChartTrace review app on a hard benchmark note](docs/images/app-demo.png)
+
 ## Documentation
 
 - [Problem statement](docs/PROBLEM_STATEMENT.md): the problem, who it affects, objectives and success criteria
@@ -57,6 +59,8 @@ notes, **498 gold facts and 196 traps** in total. The baseline is scored on exac
 ¹ Pilot run with the first prompt version (before hard-set rules were added).
 
 Full-set baseline: 0.871 F1 (standard, 200 notes) and 0.835 F1 (hard, 100 notes); see `results/summary.md`.
+
+![Results](docs/images/results.png)
 
 **What the results show**
 
