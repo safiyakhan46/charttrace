@@ -33,8 +33,9 @@ right.
 - **A benchmark with traps.** A synthetic note generator produces notes with known gold-standard facts *and* their
   exact character positions, plus realistic traps: negated conditions, family history, discontinued medications,
   abbreviations (HTN, T2DM, BID, QHS) and varied phrasing ("BP 142/88" vs "blood pressure was 142 over 88").
-- **Review interface.** A Streamlit app shows the note with highlighted evidence, the extracted facts, correct /
-  wrong / missed counts and the downloadable FHIR Bundle.
+- **Clinician-friendly review app.** The note with every extracted item highlighted at its source, a chart
+  summary (problem list, current medications with dose and frequency, vitals and labs), an accuracy check that
+  shows exactly which traps a method fell for, and the downloadable FHIR Bundle.
 
 ## Results
 
