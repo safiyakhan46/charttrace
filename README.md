@@ -13,6 +13,8 @@ right.
 
 > Built for GenHacks 2026 (Healthcare & Environmental track). All patient data is synthetic.
 
+**▶️ [Demo video (2:43)](https://youtu.be/TyVedPScnt0)** · **🏆 [Devpost submission](https://devpost.com/software/charttrace)**
+
 ![ChartTrace review app on a hard benchmark note](docs/images/app-demo.png)
 
 ## Documentation
